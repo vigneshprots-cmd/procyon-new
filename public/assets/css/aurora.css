@@ -944,3 +944,9 @@ h1 em, h2 em, .hx__h em { font-style: normal; background: var(--grad-text); -web
 .hx--hekma .shot { margin-right: -24px; }
 .vs4 th, .vs4 td, .vs4 td:first-child, .vs4 td.len { width: 33.33%; white-space: normal; }
 @media (max-width: 1080px) { .hx--hekma .hx__grid { grid-template-columns: 1fr; } .hx--hekma .shot { margin: 8px 0 0; } }
+
+/* Footer: the catalogue link reads as an action, not another product */
+.ftr__cols a.ftr__all { display: inline-flex; align-items: center; gap: 6px; margin-top: 10px; padding: 7px 12px; border: 1px solid var(--line); border-radius: 999px; font: 600 12.5px/1 var(--f-body); color: var(--ink); }
+.ftr__cols a.ftr__all i { color: var(--red); transition: transform .2s; }
+.ftr__cols a.ftr__all:hover { border-color: var(--ink); color: var(--ink); }
+.ftr__cols a.ftr__all:hover i { transform: translateX(3px); }
