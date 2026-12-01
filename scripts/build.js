@@ -17,7 +17,7 @@ const ROOT = path.join(__dirname, '..');
 const PUB = path.join(ROOT, 'public');
 const SRC = path.join(ROOT, 'src', 'pages');
 const SITE = 'https://procyonts.com';
-const VERSION = { css: 40, pages: 22, js: 33, ed: 2, au: 6 };
+const VERSION = { css: 40, pages: 22, js: 34, ed: 2, au: 8 };
 const TODAY = new Date().toISOString().slice(0, 10);
 
 const home = fs.readFileSync(path.join(PUB, 'index.html'), 'utf8').replace(/\r\n/g, '\n');
@@ -62,7 +62,9 @@ const PAGES = [
   { slug: '/enterprise/salesforce/org-audit', name: 'Org audit & rescue', d: 'Find the debt, fix the org and win back user trust.' },
   { slug: '/enterprise/salesforce/managed-services', name: 'Managed services', d: 'Admin, releases and continuous improvement on retainer.' },
   { slug: '/products/procyon-fusion', name: 'Procyon Fusion ERP', d: 'Finance, inventory, projects and HR native to Salesforce.' },
-  { slug: '/products', section: 'products', name: 'All products', d: 'Procyon Fusion and Procyon WFM, built, deployed and supported by Procyon.' },
+  { slug: '/products', section: 'products', name: 'All products', d: 'XATZ, HEKMA, Procyon Fusion and Procyon WFM, built by Procyon.' },
+  { slug: '/products/xatz', section: 'products', name: 'XATZ', d: 'AI agents that source, call and interview candidates. People decide.' },
+  { slug: '/products/hekma', section: 'products', name: 'HEKMA', d: 'AI clinical trial matching, recruitment and CTMS for research.' },
   { slug: '/products/procyon-wfm', section: 'products', name: 'Procyon WFM', d: 'Shift scheduling that enforces rest, hours and certification rules.' },
   { slug: '/about', section: 'company', name: 'About Procyon', d: 'Enterprise platform delivery since 2004, from Novato, Toronto and Chennai.' },
   { slug: '/about/certifications', section: 'company', name: 'Partners & certifications', d: 'Salesforce and ServiceNow partner, ISO 27001, ISO 9001, WBE, NMSDC, SBE.' },
@@ -173,13 +175,18 @@ function cta(o) {
         </ol>
         <em>${o.pathCta || 'Book the architect call'} &rarr;</em>
       </a>
-      <a class="path path--score rv" data-d="2" href="#audit" data-open="score" data-track="cta_close_readiness">
+      ${o.alt ? `<a class="path path--score rv" data-d="2" href="${esc(o.alt.href)}" target="_blank" rel="noopener" data-track="cta_close_product_site">
+        <span class="path__k">${o.alt.k}</span>
+        <b>${o.alt.b}</b>
+        <span>${o.alt.s}</span>
+        <em>${o.alt.em} &rarr;</em>
+      </a>` : `<a class="path path--score rv" data-d="2" href="#audit" data-open="score" data-track="cta_close_readiness">
         <span class="path__k">2 minutes, self-serve</span>
         <b>AI readiness check</b>
         <span>Six questions about the ${o.platform || 'Salesforce'} platform. An instant readiness level and the three fixes that unlock AI agents.</span>
         <svg class="path__gauge" viewBox="0 0 120 70" aria-hidden="true"><path d="M10 64a50 50 0 0 1 100 0" class="g-track"/><path d="M10 64a50 50 0 0 1 100 0" class="g-val"/></svg>
         <em>Run the readiness check &rarr;</em>
-      </a>
+      </a>`}
     </div>
   </div>
 </section>`;
@@ -226,6 +233,8 @@ function schema(meta, body) {
       ...(s.languages ? { inLanguage: s.languages } : {}),
       ...(s.audience ? { audience: { '@type': 'BusinessAudience', audienceType: s.audience } } : {}),
       brand: { '@type': 'Brand', name: s.name },
+      ...(s.url ? { sameAs: [s.url] } : {}),
+      ...(s.offers && s.offers.length && !s.offers[0][1].includes(' ') ? { offers: s.offers.map(o => ({ '@type': 'Offer', name: o[0], price: o[1], priceCurrency: 'USD', description: o[2] })) } : {}),
       publisher: { '@id': SITE + '/#organization' }, provider: { '@id': SITE + '/#organization' }
     });
   } else if (s) {

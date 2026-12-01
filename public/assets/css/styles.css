@@ -502,7 +502,7 @@ i { font-style: normal; }
 .ftr__brand img { width: 200px; height: auto; margin-bottom: 18px; }
 .ftr__brand p { font: 600 17px/1.4 var(--f-display); letter-spacing: -.01em; color: var(--ink); margin-bottom: 8px; }
 .ftr__brand span { display: block; font-size: 13.5px; color: var(--muted); max-width: 22em; }
-.ftr__cols { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; }
+.ftr__cols { display: grid; grid-template-columns: repeat(5, 1fr); gap: 24px; }
 .ftr__cols p { font: 600 12px/1 var(--f-mono); letter-spacing: .14em; text-transform: uppercase; color: var(--muted); margin-bottom: 16px; }
 .ftr__cols a { display: block; padding: 5px 0; color: var(--ink); text-decoration: none; }
 .ftr__cols a:hover { color: var(--red); }

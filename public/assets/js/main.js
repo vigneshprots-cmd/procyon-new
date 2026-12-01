@@ -329,6 +329,8 @@
     audit: ['Talk to a senior architect', ['30 minutes, no sales script', 'A written plan within a week', 'Scope, timeline and a cost range', 'Yours to keep, zero obligation']],
     score: ['AI readiness check', ['Six questions about your platform', 'Instant result, no email needed', 'The three fixes that unlock AI agents', 'Benchmarked against real audits']],
     'Procyon Fusion ERP': ['Procyon Fusion demo', ['A walkthrough on your own use case', 'Sales to finance on one data model', 'A go-live plan in 2 to 4 weeks', 'Zero obligation']],
+    'XATZ': ['XATZ demo', ['A full run on one of the team\'s live roles', 'Zoya outreach and Zia interviews', 'A scored shortlist with transcripts', 'Zero obligation']],
+    'HEKMA': ['HEKMA feasibility study', ['One protocol, run against the network', 'Eligible patient counts and geography', 'A tiered report in five business days', 'Zero obligation']],
     'Procyon WFM': ['Procyon WFM demo', ['A live week on the operation\'s own lines and shifts', 'Rest, hours and certification rules enforced', 'Uncovered demand explained, not hidden', 'Zero obligation']],
     'Certified talent': ['Vetted profiles, fast', ['Tell us the role and seniority', 'Certified Salesforce or ServiceNow people', 'US, Canada or India time zones', 'By the seat or as a pod']]
   };
@@ -399,6 +401,8 @@
     'Faster delivery': ['Free 90-day plan', 'Request the 90-day delivery plan'],
     'Procyon Fusion ERP': ['Procyon Fusion ERP', 'Book a Procyon Fusion demo'],
     'Procyon WFM': ['Procyon WFM', 'Book a Procyon WFM demo'],
+    'XATZ': ['XATZ', 'Book a XATZ demo'],
+    'HEKMA': ['HEKMA', 'Request a HEKMA feasibility study'],
     'Certified talent': ['Certified talent', 'Name the role and seniority'],
     'Product engineering': ['Product engineering', 'Scope the product build']
   };
@@ -409,7 +413,7 @@
     if (auditF.classList.contains('is-done')) { auditF.reset(); auditF.classList.remove('is-done'); $('button[type=submit]', auditF).disabled = false; }
     $$('.is-invalid', auditF).forEach(function (f) { f.classList.remove('is-invalid'); });
     $('.qf__status', auditF).textContent = '';
-    var head = (fromHero || interest === 'Procyon Fusion ERP' || interest === 'Procyon WFM' || interest === 'Certified talent' || interest === 'Product engineering') && HEAD_FOR[interest];
+    var head = (fromHero || interest === 'Procyon Fusion ERP' || interest === 'Procyon WFM' || interest === 'XATZ' || interest === 'HEKMA' || interest === 'Certified talent' || interest === 'Product engineering') && HEAD_FOR[interest];
     lfK.textContent = opts.kicker || (head ? head[0] : 'Talk to a senior architect');
     lfT.textContent = opts.title || (head ? head[1] : 'Brief a senior architect');
     var sel = $('select[name="interest"]', auditF);

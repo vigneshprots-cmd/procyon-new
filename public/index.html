@@ -34,7 +34,7 @@
 <link rel="stylesheet" href="/assets/css/styles.css?v=40">
 <link rel="stylesheet" href="/assets/css/pages.css?v=22">
 <link rel="stylesheet" href="/assets/css/editorial.css?v=2">
-<link rel="stylesheet" href="/assets/css/aurora.css?v=6">
+<link rel="stylesheet" href="/assets/css/aurora.css?v=8">
 
 <script type="application/ld+json">
 {
@@ -99,9 +99,9 @@
     {
       "@type": "FAQPage", "@id": "https://procyonts.com/#faq",
       "mainEntity": [
-        { "@type": "Question", "name": "What does Procyon Technostructure do?", "acceptedAnswer": { "@type": "Answer", "text": "Procyon is an enterprise solution delivery partner. We audit, implement, integrate and run Salesforce and ServiceNow, connect them to your data and ERP, and deploy AI agents such as Agentforce and Now Assist inside them. We also supply certified Salesforce and ServiceNow talent and build Procyon Fusion, an ERP native to Salesforce." } },
+        { "@type": "Question", "name": "What does Procyon Technostructure do?", "acceptedAnswer": { "@type": "Answer", "text": "Procyon is an AI technology company. We engineer AI agents such as Agentforce and Now Assist into Salesforce and ServiceNow, build the data and integrations they depend on, and audit, implement and run the platforms themselves. We also build our own products: XATZ, AI agents that run hiring; HEKMA, AI that matches patients to clinical trials; Procyon Fusion, an ERP native to Salesforce; and Procyon WFM for shift scheduling." } },
         { "@type": "Question", "name": "What services does Procyon offer beyond Salesforce and ServiceNow?", "acceptedAnswer": { "@type": "Answer", "text": "Digital transformation, product engineering, enterprise web and mobility, application maintenance and support, cloud, and big data and analytics. One team can own the platform, the custom build around it and the support afterwards." } },
-        { "@type": "Question", "name": "Which industries does Procyon work in?", "acceptedAnswer": { "@type": "Answer", "text": "Mostly regulated, high-volume industries: healthcare and life sciences, financial services, public sector, retail and high tech. Procyon has also incubated two AI healthcare start-ups, Hekma and Akra." } },
+        { "@type": "Question", "name": "Which industries does Procyon work in?", "acceptedAnswer": { "@type": "Answer", "text": "Mostly regulated, high-volume industries: healthcare and life sciences, financial services, public sector, retail and high tech. Procyon has also incubated two AI healthcare ventures: HEKMA, which matches patients to clinical trials, and Akra." } },
         { "@type": "Question", "name": "What happens after I contact Procyon?", "acceptedAnswer": { "@type": "Answer", "text": "A senior architect replies within one business day, runs a 30-minute call on your platform and goals, then sends a written plan with scope, timeline and a cost range." } },
         { "@type": "Question", "name": "How fast can AI agents go live?", "acceptedAnswer": { "@type": "Answer", "text": "With Procyon's Agent Launch Kit, first Agentforce agents for lead qualification, case triage or self-service can be in production in under four weeks, provided the underlying data is in reasonable shape." } },
         { "@type": "Question", "name": "Can Procyon take over a failing implementation?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Rescue work is a large share of what we do. For ServiceNow, a typical tech-debt removal runs eight weeks. For Salesforce, we stabilize the org first, then rebuild what is blocking adoption." } },
@@ -128,26 +128,31 @@
       <ul class="nav__list">
         <li class="dd">
           <button class="nav__btn" aria-expanded="false" aria-controls="dd-pr">Products</button>
-          <div class="dd__panel dd__panel--prod" id="dd-pr" style="--n:2">
+          <div class="dd__panel dd__panel--cat" id="dd-pr">
             <p class="dd__prodk">Products built by Procyon</p>
-            <ul class="dd__prods">
-              <li><a class="pc pc--rf" href="/products/procyon-fusion">
-                <span class="pc__mark" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="16" cy="16" r="4.5"/><circle cx="16" cy="5" r="2.2"/><circle cx="25.5" cy="10.5" r="2.2"/><circle cx="25.5" cy="21.5" r="2.2"/><circle cx="16" cy="27" r="2.2"/><circle cx="6.5" cy="21.5" r="2.2"/><circle cx="6.5" cy="10.5" r="2.2"/><path d="M16 7.2v4.3M23.6 11.6l-3.7 2.2M23.6 20.4l-3.7-2.2M16 24.8v-4.3M8.4 20.4l3.7-2.2M8.4 11.6l3.7 2.2"/></svg></span>
-                <span class="pc__cat">AI-powered ERP</span>
-                <b class="pc__name">Procyon Fusion</b>
-                <span class="pc__d">Sales, accounting, inventory, procurement, projects, HR and portals on one Salesforce data model.</span>
-                <span class="pc__meta"><i>Native on Salesforce</i><i>Live in 2 to 4 weeks</i></span>
-                <em class="pc__go">Explore Procyon Fusion <i aria-hidden="true">&rarr;</i></em>
+            <ul class="dd__cat">
+              <li><a class="pc pc--xatz" href="/products/xatz">
+                <span class="pc__logo pc__logo--sq" aria-hidden="true"><img src="/assets/img/products/xatz-mark.png" alt="" width="64" height="64"></span>
+                <span class="pc__cat">AI recruiting</span>
+                <b class="pc__name">XATZ</b>
+                <span class="pc__d">AI agents source, call and interview candidates, then hand recruiters a scored shortlist.</span>
+                <span class="pc__meta"><i>Zoya and Zia agents</i><i>14 days free</i></span>
+                <em class="pc__go">Explore XATZ <i aria-hidden="true">&rarr;</i></em>
               </a></li>
-              <li><a class="pc pc--wfm" href="/products/procyon-wfm">
-                <span class="pc__mark" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="4" y="6.5" width="24" height="21" rx="3"/><path d="M4 12.5h24M10 4v5M22 4v5"/><path d="M9 17h4M15 17h4M21 17h2.5M9 22h4M15 22h2.5"/><path d="m19.5 21.5 1.8 1.8 3.4-3.6" stroke-width="2.1"/></svg></span>
-                <span class="pc__cat">Workforce management</span>
-                <b class="pc__name">Procyon WFM</b>
-                <span class="pc__d">Shift scheduling that enforces rest, hours and certification rules, then runs attendance, replacements and overtime.</span>
-                <span class="pc__meta"><i>Phone, kiosk and desktop</i><i>English and Arabic</i></span>
-                <em class="pc__go">Explore Procyon WFM <i aria-hidden="true">&rarr;</i></em>
+              <li><a class="pc pc--hekma" href="/products/hekma">
+                <span class="pc__logo" aria-hidden="true"><img src="/assets/img/products/hekma-logo.png" alt="" width="92" height="22"></span>
+                <span class="pc__cat">AI for clinical trials</span>
+                <b class="pc__name">HEKMA</b>
+                <span class="pc__d">Matches patients to clinical trials from real health data, then runs recruitment and the trial itself.</span>
+                <span class="pc__meta"><i>Population report in 5 days</i><i>HIPAA, 21 CFR Part 11</i></span>
+                <em class="pc__go">Explore HEKMA <i aria-hidden="true">&rarr;</i></em>
               </a></li>
             </ul>
+            <ul class="dd__more">
+              <li><a href="/products/procyon-fusion"><span class="pc__mark" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="16" cy="16" r="4.5"/><circle cx="16" cy="5" r="2.2"/><circle cx="25.5" cy="10.5" r="2.2"/><circle cx="25.5" cy="21.5" r="2.2"/><circle cx="16" cy="27" r="2.2"/><circle cx="6.5" cy="21.5" r="2.2"/><circle cx="6.5" cy="10.5" r="2.2"/><path d="M16 7.2v4.3M23.6 11.6l-3.7 2.2M23.6 20.4l-3.7-2.2M16 24.8v-4.3M8.4 20.4l3.7-2.2M8.4 11.6l3.7 2.2"/></svg></span><b>Procyon Fusion</b><span>AI-powered ERP native to Salesforce</span></a></li>
+              <li><a href="/products/procyon-wfm"><span class="pc__mark" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="4" y="6.5" width="24" height="21" rx="3"/><path d="M4 12.5h24M10 4v5M22 4v5"/><path d="M9 17h4M15 17h4M21 17h2.5M9 22h4M15 22h2.5"/><path d="m19.5 21.5 1.8 1.8 3.4-3.6" stroke-width="2.1"/></svg></span><b>Procyon WFM</b><span>Shift scheduling that enforces the rules</span></a></li>
+            </ul>
+            <a class="dd__all" href="/products">All products <i aria-hidden="true">&rarr;</i></a>
           </div>
         </li>
         <li class="dd">
@@ -263,7 +268,7 @@
 
   <div class="mnav" id="mnav" hidden>
     <div class="wrap mnav__in">
-      <details><summary>Products</summary><a href="/products/procyon-fusion">Procyon Fusion <small>AI-powered ERP</small></a><a href="/products/procyon-wfm">Procyon WFM <small>Workforce management</small></a></details>
+      <details><summary>Products</summary><a href="/products/xatz">XATZ <small>AI recruiting</small></a><a href="/products/hekma">HEKMA <small>AI for clinical trials</small></a><a href="/products/procyon-fusion">Procyon Fusion <small>AI-powered ERP</small></a><a href="/products/procyon-wfm">Procyon WFM <small>Workforce management</small></a><a href="/products">All products</a></details>
       <details><summary>Salesforce</summary><a href="/enterprise/salesforce/implementation">Implementation &amp; rollout</a><a href="/enterprise/salesforce/agentforce">Agentforce</a><a href="/enterprise/salesforce/data-cloud">Data Cloud &amp; integration</a><a href="/enterprise/salesforce/org-audit">Org audit &amp; rescue</a><a href="/enterprise/salesforce/managed-services">Managed services</a></details>
       <details><summary>ServiceNow</summary><a href="/enterprise/servicenow/platform-audit">Platform audit &amp; tech-debt removal</a><a href="/enterprise/servicenow/itsm-itom">ITSM, ITOM &amp; CMDB</a><a href="/enterprise/servicenow/security-risk">Security &amp; risk</a><a href="/enterprise/servicenow/now-assist">Now Assist &amp; AI agents</a><a href="/enterprise/servicenow/managed-services">Managed services</a></details>
       <details><summary>AI &amp; Data</summary><a href="/services/ai-ml">AI agents &amp; automation</a><a href="/ai-data/knowledge-assistants">Knowledge assistants</a><a href="/services/data-analytics">Data platforms &amp; analytics</a><a href="/solutions/enterprise-integration">Integration &amp; APIs</a><a href="/solutions/enterprise-application-modernization">Product engineering</a><a href="/services/cloud">Cloud transformation</a><a href="/services/cybersecurity">Cybersecurity &amp; compliance</a><a href="/services/government">Government solutions</a></details>
@@ -508,27 +513,35 @@
   </div>
 </section>
 
-<!-- ================= PROCYON FUSION ================= -->
-<section class="sx rfx" aria-labelledby="rf-h">
-  <div class="wrap rfx__in">
-    <div class="rfx__copy">
-      <p class="k3 rv">Product &middot; Procyon Fusion</p>
-      <h2 id="rf-h" class="rv">ERP, reimagined on Salesforce. <em>AI in every module.</em></h2>
-      <p class="pov__lede rv" data-d="1">Procyon Fusion runs sales, accounting, inventory, procurement, projects, HR and portals on one Salesforce data model, with AI agents working across every module. No sync jobs between CRM and ERP, because there is only one system.</p>
-      <dl class="rfx__stats rv" data-d="2">
-        <div><dt>2-4 wks</dt><dd>kickoff to go-live</dd></div>
-        <div><dt>20-60%</dt><dd>typical savings vs a patchwork stack</dd></div>
-        <div><dt>7</dt><dd>modules, one data model</dd></div>
-      </dl>
-      <div class="hx__ctas rv" data-d="3">
-        <a class="btn btn--red" href="#audit" data-open="audit" data-interest="Procyon Fusion ERP" data-track="rf_demo">Book a demo <i aria-hidden="true">&rarr;</i></a>
-        <a class="hx__link" href="/products/procyon-fusion">Explore Procyon Fusion <i aria-hidden="true">&rarr;</i></a>
-      </div>
+<!-- ================= PRODUCTS ================= -->
+<section class="sx" id="products" aria-labelledby="prod-h">
+  <div class="wrap">
+    <div class="sx__head sx__head--c">
+      <div><p class="k3 rv">Our products</p><h2 id="prod-h" class="rv">AI we build, <em>run and stand behind.</em></h2><p class="rv" data-d="1">The same engineers who put agents into client platforms build products of their own: agents that run hiring, AI that connects patients to clinical research, and enterprise software for the back office and the shop floor.</p></div>
     </div>
-    <div class="orb7 rv" data-d="1" aria-hidden="true">
-      <div class="orb7__ring"></div><div class="orb7__ring orb7__ring--2"></div>
-      <div class="orb7__core"><b>Procyon Fusion</b><span>AI-powered ERP</span></div>
-      <span class="orb7__m" style="--a:-90deg">Sales</span><span class="orb7__m" style="--a:-38.6deg">Accounting</span><span class="orb7__m" style="--a:12.8deg">Inventory</span><span class="orb7__m" style="--a:64.3deg">Procurement</span><span class="orb7__m" style="--a:115.7deg">Projects</span><span class="orb7__m" style="--a:167.1deg">HR</span><span class="orb7__m" style="--a:218.6deg">Portals</span>
+    <div class="pshow">
+      <a class="pflag pflag--xatz rv" href="/products/xatz">
+        <div class="pflag__top"><span class="pflag__cat">AI recruiting</span><span class="pc__logo pc__logo--sq" aria-hidden="true"><img src="/assets/img/products/xatz-mark.png" alt="" width="64" height="64" loading="lazy"></span></div>
+        <h3>XATZ</h3>
+        <p>Hiring, run by AI agents and decided by people. Zoya calls candidates, Zia interviews them, and recruiters get a scored shortlist in days, not weeks.</p>
+        <div class="pflag__vis"><ul class="pmini">
+          <li><b>Zoya</b><span>Called 41 candidates, <strong>11 interested</strong></span></li>
+          <li><b>Zia</b><span>Interviewed with a coding task, <strong>score 8.7</strong></span></li>
+          <li><b>You</b><span>Shortlist ready with transcripts, <strong>the hire is yours</strong></span></li>
+        </ul></div>
+        <em class="pc__go">Explore XATZ <i aria-hidden="true">&rarr;</i></em>
+      </a>
+      <a class="pflag pflag--hekma rv" data-d="1" href="/products/hekma">
+        <div class="pflag__top"><span class="pflag__cat">AI for clinical trials</span><span class="pc__logo" aria-hidden="true"><img src="/assets/img/products/hekma-logo.png" alt="" width="92" height="22" loading="lazy"></span></div>
+        <h3>HEKMA</h3>
+        <p>Every eligible patient, found before the trial starts. EHR-based matching, population reports in five days, pre-screened recruitment and a CTMS live in days.</p>
+        <div class="pflag__vis"><img src="/assets/img/products/hekma-trialgpt-results.webp" alt="HEKMA TrialGPT matched trials with compatibility scores" width="1400" height="840" loading="lazy"></div>
+        <em class="pc__go">Explore HEKMA <i aria-hidden="true">&rarr;</i></em>
+      </a>
+    </div>
+    <div class="pmore">
+      <a class="rv" href="/products/procyon-fusion"><span class="pc__mark" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="16" cy="16" r="4.5"/><circle cx="16" cy="5" r="2.2"/><circle cx="25.5" cy="10.5" r="2.2"/><circle cx="25.5" cy="21.5" r="2.2"/><circle cx="16" cy="27" r="2.2"/><circle cx="6.5" cy="21.5" r="2.2"/><circle cx="6.5" cy="10.5" r="2.2"/><path d="M16 7.2v4.3M23.6 11.6l-3.7 2.2M23.6 20.4l-3.7-2.2M16 24.8v-4.3M8.4 20.4l3.7-2.2M8.4 11.6l3.7 2.2"/></svg></span><small>AI-powered ERP</small><b>Procyon Fusion</b><span>Sales to HR on one Salesforce data model, live in 2 to 4 weeks.</span><i aria-hidden="true">&rarr;</i></a>
+      <a class="rv" data-d="1" href="/products/procyon-wfm"><span class="pc__mark" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="4" y="6.5" width="24" height="21" rx="3"/><path d="M4 12.5h24M10 4v5M22 4v5"/><path d="M9 17h4M15 17h4M21 17h2.5M9 22h4M15 22h2.5"/><path d="m19.5 21.5 1.8 1.8 3.4-3.6" stroke-width="2.1"/></svg></span><small>Workforce management</small><b>Procyon WFM</b><span>Shift schedules that cannot break rest, hours or certification rules.</span><i aria-hidden="true">&rarr;</i></a>
     </div>
   </div>
 </section>
@@ -567,13 +580,13 @@
   <div class="wrap faq__in">
     <h2 id="faq-h" class="rv"><em>Straight</em> answers.</h2>
     <div class="faq__list">
-      <details class="rv" open><summary>What does Procyon Technostructure do?</summary><p class="faq-a">Procyon is an AI technology company. We engineer AI agents such as Agentforce and Now Assist into Salesforce and ServiceNow, build the data and integrations they depend on, and audit, implement and run the platforms themselves. We also supply certified talent and build Procyon Fusion, an ERP native to Salesforce.</p></details>
+      <details class="rv" open><summary>What does Procyon Technostructure do?</summary><p class="faq-a">Procyon is an AI technology company. We engineer AI agents such as Agentforce and Now Assist into Salesforce and ServiceNow, build the data and integrations they depend on, and audit, implement and run the platforms themselves. We also build our own products: <a href="/products/xatz">XATZ</a>, AI agents that run hiring; <a href="/products/hekma">HEKMA</a>, AI that matches patients to clinical trials; Procyon Fusion, an ERP native to Salesforce; and Procyon WFM for shift scheduling.</p></details>
       <details class="rv"><summary>What services do you offer beyond Salesforce and ServiceNow?</summary><p class="faq-a">Digital transformation, product engineering, enterprise web and mobility, application maintenance and support, cloud, and big data and analytics. One team can own the platform, the custom build around it and the support afterwards.</p></details>
       <details class="rv"><summary>What happens after I reach out?</summary><p class="faq-a">A senior architect replies within one business day, runs a 30-minute call on your platform and goals, then sends a written plan with scope, timeline and a cost range. Yours to keep.</p></details>
       <details class="rv"><summary>How fast can AI agents go live?</summary><p class="faq-a">With our Agent Launch Kit, first agents for qualification, case triage or self-service can be in production in under four weeks, if the data underneath is sound. The first call tells you whether it is.</p></details>
       <details class="rv"><summary>Can you take over a failing implementation?</summary><p class="faq-a">Yes, rescue is a large share of our work. A typical ServiceNow tech-debt removal runs eight weeks. On Salesforce we stabilize the org first, then rebuild what is blocking adoption.</p></details>
       <details class="rv"><summary>Do you provide Salesforce and ServiceNow people?</summary><p class="faq-a">Yes. Certified admins, developers, consultants and architects, individually or as delivery pods, in US, Canadian or Indian time zones.</p></details>
-      <details class="rv"><summary>Which industries do you work in?</summary><p class="faq-a">Mostly regulated, high-volume ones: healthcare and life sciences, financial services, public sector, retail and high tech. We have also incubated two AI healthcare start-ups of our own, Hekma and Akra.</p></details>
+      <details class="rv"><summary>Which industries do you work in?</summary><p class="faq-a">Mostly regulated, high-volume ones: healthcare and life sciences, financial services, public sector, retail and high tech. We have also incubated two AI healthcare ventures of our own: <a href="/products/hekma">HEKMA</a>, which matches patients to clinical trials, and Akra.</p></details>
       <details class="rv"><summary>Are you a certified partner?</summary><p class="faq-a">We are a Salesforce Consulting Partner and a ServiceNow Implementation Partner, certified to ISO 27001 and ISO 9001:2015, with HIPAA-compliant delivery. Procyon is also WBE, NMSDC and SBE certified.</p></details>
     </div>
   </div>
@@ -657,6 +670,8 @@
               <option>Staff augmentation</option>
               <option>Procyon Fusion ERP</option>
               <option>Procyon WFM</option>
+              <option>XATZ</option>
+              <option>HEKMA</option>
               <option>Other</option>
             </select>
           </label>
@@ -695,7 +710,8 @@
       <nav class="ftr__cols" aria-label="Footer">
         <div><p>Salesforce</p><a href="/enterprise/salesforce/implementation">Implementation</a><a href="/enterprise/salesforce/agentforce">Agentforce</a><a href="/enterprise/salesforce/data-cloud">Data Cloud</a><a href="/enterprise/salesforce/org-audit">Org audit &amp; rescue</a><a href="/enterprise/salesforce/managed-services">Managed services</a></div>
         <div><p>ServiceNow</p><a href="/enterprise/servicenow/platform-audit">Platform audit</a><a href="/enterprise/servicenow/itsm-itom">ITSM &amp; ITOM</a><a href="/enterprise/servicenow/security-risk">Security &amp; risk</a><a href="/enterprise/servicenow/now-assist">Now Assist</a><a href="/enterprise/servicenow/managed-services">Managed services</a></div>
-        <div><p>AI, Data &amp; Build</p><a href="/services/ai-ml">AI agents</a><a href="/solutions/enterprise-integration">Integration</a><a href="/services/data-analytics">Data &amp; analytics</a><a href="/solutions/enterprise-application-modernization">Product engineering</a><a href="/services/cybersecurity">Cybersecurity</a><a href="/services/government">Government</a><a href="/services/staff-augmentation">Staff augmentation</a><a href="/products/procyon-fusion">Procyon Fusion ERP</a><a href="/products/procyon-wfm">Procyon WFM</a></div>
+        <div><p>AI, Data &amp; Build</p><a href="/services/ai-ml">AI agents</a><a href="/solutions/enterprise-integration">Integration</a><a href="/services/data-analytics">Data &amp; analytics</a><a href="/solutions/enterprise-application-modernization">Product engineering</a><a href="/services/cybersecurity">Cybersecurity</a><a href="/services/government">Government</a><a href="/services/staff-augmentation">Staff augmentation</a></div>
+        <div><p>Products</p><a href="/products/xatz">XATZ</a><a href="/products/hekma">HEKMA</a><a href="/products/procyon-fusion">Procyon Fusion</a><a href="/products/procyon-wfm">Procyon WFM</a><a href="/products">All products</a></div>
         <div><p>Company &amp; Insights</p><a href="/about">About</a><a href="/blog">Blog</a><a href="/case-studies">Case Studies</a><a href="/insights/events">Events</a><a href="/careers">Careers</a><a href="/contact">Contact</a></div>
       </nav>
     </div>
@@ -721,6 +737,6 @@
 
 <a class="sticky-cta" href="#audit" data-track="cta_sticky_mobile">Talk to an architect <i aria-hidden="true">&rarr;</i></a>
 
-<script src="/assets/js/main.js?v=33" defer></script>
+<script src="/assets/js/main.js?v=34" defer></script>
 </body>
 </html>
