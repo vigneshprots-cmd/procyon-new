@@ -17,7 +17,7 @@ const ROOT = path.join(__dirname, '..');
 const PUB = path.join(ROOT, 'public');
 const SRC = path.join(ROOT, 'src', 'pages');
 const SITE = 'https://procyonts.com';
-const VERSION = { css: 40, pages: 22, js: 34, ed: 2, au: 9 };
+const VERSION = { css: 40, pages: 22, js: 34, ed: 2, au: 10 };
 const TODAY = new Date().toISOString().slice(0, 10);
 
 const home = fs.readFileSync(path.join(PUB, 'index.html'), 'utf8').replace(/\r\n/g, '\n');
@@ -329,7 +329,7 @@ function render(meta, body) {
 <meta name="description" content="${esc(meta.description)}">
 <link rel="canonical" href="${url}">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
-<meta name="theme-color" content="#05060A">
+<meta name="theme-color" content="#FCFBF7">
 
 <meta property="og:type" content="${meta.article ? 'article' : 'website'}">${meta.article ? `
 <meta property="article:published_time" content="${meta.published}">
