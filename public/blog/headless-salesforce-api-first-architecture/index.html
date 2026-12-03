@@ -34,11 +34,11 @@
 
 <script>document.documentElement.classList.add('js')</script>
 <link rel="preload" href="/assets/fonts/montserrat-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/styles.css?v=40">
+<link rel="stylesheet" href="/assets/css/styles.css?v=41">
 <link rel="stylesheet" href="/assets/css/pages.css?v=22">
-<link rel="stylesheet" href="/assets/css/editorial.css?v=2">
+<link rel="stylesheet" href="/assets/css/editorial.css?v=3">
 <link rel="stylesheet" href="/assets/css/insights.css?v=22">
-<link rel="stylesheet" href="/assets/css/aurora.css?v=11">
+<link rel="stylesheet" href="/assets/css/aurora.css?v=17">
 
 <script type="application/ld+json">
 {
@@ -131,7 +131,7 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "On this pageOn this pageWhat 'headless' actually meansWhy this matters nowWeighing a move to API-first Salesforce?When do you actually need headless Salesforce?Headless vs traditional Salesforce: an honest comparisonThe architecture: how the pieces fitCommon failure patternsWant an architecture that decouples experience without losing control?How to get there without a big bangWhen internal teams can lead, and when to bring in a partnerKey takeawaysKeep Salesforce at the center, not the ceiling Headless Salesforce is an architecture that separates Salesforce as the governed system of record - its data, logic, and security - from the interfaces your users and customers actually touch. Instead of Salesforce rendering the screen, it exposes its capabilities as APIs that any front end can consume. For enterprises whose experiences increasingly live outside the platform, this shift is the difference between Salesforce keeping up and Salesforce becoming a bottleneck. * { box-sizing: border-box; } body { margin: 0; padding: 6px 16px; font-family: Arial, Helvetica, sans-serif; background: #ffffff; color: #000000; } .numbers-box { width: 100%; padding: 19px 22px 18px; border: 1px solid #45d9a2; border-radius: 14px; background: #effcf7; } .numbers-title { margin: 0 0 9px 0; color: #007a63; font-size: 14px; font-weight: 700; line-height: 1.3; letter-spacing: 0.5px; } .numbers-content { margin: 0; color: #000000; font-size: 16px; font-weight: 400; line-height: 1.75; } .numbers-content strong { color: #000000; font-weight: 700; } .numbers-content a { color: #008568; font-size: 16px; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 2px; } EXECUTIVE SUMMARY Traditional Salesforce architecture assumes the platform renders the user interface. Headless, or API-first, architecture drops that assumption: Salesforce becomes the governed core, and web apps, mobile apps, portals, kiosks, and voice assistants all read and write through APIs. You need it when customers meet your brand across many channels Salesforce does not natively render, when you need one source of truth across those surfaces, or when front-end teams must ship independently of platform release cycles. The main risk is governance - decoupling the experience can quietly decouple control - which is why the API layer, often managed with MuleSoft, must be designed as a product, not bolted on. What 'headless' actually means Borrowed from the content-management world, 'headless' separates the body from the head. The body is Salesforce as the system of record: customer, order, and case data, business logic, and the security and governance around it. The head is the interface a user touches. In a traditional setup, Salesforce draws that interface. In a headless setup, Salesforce exposes its capabilities through APIs, and any number of front ends consume them - all reading from and writing to one governed core. 'API-first' is the discipline that makes headless work. It means you design those APIs deliberately, as a durable product with versioning, documentation, and governance, rather than exposing endpoints ad hoc whenever a new channel needs data. The distinction matters: headless without API-first discipline is just a pile of integrations waiting to become the next generation of technical debt. Why this matters now Customer expectations have outrun the single-screen model. A modern enterprise customer might start on a marketing site, continue in a mobile app, get service through a chat assistant, and complete a purchase in an embedded checkout - none of which Salesforce renders. If each of those surfaces holds its own copy of customer data, you get drift, inconsistency, and a support team reconciling versions of the truth. API-first architecture puts one governed core behind all of them, so the customer sees a consistent brand and your teams work from one record. Weighing a move to API-first Salesforce? A short architecture session maps your channels and data flows and tells you honestly whether headless is justified for your estate - or whether a simpler path gets you there. Book a Salesforce Architecture Session When do you actually need headless Salesforce? Headless is a serious architectural commitment, not a default. The signals that justify it are specific: Customers interact with you across many channels that Salesforce does not natively render - mobile apps, partner portals, kiosks, IoT, or voice. You need a consistent experience and one source of truth across web, mobile, and partner surfaces. Product and engineering teams need to move at their own pace on the front end without waiting on platform release cycles. You are building composable architecture, where best-of-breed systems each do one job well and are wired together deliberately. You are exposing Salesforce data to AI agents or external applications that need programmatic, governed access. If none of these are true - if your users live inside Salesforce and the standard Lightning experience serves them well - headless adds complexity you do not need. The architecture earns its cost only when the experience genuinely has to live outside the platform. An honest partner will tell you when you do not need it. Headless vs traditional Salesforce: an honest comparison Consideration Traditional (Salesforce renders UI) Headless (API-first) Time to a standard UI Fast - use what ships Slower - you build the front end Multichannel experience Constrained to platform surfaces Consistent across any channel Front-end flexibility Bounded by the platform Full control of the experience Engineering skill required Admin and declarative-heavy Front-end and integration engineering Governance Centralized by default Must be designed into the API layer Total cost of ownership Lower for standard use Higher, justified by multichannel value Best fit Internal users, standard workflows Customer-facing, multichannel, composable The architecture: how the pieces fit A well-designed API-first Salesforce estate has three layers. The system of record is Salesforce, holding data, business logic, and security. The API and integration layer exposes that core as governed, versioned services - this is where an integration platform such as MuleSoft typically lives, providing the API management, security, and orchestration that the platform used to provide implicitly. The experience layer is the set of front ends - web, mobile, portal, assistant - each consuming the APIs without needing to know how the core is built. The value of this separation is that any layer can change without forcing a change in the others, as long as the API contract holds. THE GOVERNANCE YOU MUST NOT LOSE The central risk in going headless is that decoupling the experience quietly decouples the governance too. When many front ends hit your core through APIs, those APIs become the control plane - so security, rate limiting, versioning, and access policy have to be designed into the API layer, not assumed. This is exactly where a managed integration platform like MuleSoft earns its place: it restores the governance the monolithic platform used to provide for free. Skip this and you trade a rigid but safe architecture for a flexible but ungoverned one, which is a worse place to be. * { box-sizing: border-box; } body { margin: 0; padding: 18px 23px; font-family: Arial, Helvetica, sans-serif; background: #ffffff; color: #000000; } .cta-box { width: 100%; margin-top: 25px; padding: 20px 30px 30px 30px; border: 1px solid #10b981; border-radius: 14px; background: #dcfce9; } .cta-heading { margin: 0 0 8px 0; color: #006b5c; font-size: 18px; font-weight: 700; line-height: 1.4; } .cta-text { margin: 0 0 20px 0; color: #002b68; font-size: 16px; font-weight: 400; line-height: 1.75; } .cta-button { display: inline-block; padding: 16px 28px; border-radius: 30px; background: #10b981; color: #ffffff; font-size: 15px; font-weight: 700; line-height: 1; text-decoration: none; box-shadow: 0 8px 16px rgba(16, 185, 129, 0.25); } .cta-button:hover { text-decoration: none; } Common failure patterns Headless projects fail in predictable ways. Knowing them is half the defense: Going headless everywhere at once. A full re-architecture in one program is high-risk and usually stalls. Decouple one experience at a time. Treating APIs as an afterthought. Endpoints built ad hoc per channel become unmanageable. Design the API as a versioned product from the start. Losing the governance thread. Without deliberate API security and access control, you expose the core more broadly than anyone intended. Underestimating the front-end investment. You are now responsible for building and maintaining experiences the platform used to give you. Budget for it. Want an architecture that decouples experience without losing control? We design API-first Salesforce estates with governance built into the API layer - and we start with your highest-value channel, not a risky big-bang rebuild. Book a Salesforce Architecture Session How to get there without a big bang You do not have to go headless everywhere at once, and you should not. The pragmatic path is incremental: Pick the highest-value external experience. Usually a customer-facing channel where consistency and speed matter most. Design the APIs it needs as a product. Versioned, documented, secured, and governed from day one. Stand up the governance layer. Put API management and security in place before you expose the core widely. Prove the model, then extend. Once one experience runs cleanly on the API-first core, add the next, reusing the discipline you built. Enterprises that try to re-architect the whole estate in one program usually stall; those that decouple one experience at a time build the API discipline as they go and keep delivering value throughout. When internal teams can lead, and when to bring in a partner If you have strong integration architects and front-end engineers and a clear API governance model already, an internal team can lead a headless initiative. Most enterprises bring in a partner for one of three reasons: to establish the API governance and MuleSoft layer correctly the first time, to design the decoupling sequence so it delivers value early instead of stalling, or to avoid re-learning failure patterns that an experienced team has already seen. The decision is less about whether your team is capable and more about whether this is your first time doing it at enterprise scale. Key takeaways Headless Salesforce separates the governed core (data, logic, security) from the interfaces users touch, exposing capabilities as APIs. You need it when experiences live across many channels Salesforce does not render, or when front-end teams must move independently. The main risk is losing governance: security and access control must be designed into the API layer, often with MuleSoft. Adopt it incrementally - one high-value experience at a time - rather than in a single big-bang re-architecture. If your users live inside Salesforce and the standard UI serves them, headless adds needless cost. Related Articles Top 5 Salesforce technical debt patterns Build vs buy AI agents on Salesforce Enterprise integration solutions Enterprise application modernization Keep Salesforce at the center, not the ceiling See how we build composable, API-first architectures for US enterprises. Our Salesforce Practice Integration Solutions headless SalesforceAPI-firstMuleSoftcomposable architectureenterprise integration On this pageWhat 'headless' actually meansWhy this matters nowWeighing a move to API-first Salesforce?When do you actually need headless Salesforce?Headless vs traditional Salesforce: an honest comparisonThe architecture: how the pieces fitCommon failure patternsWant an architecture that decouples experience without losing control?How to get there without a big bangWhen internal teams can lead, and when to bring in a partnerKey takeawaysKeep Salesforce at the center, not the ceiling Architecture Apply this to the actual platform. A senior architect replies within one business day. Talk to a senior architect &rarr; ShareLinkedInXEmail Questions this article answers. What does headless Salesforce mean?",
+          "name": "On this pageOn this pageWhat 'headless' actually meansWhy this matters nowWeighing a move to API-first Salesforce?When do you actually need headless Salesforce?Headless vs traditional Salesforce: an honest comparisonThe architecture: how the pieces fitCommon failure patternsWant an architecture that decouples experience without losing control?How to get there without a big bangWhen internal teams can lead, and when to bring in a partnerKey takeawaysKeep Salesforce at the center, not the ceiling Headless Salesforce is an architecture that separates Salesforce as the governed system of record - its data, logic, and security - from the interfaces your users and customers actually touch. Instead of Salesforce rendering the screen, it exposes its capabilities as APIs that any front end can consume. For enterprises whose experiences increasingly live outside the platform, this shift is the difference between Salesforce keeping up and Salesforce becoming a bottleneck. * { box-sizing: border-box; } .numbers-box { width: 100%; padding: 19px 22px 18px; border: 1px solid #45d9a2; border-radius: 14px; background: #effcf7; --pw: #0F1B2D;} .numbers-title { margin: 0 0 9px 0; color: #007a63; font-size: 14px; font-weight: 700; line-height: 1.3; letter-spacing: 0.5px; } .numbers-content { margin: 0; color: #000000; font-size: 16px; font-weight: 400; line-height: 1.75; } .numbers-content strong { color: #000000; font-weight: 700; } .numbers-content a { color: #00785e; font-size: 16px; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 2px; } EXECUTIVE SUMMARY Traditional Salesforce architecture assumes the platform renders the user interface. Headless, or API-first, architecture drops that assumption: Salesforce becomes the governed core, and web apps, mobile apps, portals, kiosks, and voice assistants all read and write through APIs. You need it when customers meet your brand across many channels Salesforce does not natively render, when you need one source of truth across those surfaces, or when front-end teams must ship independently of platform release cycles. The main risk is governance - decoupling the experience can quietly decouple control - which is why the API layer, often managed with MuleSoft, must be designed as a product, not bolted on. What 'headless' actually means Borrowed from the content-management world, 'headless' separates the body from the head. The body is Salesforce as the system of record: customer, order, and case data, business logic, and the security and governance around it. The head is the interface a user touches. In a traditional setup, Salesforce draws that interface. In a headless setup, Salesforce exposes its capabilities through APIs, and any number of front ends consume them - all reading from and writing to one governed core. 'API-first' is the discipline that makes headless work. It means you design those APIs deliberately, as a durable product with versioning, documentation, and governance, rather than exposing endpoints ad hoc whenever a new channel needs data. The distinction matters: headless without API-first discipline is just a pile of integrations waiting to become the next generation of technical debt. Why this matters now Customer expectations have outrun the single-screen model. A modern enterprise customer might start on a marketing site, continue in a mobile app, get service through a chat assistant, and complete a purchase in an embedded checkout - none of which Salesforce renders. If each of those surfaces holds its own copy of customer data, you get drift, inconsistency, and a support team reconciling versions of the truth. API-first architecture puts one governed core behind all of them, so the customer sees a consistent brand and your teams work from one record. Weighing a move to API-first Salesforce? A short architecture session maps your channels and data flows and tells you honestly whether headless is justified for your estate - or whether a simpler path gets you there. Book a Salesforce Architecture Session When do you actually need headless Salesforce? Headless is a serious architectural commitment, not a default. The signals that justify it are specific: Customers interact with you across many channels that Salesforce does not natively render - mobile apps, partner portals, kiosks, IoT, or voice. You need a consistent experience and one source of truth across web, mobile, and partner surfaces. Product and engineering teams need to move at their own pace on the front end without waiting on platform release cycles. You are building composable architecture, where best-of-breed systems each do one job well and are wired together deliberately. You are exposing Salesforce data to AI agents or external applications that need programmatic, governed access. If none of these are true - if your users live inside Salesforce and the standard Lightning experience serves them well - headless adds complexity you do not need. The architecture earns its cost only when the experience genuinely has to live outside the platform. An honest partner will tell you when you do not need it. Headless vs traditional Salesforce: an honest comparison Consideration Traditional (Salesforce renders UI) Headless (API-first) Time to a standard UI Fast - use what ships Slower - you build the front end Multichannel experience Constrained to platform surfaces Consistent across any channel Front-end flexibility Bounded by the platform Full control of the experience Engineering skill required Admin and declarative-heavy Front-end and integration engineering Governance Centralized by default Must be designed into the API layer Total cost of ownership Lower for standard use Higher, justified by multichannel value Best fit Internal users, standard workflows Customer-facing, multichannel, composable The architecture: how the pieces fit A well-designed API-first Salesforce estate has three layers. The system of record is Salesforce, holding data, business logic, and security. The API and integration layer exposes that core as governed, versioned services - this is where an integration platform such as MuleSoft typically lives, providing the API management, security, and orchestration that the platform used to provide implicitly. The experience layer is the set of front ends - web, mobile, portal, assistant - each consuming the APIs without needing to know how the core is built. The value of this separation is that any layer can change without forcing a change in the others, as long as the API contract holds. THE GOVERNANCE YOU MUST NOT LOSE The central risk in going headless is that decoupling the experience quietly decouples the governance too. When many front ends hit your core through APIs, those APIs become the control plane - so security, rate limiting, versioning, and access policy have to be designed into the API layer, not assumed. This is exactly where a managed integration platform like MuleSoft earns its place: it restores the governance the monolithic platform used to provide for free. Skip this and you trade a rigid but safe architecture for a flexible but ungoverned one, which is a worse place to be. * { box-sizing: border-box; } .cta-box { width: 100%; margin-top: 25px; padding: 20px 30px 30px 30px; border: 1px solid #10b981; border-radius: 14px; background: #dcfce9; --pw: #0F1B2D;} .cta-heading { margin: 0 0 8px 0; color: #006b5c; font-size: 18px; font-weight: 700; line-height: 1.4; } .cta-text { margin: 0 0 20px 0; color: #002b68; font-size: 16px; font-weight: 400; line-height: 1.75; } .cta-button { display: inline-block; padding: 16px 28px; border-radius: 30px; background: #0a7653; color: var(--pw, #ffffff); font-size: 15px; font-weight: 700; line-height: 1; text-decoration: none; box-shadow: 0 8px 16px rgba(16, 185, 129, 0.25); --pw: #ffffff;} .cta-button:hover { text-decoration: none; } Common failure patterns Headless projects fail in predictable ways. Knowing them is half the defense: Going headless everywhere at once. A full re-architecture in one program is high-risk and usually stalls. Decouple one experience at a time. Treating APIs as an afterthought. Endpoints built ad hoc per channel become unmanageable. Design the API as a versioned product from the start. Losing the governance thread. Without deliberate API security and access control, you expose the core more broadly than anyone intended. Underestimating the front-end investment. You are now responsible for building and maintaining experiences the platform used to give you. Budget for it. Want an architecture that decouples experience without losing control? We design API-first Salesforce estates with governance built into the API layer - and we start with your highest-value channel, not a risky big-bang rebuild. Book a Salesforce Architecture Session How to get there without a big bang You do not have to go headless everywhere at once, and you should not. The pragmatic path is incremental: Pick the highest-value external experience. Usually a customer-facing channel where consistency and speed matter most. Design the APIs it needs as a product. Versioned, documented, secured, and governed from day one. Stand up the governance layer. Put API management and security in place before you expose the core widely. Prove the model, then extend. Once one experience runs cleanly on the API-first core, add the next, reusing the discipline you built. Enterprises that try to re-architect the whole estate in one program usually stall; those that decouple one experience at a time build the API discipline as they go and keep delivering value throughout. When internal teams can lead, and when to bring in a partner If you have strong integration architects and front-end engineers and a clear API governance model already, an internal team can lead a headless initiative. Most enterprises bring in a partner for one of three reasons: to establish the API governance and MuleSoft layer correctly the first time, to design the decoupling sequence so it delivers value early instead of stalling, or to avoid re-learning failure patterns that an experienced team has already seen. The decision is less about whether your team is capable and more about whether this is your first time doing it at enterprise scale. Key takeaways Headless Salesforce separates the governed core (data, logic, security) from the interfaces users touch, exposing capabilities as APIs. You need it when experiences live across many channels Salesforce does not render, or when front-end teams must move independently. The main risk is losing governance: security and access control must be designed into the API layer, often with MuleSoft. Adopt it incrementally - one high-value experience at a time - rather than in a single big-bang re-architecture. If your users live inside Salesforce and the standard UI serves them, headless adds needless cost. Related Articles Top 5 Salesforce technical debt patterns Build vs buy AI agents on Salesforce Enterprise integration solutions Enterprise application modernization Keep Salesforce at the center, not the ceiling See how we build composable, API-first architectures for US enterprises. Our Salesforce Practice Integration Solutions headless SalesforceAPI-firstMuleSoftcomposable architectureenterprise integration On this pageWhat 'headless' actually meansWhy this matters nowWeighing a move to API-first Salesforce?When do you actually need headless Salesforce?Headless vs traditional Salesforce: an honest comparisonThe architecture: how the pieces fitCommon failure patternsWant an architecture that decouples experience without losing control?How to get there without a big bangWhen internal teams can lead, and when to bring in a partnerKey takeawaysKeep Salesforce at the center, not the ceiling Architecture Apply this to the actual platform. A senior architect replies within one business day. Talk to a senior architect &rarr; ShareLinkedInXEmail Questions this article answers. What does headless Salesforce mean?",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Headless Salesforce means using Salesforce as the system of record and business-logic engine while delivering the user experience through separate front ends - web, mobile, portals, kiosks, or partner apps - that talk to Salesforce through APIs rather than its built-in UI. The head (presentation) is decoupled from the body (data and logic)."
@@ -353,21 +353,12 @@
       box-sizing: border-box;
     }
 
-    body {
-      margin: 0;
-      padding: 6px 16px;
-      font-family: Arial, Helvetica, sans-serif;
-      background: #ffffff;
-      color: #000000;
-    }
-
     .numbers-box {
       width: 100%;
       padding: 19px 22px 18px;
       border: 1px solid #45d9a2;
       border-radius: 14px;
-      background: #effcf7;
-    }
+      background: #effcf7; --pw: #0F1B2D;}
 
     .numbers-title {
       margin: 0 0 9px 0;
@@ -392,7 +383,7 @@
     }
 
     .numbers-content a {
-      color: #008568;
+      color: #00785e;
       font-size: 16px;
       text-decoration: underline;
       text-decoration-thickness: 1px;
@@ -407,15 +398,14 @@
   border-left: 4px solid #10b981;
   border-radius: 12px;
   font-family: Arial, Helvetica, sans-serif;
-  color: #073b66 !important;
-">
+  color: #073b66 !important; --pw: #0F1B2D;">
 
   <div style="
     margin: 0 0 12px 0;
     font-size: 14px;
     line-height: 1.4;
     font-weight: 700;
-    color: #008f68 !important;
+    color: #007857 !important;
     text-transform: uppercase;
   ">
     EXECUTIVE SUMMARY
@@ -449,8 +439,7 @@
   border: 1px solid #35d6a1;
   border-radius: 15px;
   font-family: Arial, Helvetica, sans-serif;
-  color: #073b66;
-">
+  color: #073b66; --pw: #0F1B2D;">
 
   <h2 style="
     margin: 0 0 14px 0;
@@ -475,14 +464,13 @@
      style="
        display: inline-block;
        padding: 16px 28px;
-       background-color: #10b981;
-       color: #ffffff;
+       background-color: #0a7653;
+       color: var(--pw, #ffffff);
        text-decoration: none;
        font-size: 15px;
        font-weight: 700;
        border-radius: 30px;
-       box-shadow: 0 8px 18px rgba(16, 185, 129, 0.25);
-     ">
+       box-shadow: 0 8px 18px rgba(16, 185, 129, 0.25); --pw: #ffffff;">
     Book a Salesforce Architecture Session
   </a>
 
@@ -495,12 +483,12 @@
   font-family: Arial, Helvetica, sans-serif;
   font-size: 16px;
   line-height: 1.75;
-  color: #ffffff !important;
+  color: var(--pw, #ffffff) !important;
 ">
 
   <p style="
     margin: 0 0 16px 0;
-    color: #ffffff !important;
+    color: var(--pw, #ffffff) !important;
   ">
     Headless is a serious architectural commitment, not a default. The signals that justify it are specific:
   </p>
@@ -508,40 +496,40 @@
   <ul style="
     margin: 0 0 16px 0;
     padding-left: 26px;
-    color: #ffffff !important;
+    color: var(--pw, #ffffff) !important;
   ">
 
     <li style="
       margin-bottom: 10px;
-      color: #ffffff !important;
+      color: var(--pw, #ffffff) !important;
     ">
       Customers interact with you across many channels that Salesforce does not natively render - mobile apps, partner portals, kiosks, IoT, or voice.
     </li>
 
     <li style="
       margin-bottom: 10px;
-      color: #ffffff !important;
+      color: var(--pw, #ffffff) !important;
     ">
       You need a consistent experience and one source of truth across web, mobile, and partner surfaces.
     </li>
 
     <li style="
       margin-bottom: 10px;
-      color: #ffffff !important;
+      color: var(--pw, #ffffff) !important;
     ">
       Product and engineering teams need to move at their own pace on the front end without waiting on platform release cycles.
     </li>
 
     <li style="
       margin-bottom: 10px;
-      color: #ffffff !important;
+      color: var(--pw, #ffffff) !important;
     ">
       You are building composable architecture, where best-of-breed systems each do one job well and are wired together deliberately.
     </li>
 
     <li style="
       margin-bottom: 0;
-      color: #ffffff !important;
+      color: var(--pw, #ffffff) !important;
     ">
       You are exposing Salesforce data to AI agents or external applications that need programmatic, governed access.
     </li>
@@ -550,7 +538,7 @@
 
   <p style="
     margin: 0;
-    color: #ffffff !important;
+    color: var(--pw, #ffffff) !important;
   ">
     If none of these are true - if your users live inside Salesforce and the standard Lightning experience serves them well - headless adds complexity you do not need. The architecture earns its cost only when the experience genuinely has to live outside the platform. An honest partner will tell you when you do not need it.
   </p>
@@ -572,21 +560,21 @@
     border-spacing: 0;
     font-size: 15px;
     line-height: 1.55;
-    color: #ffffff !important;
+    color: var(--pw, #ffffff) !important;
     border-radius: 10px;
     overflow: hidden;
     box-shadow: 0 2px 8px rgba(0,0,0,0.08);
   ">
 
     <thead>
-      <tr style="background-color: #07805f;">
-        <th style="padding: 14px 15px; text-align: left; font-weight: 700; color: #ffffff !important;">
+      <tr style="background-color: #07805f; --pw: #ffffff;">
+        <th style="padding: 14px 15px; text-align: left; font-weight: 700; color: var(--pw, #ffffff) !important;">
           Consideration
         </th>
-        <th style="padding: 14px 15px; text-align: left; font-weight: 700; color: #ffffff !important;">
+        <th style="padding: 14px 15px; text-align: left; font-weight: 700; color: var(--pw, #ffffff) !important;">
           Traditional (Salesforce renders UI)
         </th>
-        <th style="padding: 14px 15px; text-align: left; font-weight: 700; color: #ffffff !important;">
+        <th style="padding: 14px 15px; text-align: left; font-weight: 700; color: var(--pw, #ffffff) !important;">
           Headless (API-first)
         </th>
       </tr>
@@ -595,85 +583,85 @@
     <tbody>
 
       <tr>
-        <td style="padding: 14px 15px; border-bottom: 1px solid rgba(255,255,255,0.25); color: #ffffff !important;">
+        <td style="padding: 14px 15px; border-bottom: 1px solid rgba(255,255,255,0.25); color: var(--pw, #ffffff) !important;">
           Time to a standard UI
         </td>
-        <td style="padding: 14px 15px; border-bottom: 1px solid rgba(255,255,255,0.25); color: #ffffff !important;">
+        <td style="padding: 14px 15px; border-bottom: 1px solid rgba(255,255,255,0.25); color: var(--pw, #ffffff) !important;">
           Fast - use what ships
         </td>
-        <td style="padding: 14px 15px; border-bottom: 1px solid rgba(255,255,255,0.25); color: #ffffff !important;">
+        <td style="padding: 14px 15px; border-bottom: 1px solid rgba(255,255,255,0.25); color: var(--pw, #ffffff) !important;">
           Slower - you build the front end
         </td>
       </tr>
 
       <tr style="background-color: rgba(255,255,255,0.04);">
-        <td style="padding: 14px 15px; border-bottom: 1px solid rgba(255,255,255,0.25); color: #ffffff !important;">
+        <td style="padding: 14px 15px; border-bottom: 1px solid rgba(255,255,255,0.25); color: var(--pw, #ffffff) !important;">
           Multichannel experience
         </td>
-        <td style="padding: 14px 15px; border-bottom: 1px solid rgba(255,255,255,0.25); color: #ffffff !important;">
+        <td style="padding: 14px 15px; border-bottom: 1px solid rgba(255,255,255,0.25); color: var(--pw, #ffffff) !important;">
           Constrained to platform surfaces
         </td>
-        <td style="padding: 14px 15px; border-bottom: 1px solid rgba(255,255,255,0.25); color: #ffffff !important;">
+        <td style="padding: 14px 15px; border-bottom: 1px solid rgba(255,255,255,0.25); color: var(--pw, #ffffff) !important;">
           Consistent across any channel
         </td>
       </tr>
 
       <tr>
-        <td style="padding: 14px 15px; border-bottom: 1px solid rgba(255,255,255,0.25); color: #ffffff !important;">
+        <td style="padding: 14px 15px; border-bottom: 1px solid rgba(255,255,255,0.25); color: var(--pw, #ffffff) !important;">
           Front-end flexibility
         </td>
-        <td style="padding: 14px 15px; border-bottom: 1px solid rgba(255,255,255,0.25); color: #ffffff !important;">
+        <td style="padding: 14px 15px; border-bottom: 1px solid rgba(255,255,255,0.25); color: var(--pw, #ffffff) !important;">
           Bounded by the platform
         </td>
-        <td style="padding: 14px 15px; border-bottom: 1px solid rgba(255,255,255,0.25); color: #ffffff !important;">
+        <td style="padding: 14px 15px; border-bottom: 1px solid rgba(255,255,255,0.25); color: var(--pw, #ffffff) !important;">
           Full control of the experience
         </td>
       </tr>
 
       <tr style="background-color: rgba(255,255,255,0.04);">
-        <td style="padding: 14px 15px; border-bottom: 1px solid rgba(255,255,255,0.25); color: #ffffff !important;">
+        <td style="padding: 14px 15px; border-bottom: 1px solid rgba(255,255,255,0.25); color: var(--pw, #ffffff) !important;">
           Engineering skill required
         </td>
-        <td style="padding: 14px 15px; border-bottom: 1px solid rgba(255,255,255,0.25); color: #ffffff !important;">
+        <td style="padding: 14px 15px; border-bottom: 1px solid rgba(255,255,255,0.25); color: var(--pw, #ffffff) !important;">
           Admin and declarative-heavy
         </td>
-        <td style="padding: 14px 15px; border-bottom: 1px solid rgba(255,255,255,0.25); color: #ffffff !important;">
+        <td style="padding: 14px 15px; border-bottom: 1px solid rgba(255,255,255,0.25); color: var(--pw, #ffffff) !important;">
           Front-end and integration engineering
         </td>
       </tr>
 
       <tr>
-        <td style="padding: 14px 15px; border-bottom: 1px solid rgba(255,255,255,0.25); color: #ffffff !important;">
+        <td style="padding: 14px 15px; border-bottom: 1px solid rgba(255,255,255,0.25); color: var(--pw, #ffffff) !important;">
           Governance
         </td>
-        <td style="padding: 14px 15px; border-bottom: 1px solid rgba(255,255,255,0.25); color: #ffffff !important;">
+        <td style="padding: 14px 15px; border-bottom: 1px solid rgba(255,255,255,0.25); color: var(--pw, #ffffff) !important;">
           Centralized by default
         </td>
-        <td style="padding: 14px 15px; border-bottom: 1px solid rgba(255,255,255,0.25); color: #ffffff !important;">
+        <td style="padding: 14px 15px; border-bottom: 1px solid rgba(255,255,255,0.25); color: var(--pw, #ffffff) !important;">
           Must be designed into the API layer
         </td>
       </tr>
 
       <tr style="background-color: rgba(255,255,255,0.04);">
-        <td style="padding: 14px 15px; border-bottom: 1px solid rgba(255,255,255,0.25); color: #ffffff !important;">
+        <td style="padding: 14px 15px; border-bottom: 1px solid rgba(255,255,255,0.25); color: var(--pw, #ffffff) !important;">
           Total cost of ownership
         </td>
-        <td style="padding: 14px 15px; border-bottom: 1px solid rgba(255,255,255,0.25); color: #ffffff !important;">
+        <td style="padding: 14px 15px; border-bottom: 1px solid rgba(255,255,255,0.25); color: var(--pw, #ffffff) !important;">
           Lower for standard use
         </td>
-        <td style="padding: 14px 15px; border-bottom: 1px solid rgba(255,255,255,0.25); color: #ffffff !important;">
+        <td style="padding: 14px 15px; border-bottom: 1px solid rgba(255,255,255,0.25); color: var(--pw, #ffffff) !important;">
           Higher, justified by multichannel value
         </td>
       </tr>
 
       <tr>
-        <td style="padding: 14px 15px; color: #ffffff !important;">
+        <td style="padding: 14px 15px; color: var(--pw, #ffffff) !important;">
           Best fit
         </td>
-        <td style="padding: 14px 15px; color: #ffffff !important;">
+        <td style="padding: 14px 15px; color: var(--pw, #ffffff) !important;">
           Internal users, standard workflows
         </td>
-        <td style="padding: 14px 15px; color: #ffffff !important;">
+        <td style="padding: 14px 15px; color: var(--pw, #ffffff) !important;">
           Customer-facing, multichannel, composable
         </td>
       </tr>
@@ -694,15 +682,14 @@
   border-left: 4px solid #10b981;
   border-radius: 12px;
   font-family: Arial, Helvetica, sans-serif;
-  color: #073b66 !important;
-">
+  color: #073b66 !important; --pw: #0F1B2D;">
 
   <div style="
     margin: 0 0 12px 0;
     font-size: 14px;
     line-height: 1.4;
     font-weight: 700;
-    color: #008f68 !important;
+    color: #007857 !important;
     text-transform: uppercase;
   ">
     THE GOVERNANCE YOU MUST NOT LOSE
@@ -724,22 +711,13 @@
       box-sizing: border-box;
     }
 
-    body {
-      margin: 0;
-      padding: 18px 23px;
-      font-family: Arial, Helvetica, sans-serif;
-      background: #ffffff;
-      color: #000000;
-    }
-
     .cta-box {
       width: 100%;
       margin-top: 25px;
       padding: 20px 30px 30px 30px;
       border: 1px solid #10b981;
       border-radius: 14px;
-      background: #dcfce9;
-    }
+      background: #dcfce9; --pw: #0F1B2D;}
 
     .cta-heading {
       margin: 0 0 8px 0;
@@ -761,14 +739,13 @@
       display: inline-block;
       padding: 16px 28px;
       border-radius: 30px;
-      background: #10b981;
-      color: #ffffff;
+      background: #0a7653;
+      color: var(--pw, #ffffff);
       font-size: 15px;
       font-weight: 700;
       line-height: 1;
       text-decoration: none;
-      box-shadow: 0 8px 16px rgba(16, 185, 129, 0.25);
-    }
+      box-shadow: 0 8px 16px rgba(16, 185, 129, 0.25); --pw: #ffffff;}
 
     .cta-button:hover {
       text-decoration: none;
@@ -782,12 +759,12 @@
   font-family: Arial, Helvetica, sans-serif;
   font-size: 16px;
   line-height: 1.75;
-  color: #ffffff !important;
+  color: var(--pw, #ffffff) !important;
 ">
 
   <p style="
     margin: 0 0 16px 0;
-    color: #ffffff !important;
+    color: var(--pw, #ffffff) !important;
   ">
     Headless projects fail in predictable ways. Knowing them is half the defense:
   </p>
@@ -795,38 +772,38 @@
   <ul style="
     margin: 0;
     padding-left: 26px;
-    color: #ffffff !important;
+    color: var(--pw, #ffffff) !important;
   ">
 
     <li style="
       margin-bottom: 10px;
-      color: #ffffff !important;
+      color: var(--pw, #ffffff) !important;
     ">
-      <strong style="color: #ffffff !important;">Going headless everywhere at once.</strong>
+      <strong style="color: var(--pw, #ffffff) !important;">Going headless everywhere at once.</strong>
       A full re-architecture in one program is high-risk and usually stalls. Decouple one experience at a time.
     </li>
 
     <li style="
       margin-bottom: 10px;
-      color: #ffffff !important;
+      color: var(--pw, #ffffff) !important;
     ">
-      <strong style="color: #ffffff !important;">Treating APIs as an afterthought.</strong>
+      <strong style="color: var(--pw, #ffffff) !important;">Treating APIs as an afterthought.</strong>
       Endpoints built ad hoc per channel become unmanageable. Design the API as a versioned product from the start.
     </li>
 
     <li style="
       margin-bottom: 10px;
-      color: #ffffff !important;
+      color: var(--pw, #ffffff) !important;
     ">
-      <strong style="color: #ffffff !important;">Losing the governance thread.</strong>
+      <strong style="color: var(--pw, #ffffff) !important;">Losing the governance thread.</strong>
       Without deliberate API security and access control, you expose the core more broadly than anyone intended.
     </li>
 
     <li style="
       margin-bottom: 0;
-      color: #ffffff !important;
+      color: var(--pw, #ffffff) !important;
     ">
-      <strong style="color: #ffffff !important;">Underestimating the front-end investment.</strong>
+      <strong style="color: var(--pw, #ffffff) !important;">Underestimating the front-end investment.</strong>
       You are now responsible for building and maintaining experiences the platform used to give you. Budget for it.
     </li>
 
@@ -841,8 +818,7 @@
   border: 1px solid #35d6a1;
   border-radius: 15px;
   font-family: Arial, Helvetica, sans-serif;
-  color: #073b66;
-">
+  color: #073b66; --pw: #0F1B2D;">
 
   <h2 style="
     margin: 0 0 14px 0;
@@ -867,14 +843,13 @@
      style="
        display: inline-block;
        padding: 16px 28px;
-       background-color: #10b981;
-       color: #ffffff;
+       background-color: #0a7653;
+       color: var(--pw, #ffffff);
        text-decoration: none;
        font-size: 15px;
        font-weight: 700;
        border-radius: 30px;
-       box-shadow: 0 8px 18px rgba(16, 185, 129, 0.25);
-     ">
+       box-shadow: 0 8px 18px rgba(16, 185, 129, 0.25); --pw: #ffffff;">
     Book a Salesforce Architecture Session
   </a>
 
@@ -887,12 +862,12 @@
   font-family: Arial, Helvetica, sans-serif;
   font-size: 16px;
   line-height: 1.75;
-  color: #ffffff !important;
+  color: var(--pw, #ffffff) !important;
 ">
 
   <p style="
     margin: 0 0 16px 0;
-    color: #ffffff !important;
+    color: var(--pw, #ffffff) !important;
   ">
     You do not have to go headless everywhere at once, and you should not. The pragmatic path is incremental:
   </p>
@@ -900,42 +875,42 @@
   <ol style="
     margin: 0 0 18px 0;
     padding-left: 28px;
-    color: #ffffff !important;
+    color: var(--pw, #ffffff) !important;
   ">
 
     <li style="
       margin-bottom: 10px;
       padding-left: 2px;
-      color: #ffffff !important;
+      color: var(--pw, #ffffff) !important;
     ">
-      <strong style="color: #ffffff !important;">Pick the highest-value external experience.</strong>
+      <strong style="color: var(--pw, #ffffff) !important;">Pick the highest-value external experience.</strong>
       Usually a customer-facing channel where consistency and speed matter most.
     </li>
 
     <li style="
       margin-bottom: 10px;
       padding-left: 2px;
-      color: #ffffff !important;
+      color: var(--pw, #ffffff) !important;
     ">
-      <strong style="color: #ffffff !important;">Design the APIs it needs as a product.</strong>
+      <strong style="color: var(--pw, #ffffff) !important;">Design the APIs it needs as a product.</strong>
       Versioned, documented, secured, and governed from day one.
     </li>
 
     <li style="
       margin-bottom: 10px;
       padding-left: 2px;
-      color: #ffffff !important;
+      color: var(--pw, #ffffff) !important;
     ">
-      <strong style="color: #ffffff !important;">Stand up the governance layer.</strong>
+      <strong style="color: var(--pw, #ffffff) !important;">Stand up the governance layer.</strong>
       Put API management and security in place before you expose the core widely.
     </li>
 
     <li style="
       margin-bottom: 0;
       padding-left: 2px;
-      color: #ffffff !important;
+      color: var(--pw, #ffffff) !important;
     ">
-      <strong style="color: #ffffff !important;">Prove the model, then extend.</strong>
+      <strong style="color: var(--pw, #ffffff) !important;">Prove the model, then extend.</strong>
       Once one experience runs cleanly on the API-first core, add the next, reusing the discipline you built.
     </li>
 
@@ -943,7 +918,7 @@
 
   <p style="
     margin: 0;
-    color: #ffffff !important;
+    color: var(--pw, #ffffff) !important;
   ">
     Enterprises that try to re-architect the whole estate in one program usually stall; those that decouple one experience at a time build the API discipline as they go and keep delivering value throughout.
   </p>
@@ -961,46 +936,46 @@
   font-family: Arial, Helvetica, sans-serif;
   font-size: 16px;
   line-height: 1.75;
-  color: #ffffff !important;
+  color: var(--pw, #ffffff) !important;
 ">
 
   <ul style="
     margin: 0;
     padding-left: 26px;
-    color: #ffffff !important;
+    color: var(--pw, #ffffff) !important;
   ">
 
     <li style="
       margin-bottom: 10px;
-      color: #ffffff !important;
+      color: var(--pw, #ffffff) !important;
     ">
       Headless Salesforce separates the governed core (data, logic, security) from the interfaces users touch, exposing capabilities as APIs.
     </li>
 
     <li style="
       margin-bottom: 10px;
-      color: #ffffff !important;
+      color: var(--pw, #ffffff) !important;
     ">
       You need it when experiences live across many channels Salesforce does not render, or when front-end teams must move independently.
     </li>
 
     <li style="
       margin-bottom: 10px;
-      color: #ffffff !important;
+      color: var(--pw, #ffffff) !important;
     ">
       The main risk is losing governance: security and access control must be designed into the API layer, often with MuleSoft.
     </li>
 
     <li style="
       margin-bottom: 10px;
-      color: #ffffff !important;
+      color: var(--pw, #ffffff) !important;
     ">
       Adopt it incrementally - one high-value experience at a time - rather than in a single big-bang re-architecture.
     </li>
 
     <li style="
       margin-bottom: 0;
-      color: #ffffff !important;
+      color: var(--pw, #ffffff) !important;
     ">
       If your users live inside Salesforce and the standard UI serves them, headless adds needless cost.
     </li>
@@ -1016,8 +991,7 @@
   background: #f8f9fa;
   border-radius: 12px;
   font-family: Arial, Helvetica, sans-serif;
-  box-sizing: border-box;
-">
+  box-sizing: border-box; --pw: #0F1B2D;">
 
   <h3 style="
     margin: 0 0 14px 0;
@@ -1040,7 +1014,7 @@
 
     <li>
       <a href="/blog/salesforce-technical-debt-patterns" style="
-          color: #008568;
+          color: #00785e;
           text-decoration: underline;
           text-decoration-thickness: 1px;
           text-underline-offset: 2px;
@@ -1049,7 +1023,7 @@
 
     <li>
       <a href="/blog/build-vs-buy-ai-agents-salesforce" style="
-          color: #008568;
+          color: #00785e;
           text-decoration: underline;
           text-decoration-thickness: 1px;
           text-underline-offset: 2px;
@@ -1058,7 +1032,7 @@
 
     <li>
       <a href="/solutions/enterprise-integration" style="
-          color: #008568;
+          color: #00785e;
           text-decoration: underline;
           text-decoration-thickness: 1px;
           text-underline-offset: 2px;
@@ -1067,7 +1041,7 @@
 
     <li>
       <a href="/solutions/enterprise-application-modernization" style="
-          color: #008568;
+          color: #00785e;
           text-decoration: underline;
           text-decoration-thickness: 1px;
           text-underline-offset: 2px;
@@ -1082,17 +1056,16 @@
   width: 100%;
   margin: 0;
   padding: 50px 30px;
-  background: linear-gradient(135deg, #087f5b, #12b981);
+  background: linear-gradient(135deg, #087f5b, #0c7653);
   border-radius: 18px;
   font-family: Arial, Helvetica, sans-serif;
   box-sizing: border-box;
-  text-align: center;
-">
+  text-align: center; --pw: #ffffff;">
 
   <h2 style="
     margin: 0 0 28px 0;
     padding: 0;
-    color: #ffffff;
+    color: var(--pw, #ffffff);
     font-size: 24px;
     font-weight: 700;
     line-height: 1.3;
@@ -1104,7 +1077,7 @@
     margin: 0 auto 28px auto;
     padding: 0;
     max-width: 680px;
-    color: #ffffff;
+    color: var(--pw, #ffffff);
     font-size: 16px;
     font-weight: 400;
     line-height: 1.7;
@@ -1130,14 +1103,13 @@
         font-size: 15px;
         font-weight: 700;
         line-height: 1.2;
-        text-decoration: none;
-      ">Our Salesforce Practice</a>
+        text-decoration: none; --pw: #0F1B2D;">Our Salesforce Practice</a>
 
     <a href="/solutions/enterprise-integration" style="
         display: inline-block;
         padding: 15px 28px;
         background: transparent;
-        color: #ffffff;
+        color: var(--pw, #ffffff);
         border: 2px solid rgba(255,255,255,0.75);
         border-radius: 30px;
         font-size: 15px;

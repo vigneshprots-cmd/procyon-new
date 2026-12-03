@@ -34,11 +34,11 @@
 
 <script>document.documentElement.classList.add('js')</script>
 <link rel="preload" href="/assets/fonts/montserrat-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/styles.css?v=40">
+<link rel="stylesheet" href="/assets/css/styles.css?v=41">
 <link rel="stylesheet" href="/assets/css/pages.css?v=22">
-<link rel="stylesheet" href="/assets/css/editorial.css?v=2">
+<link rel="stylesheet" href="/assets/css/editorial.css?v=3">
 <link rel="stylesheet" href="/assets/css/insights.css?v=22">
-<link rel="stylesheet" href="/assets/css/aurora.css?v=11">
+<link rel="stylesheet" href="/assets/css/aurora.css?v=17">
 
 <script type="application/ld+json">
 {
@@ -131,7 +131,7 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "On this pageOn this pageWhat Agentforce Implementation Actually InvolvesA Realistic Implementation TimelineThe Five Pitfalls That Stall Agentforce ProjectsIn-House or Partner? An Honest AnswerHow Procyon Approaches Agentforce ImplementationScope your Agentforce project with real numbersReady to scope your Agentforce project the right way? Every Agentforce demo looks the same: a clean sandbox, a scripted question, a perfect answer, and a room full of nodding heads. Then the project starts, and the org you actually have - ten years of custom fields, three regional data models, a support queue nobody has fully mapped - shows up to the meeting too. If you are evaluating an Agentforce implementation, you do not need another slide deck about the future of autonomous agents. You need a straight answer to two questions: how long will this actually take, and what is most likely to go wrong. This guide answers both, based on the patterns we see across enterprise and mid-market Salesforce implementations. BY THE NUMBERS Agentforce has crossed $1 billion in ARR, and Gartner expects 40% of enterprise applications to embed task-specific AI agents soon, up from under 5% a year earlier - even as Gartner projects over 40% of agentic projects will be scrapped by 2027. The gap between adoption and durable results is exactly what implementation discipline closes. Source: Salesforce Ben · Gartner .by-the-numbers { width: 100%; max-width: 965px; box-sizing: border-box; margin: 0 auto; padding: 26px 28px 27px; border: 1px solid #43dba3; border-radius: 16px; background: #edfaf5; font-family: Arial, Helvetica, sans-serif; } .by-the-numbers__label { margin: 0 0 14px; color: #007a55; font-size: 16px; line-height: 1.2; font-weight: 700; letter-spacing: 0.2px; } .by-the-numbers__text { margin: 0; color: #17324d; font-size: 16px; line-height: 1.7; font-weight: 400; } .by-the-numbers__text strong { font-weight: 700; color: #17324d; } .by-the-numbers__source { white-space: nowrap; } .by-the-numbers__source a { color: #007a63; text-decoration: underline; text-underline-offset: 2px; } .by-the-numbers__source a:hover { text-decoration-thickness: 2px; } @media (max-width: 768px) { .by-the-numbers { padding: 22px 20px 23px; border-radius: 14px; } .by-the-numbers__text { font-size: 16px; line-height: 1.7; } .by-the-numbers__source { white-space: normal; } } What Agentforce Implementation Actually Involves A demo shows you one topic, one action, one clean answer. A production implementation involves several layers that rarely appear in a sales conversation, and each has a timeline of its own. Data layer readiness - the records, fields, and relationships the agent will read from and write to.Topics and actions design - scoping exactly what the agent is allowed to attempt, and where it must hand off to a human.Guardrails and approval logic - the rules that stop an agent from taking an action it technically can but should not.Integration with backend systems - ERPs, billing platforms, ticketing systems, and any system of record the agent needs to touch.Testing against real data shapes - not the ten clean records in the demo, but the messy 20% that breaks assumptions.Change management - getting the humans who work alongside the agent to trust it and escalate correctly. Every one of these layers takes time and effort. Skipping any of them does not make the project faster - it just pushes the work to after go-live, when it is far harder to fix. If you want the foundational view first, our Enterprise Agent-Readiness Checklist is the place to start. REALITY CHECK The biggest variable in any Agentforce project is not the platform - it is the condition of your data and the number of systems the agent must integrate with. Teams that clean up data before scoping consistently move faster, because remediation done reactively mid-project always sets the timeline back further than remediation done as step one. .reality-check { width: 100%; max-width: 965px; box-sizing: border-box; margin: 0 auto; padding: 29px 30px 27px 31px; border-left: 5px solid #2864f0; border-radius: 16px; background: #edf4ff; font-family: Arial, Helvetica, sans-serif; } .reality-check__label { margin: 0 0 15px; color: #1744b5; font-size: 16px; line-height: 1.2; font-weight: 700; letter-spacing: 0.2px; } .reality-check__text { margin: 0; color: #172f4d; font-size: 16px; line-height: 1.9; font-weight: 400; } @media (max-width: 768px) { .reality-check { padding: 24px 20px 24px 25px; border-radius: 14px; } .reality-check__text { font-size: 16px; line-height: 1.7; } } A Realistic Implementation Timeline A well-run enterprise Agentforce implementation typically moves through five phases. Timelines vary with scope, but this is the shape we plan against. PhaseTypical durationWhat happens1. Discovery & data audit2-3 weeksMap data quality, systems, and one high-value use case2. Pilot design & topic mapping3-4 weeksDefine scope, guardrails, and escalation paths3. Integration & guardrails build4-6 weeksConnect backend systems, build approval logic4. Pilot testing2-4 weeksRun against real data with a small user group5. Production rollout4-8 weeksPhased expansion, training, monitoring in place End to end, that is roughly 15 to 25 weeks for a first production use case - not the 'live by next quarter' timeline often implied in vendor conversations. Subsequent use cases move faster once the data layer and guardrail framework already exist. For the phase-by-phase detail of scaling past the first use case, see our 90-day roadmap from pilot to production. The Five Pitfalls That Stall Agentforce Projects 1 Data readiness gets underestimated Teams assume 'our CRM data is fine' because reports run without errors. Reports tolerate messy data; agents do not. An agent acting on a duplicate or stale record produces a confident wrong answer, which is worse than no answer. 2 Governance and guardrails are an afterthought It is common to design what the agent should do and skip designing what it must never do. Guardrails bolted on after a near-miss are far harder and riskier to retrofit than guardrails designed into the topic scope from day one. 3 Integration debt shows up late The systems an agent needs to query often lack the clean APIs the plan assumed. This debt surfaces in phase 3, not phase 1 - exactly when it is most disruptive to the timeline. 4 Change management is skipped An agent that works perfectly but that frontline staff quietly route around is not a success. Adoption is a design requirement, not a post-launch communications task. 5 Success metrics are not defined upfront Without a metric agreed before launch - deflection rate, resolution time, escalation accuracy - 'is this working?' becomes a subjective, political question three months in. .agentforce-pitfalls { width: 100%; max-width: 772px; box-sizing: border-box; margin: 0 auto; font-family: Arial, Helvetica, sans-serif; } .agentforce-pitfalls__title { margin: 0; color: #ffffff; font-size: 24px; line-height: 1.3; font-weight: 700; } .agentforce-pitfalls__underline { width: 548px; max-width: 100%; height: 2px; margin: 12px 0 30px; background: #10b981; } .pitfall-card { display: flex; align-items: flex-start; box-sizing: border-box; width: 100%; min-height: 124px; margin-bottom: 14px; padding: 18px 24px 18px 21px; border: 1px solid #dce2e8; border-left: 5px solid #10b981; border-radius: 12px; background: #ffffff; box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06); } .pitfall-number { flex: 0 0 37px; width: 37px; height: 37px; margin: 1px 16px 0 0; border-radius: 50%; background: #10b981; color: #ffffff; font-size: 16px; line-height: 37px; font-weight: 700; text-align: center; } .pitfall-content { flex: 1; min-width: 0; } .pitfall-content h3 { margin: 3px 0 8px; color: #062d5b; font-size: 16px; line-height: 1.3; font-weight: 700; } .pitfall-content p { margin: 0; color: #36577a; font-size: 14px; line-height: 1.85; font-weight: 400; } @media (max-width: 768px) { .agentforce-pitfalls__title { font-size: 21px; } .pitfall-card { padding: 17px 18px; } .pitfall-content p { font-size: 14px; line-height: 1.7; } .pitfall-number { flex-basis: 36px; width: 36px; height: 36px; line-height: 36px; margin-right: 13px; } } In-House or Partner? An Honest Answer Teams with strong in-house Salesforce admins and genuinely clean data can run a scoped pilot internally. Most mid-market and enterprise teams bring in a partner specifically for data remediation, integration architecture, and governance design - the three areas that most often stall in-house projects. The tell is not capability; it is whether your team has the bandwidth to do the unglamorous foundational work well while keeping the lights on. If you are weighing this, 15 questions to ask a partner is a useful filter. How Procyon Approaches Agentforce Implementation We start every engagement with the data and integration audit, not the topic design - because the audit is what determines whether a 12-week or a 20-week timeline is realistic for your organization. Our Agentforce implementation service is built around a pilot-to-production model: a scoped pilot with a defined success metric, followed by a phased production rollout with monitoring and governance built in from day one, not retrofitted after an incident. Our accelerators pre-solve the undifferentiated foundation so effort goes into what differentiates you. See how it has played out in our case studies. * { box-sizing: border-box; } body { margin: 0; padding: 6px 29px; font-family: Arial, Helvetica, sans-serif; background: #ffffff; color: #000000; } .readiness-cta { width: 100%; padding: 28px 30px 30px; border: 1px solid #45d9a2; border-radius: 15px; background: linear-gradient(135deg, #effcf7 0%, #d8f8e9 100%); } .readiness-title { margin: 0 0 10px 0; color: #007a63; font-size: 18px; font-weight: 700; line-height: 1.4; } .readiness-text { margin: 0 0 19px 0; color: #000000; font-size: 16px; font-weight: 400; line-height: 1.75; max-width: 760px; } .readiness-button { display: inline-block; padding: 15px 28px; border-radius: 30px; background: #10b981; color: #ffffff; font-size: 15px; font-weight: 700; line-height: 1.2; text-decoration: none; box-shadow: 0 7px 14px rgba(16, 185, 129, 0.25); } .readiness-button:hover { background: #0ea574; color: #ffffff; } Scope your Agentforce project with real numbers Skip the demo promises. We audit your data and systems and give you a realistic timeline and a plan - or come meet us in person at Dreamforce 2026. Book a Readiness Call Related Articles Enterprise Agent-Readiness Checklist Agentforce pilot to production: 90-day roadmap Agentforce Enterprise Playbook What is Agentforce? A plain-English guide Ready to scope your Agentforce project the right way? Get a realistic plan built around your actual data and systems - or meet our team in person at Dreamforce 2026. Book a Readiness Call Meet Us at Dreamforce 2026 AgentforceSalesforce On this pageWhat Agentforce Implementation Actually InvolvesA Realistic Implementation TimelineThe Five Pitfalls That Stall Agentforce ProjectsIn-House or Partner? An Honest AnswerHow Procyon Approaches Agentforce ImplementationScope your Agentforce project with real numbersReady to scope your Agentforce project the right way? Agentforce Apply this to the actual platform. A senior architect replies within one business day. Talk to a senior architect &rarr; ShareLinkedInXEmail Questions this article answers. How long does a real Agentforce implementation take, from decision to production?",
+          "name": "On this pageOn this pageWhat Agentforce Implementation Actually InvolvesA Realistic Implementation TimelineThe Five Pitfalls That Stall Agentforce ProjectsIn-House or Partner? An Honest AnswerHow Procyon Approaches Agentforce ImplementationScope your Agentforce project with real numbersReady to scope your Agentforce project the right way? Every Agentforce demo looks the same: a clean sandbox, a scripted question, a perfect answer, and a room full of nodding heads. Then the project starts, and the org you actually have - ten years of custom fields, three regional data models, a support queue nobody has fully mapped - shows up to the meeting too. If you are evaluating an Agentforce implementation, you do not need another slide deck about the future of autonomous agents. You need a straight answer to two questions: how long will this actually take, and what is most likely to go wrong. This guide answers both, based on the patterns we see across enterprise and mid-market Salesforce implementations. BY THE NUMBERS Agentforce has crossed $1 billion in ARR, and Gartner expects 40% of enterprise applications to embed task-specific AI agents soon, up from under 5% a year earlier - even as Gartner projects over 40% of agentic projects will be scrapped by 2027. The gap between adoption and durable results is exactly what implementation discipline closes. Source: Salesforce Ben · Gartner .by-the-numbers { width: 100%; max-width: 965px; box-sizing: border-box; margin: 0 auto; padding: 26px 28px 27px; border: 1px solid #43dba3; border-radius: 16px; background: #edfaf5; font-family: Arial, Helvetica, sans-serif; --pw: #0F1B2D;} .by-the-numbers__label { margin: 0 0 14px; color: #007a55; font-size: 16px; line-height: 1.2; font-weight: 700; letter-spacing: 0.2px; } .by-the-numbers__text { margin: 0; color: #17324d; font-size: 16px; line-height: 1.7; font-weight: 400; } .by-the-numbers__text strong { font-weight: 700; color: #17324d; } .by-the-numbers__source { white-space: nowrap; } .by-the-numbers__source a { color: #007a63; text-decoration: underline; text-underline-offset: 2px; } .by-the-numbers__source a:hover { text-decoration-thickness: 2px; } @media (max-width: 768px) { .by-the-numbers { padding: 22px 20px 23px; border-radius: 14px; } .by-the-numbers__text { font-size: 16px; line-height: 1.7; } .by-the-numbers__source { white-space: normal; } } What Agentforce Implementation Actually Involves A demo shows you one topic, one action, one clean answer. A production implementation involves several layers that rarely appear in a sales conversation, and each has a timeline of its own. Data layer readiness - the records, fields, and relationships the agent will read from and write to.Topics and actions design - scoping exactly what the agent is allowed to attempt, and where it must hand off to a human.Guardrails and approval logic - the rules that stop an agent from taking an action it technically can but should not.Integration with backend systems - ERPs, billing platforms, ticketing systems, and any system of record the agent needs to touch.Testing against real data shapes - not the ten clean records in the demo, but the messy 20% that breaks assumptions.Change management - getting the humans who work alongside the agent to trust it and escalate correctly. Every one of these layers takes time and effort. Skipping any of them does not make the project faster - it just pushes the work to after go-live, when it is far harder to fix. If you want the foundational view first, our Enterprise Agent-Readiness Checklist is the place to start. REALITY CHECK The biggest variable in any Agentforce project is not the platform - it is the condition of your data and the number of systems the agent must integrate with. Teams that clean up data before scoping consistently move faster, because remediation done reactively mid-project always sets the timeline back further than remediation done as step one. .reality-check { width: 100%; max-width: 965px; box-sizing: border-box; margin: 0 auto; padding: 29px 30px 27px 31px; border-left: 5px solid #2864f0; border-radius: 16px; background: #edf4ff; font-family: Arial, Helvetica, sans-serif; --pw: #0F1B2D;} .reality-check__label { margin: 0 0 15px; color: #1744b5; font-size: 16px; line-height: 1.2; font-weight: 700; letter-spacing: 0.2px; } .reality-check__text { margin: 0; color: #172f4d; font-size: 16px; line-height: 1.9; font-weight: 400; } @media (max-width: 768px) { .reality-check { padding: 24px 20px 24px 25px; border-radius: 14px; } .reality-check__text { font-size: 16px; line-height: 1.7; } } A Realistic Implementation Timeline A well-run enterprise Agentforce implementation typically moves through five phases. Timelines vary with scope, but this is the shape we plan against. PhaseTypical durationWhat happens1. Discovery & data audit2-3 weeksMap data quality, systems, and one high-value use case2. Pilot design & topic mapping3-4 weeksDefine scope, guardrails, and escalation paths3. Integration & guardrails build4-6 weeksConnect backend systems, build approval logic4. Pilot testing2-4 weeksRun against real data with a small user group5. Production rollout4-8 weeksPhased expansion, training, monitoring in place End to end, that is roughly 15 to 25 weeks for a first production use case - not the 'live by next quarter' timeline often implied in vendor conversations. Subsequent use cases move faster once the data layer and guardrail framework already exist. For the phase-by-phase detail of scaling past the first use case, see our 90-day roadmap from pilot to production. The Five Pitfalls That Stall Agentforce Projects 1 Data readiness gets underestimated Teams assume 'our CRM data is fine' because reports run without errors. Reports tolerate messy data; agents do not. An agent acting on a duplicate or stale record produces a confident wrong answer, which is worse than no answer. 2 Governance and guardrails are an afterthought It is common to design what the agent should do and skip designing what it must never do. Guardrails bolted on after a near-miss are far harder and riskier to retrofit than guardrails designed into the topic scope from day one. 3 Integration debt shows up late The systems an agent needs to query often lack the clean APIs the plan assumed. This debt surfaces in phase 3, not phase 1 - exactly when it is most disruptive to the timeline. 4 Change management is skipped An agent that works perfectly but that frontline staff quietly route around is not a success. Adoption is a design requirement, not a post-launch communications task. 5 Success metrics are not defined upfront Without a metric agreed before launch - deflection rate, resolution time, escalation accuracy - 'is this working?' becomes a subjective, political question three months in. .agentforce-pitfalls { width: 100%; max-width: 772px; box-sizing: border-box; margin: 0 auto; font-family: Arial, Helvetica, sans-serif; } .agentforce-pitfalls__title { margin: 0; color: var(--pw, #ffffff); font-size: 24px; line-height: 1.3; font-weight: 700; } .agentforce-pitfalls__underline { width: 548px; max-width: 100%; height: 2px; margin: 12px 0 30px; background: #0a7653; --pw: #ffffff;} .pitfall-card { display: flex; align-items: flex-start; box-sizing: border-box; width: 100%; min-height: 124px; margin-bottom: 14px; padding: 18px 24px 18px 21px; border: 1px solid #dce2e8; border-left: 5px solid #10b981; border-radius: 12px; background: #ffffff; box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06); --pw: #0F1B2D;} .pitfall-number { flex: 0 0 37px; width: 37px; height: 37px; margin: 1px 16px 0 0; border-radius: 50%; background: #0a7653; color: var(--pw, #ffffff); font-size: 16px; line-height: 37px; font-weight: 700; text-align: center; --pw: #ffffff;} .pitfall-content { flex: 1; min-width: 0; } .pitfall-content h3 { margin: 3px 0 8px; color: #062d5b; font-size: 16px; line-height: 1.3; font-weight: 700; } .pitfall-content p { margin: 0; color: #36577a; font-size: 14px; line-height: 1.85; font-weight: 400; } @media (max-width: 768px) { .agentforce-pitfalls__title { font-size: 21px; } .pitfall-card { padding: 17px 18px; } .pitfall-content p { font-size: 14px; line-height: 1.7; } .pitfall-number { flex-basis: 36px; width: 36px; height: 36px; line-height: 36px; margin-right: 13px; } } In-House or Partner? An Honest Answer Teams with strong in-house Salesforce admins and genuinely clean data can run a scoped pilot internally. Most mid-market and enterprise teams bring in a partner specifically for data remediation, integration architecture, and governance design - the three areas that most often stall in-house projects. The tell is not capability; it is whether your team has the bandwidth to do the unglamorous foundational work well while keeping the lights on. If you are weighing this, 15 questions to ask a partner is a useful filter. How Procyon Approaches Agentforce Implementation We start every engagement with the data and integration audit, not the topic design - because the audit is what determines whether a 12-week or a 20-week timeline is realistic for your organization. Our Agentforce implementation service is built around a pilot-to-production model: a scoped pilot with a defined success metric, followed by a phased production rollout with monitoring and governance built in from day one, not retrofitted after an incident. Our accelerators pre-solve the undifferentiated foundation so effort goes into what differentiates you. See how it has played out in our case studies. * { box-sizing: border-box; } .readiness-cta { width: 100%; padding: 28px 30px 30px; border: 1px solid #45d9a2; border-radius: 15px; background: linear-gradient(135deg, #effcf7 0%, #d8f8e9 100%); --pw: #0F1B2D;} .readiness-title { margin: 0 0 10px 0; color: #007a63; font-size: 18px; font-weight: 700; line-height: 1.4; } .readiness-text { margin: 0 0 19px 0; color: #000000; font-size: 16px; font-weight: 400; line-height: 1.75; max-width: 760px; } .readiness-button { display: inline-block; padding: 15px 28px; border-radius: 30px; background: #0a7653; color: var(--pw, #ffffff); font-size: 15px; font-weight: 700; line-height: 1.2; text-decoration: none; box-shadow: 0 7px 14px rgba(16, 185, 129, 0.25); --pw: #ffffff;} .readiness-button:hover { background: #0a7351; color: var(--pw, #ffffff); --pw: #ffffff;} Scope your Agentforce project with real numbers Skip the demo promises. We audit your data and systems and give you a realistic timeline and a plan - or come meet us in person at Dreamforce 2026. Book a Readiness Call Related Articles Enterprise Agent-Readiness Checklist Agentforce pilot to production: 90-day roadmap Agentforce Enterprise Playbook What is Agentforce? A plain-English guide Ready to scope your Agentforce project the right way? Get a realistic plan built around your actual data and systems - or meet our team in person at Dreamforce 2026. Book a Readiness Call Meet Us at Dreamforce 2026 AgentforceSalesforce On this pageWhat Agentforce Implementation Actually InvolvesA Realistic Implementation TimelineThe Five Pitfalls That Stall Agentforce ProjectsIn-House or Partner? An Honest AnswerHow Procyon Approaches Agentforce ImplementationScope your Agentforce project with real numbersReady to scope your Agentforce project the right way? Agentforce Apply this to the actual platform. A senior architect replies within one business day. Talk to a senior architect &rarr; ShareLinkedInXEmail Questions this article answers. How long does a real Agentforce implementation take, from decision to production?",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Most enterprise-grade rollouts take 12 to 20 weeks from kickoff to a first production use case, covering discovery, pilot design, integration and guardrails, testing, and a phased rollout with change management."
@@ -384,8 +384,7 @@
     border: 1px solid #43dba3;
     border-radius: 16px;
     background: #edfaf5;
-    font-family: Arial, Helvetica, sans-serif;
-  }
+    font-family: Arial, Helvetica, sans-serif; --pw: #0F1B2D;}
 
   .by-the-numbers__label {
     margin: 0 0 14px;
@@ -469,8 +468,7 @@
     border-left: 5px solid #2864f0;
     border-radius: 16px;
     background: #edf4ff;
-    font-family: Arial, Helvetica, sans-serif;
-  }
+    font-family: Arial, Helvetica, sans-serif; --pw: #0F1B2D;}
 
   .reality-check__label {
     margin: 0 0 15px;
@@ -589,7 +587,7 @@
 
   .agentforce-pitfalls__title {
     margin: 0;
-    color: #ffffff;
+    color: var(--pw, #ffffff);
     font-size: 24px;
     line-height: 1.3;
     font-weight: 700;
@@ -600,8 +598,7 @@
     max-width: 100%;
     height: 2px;
     margin: 12px 0 30px;
-    background: #10b981;
-  }
+    background: #0a7653; --pw: #ffffff;}
 
   .pitfall-card {
     display: flex;
@@ -615,8 +612,7 @@
     border-left: 5px solid #10b981;
     border-radius: 12px;
     background: #ffffff;
-    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
-  }
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06); --pw: #0F1B2D;}
 
   .pitfall-number {
     flex: 0 0 37px;
@@ -624,13 +620,12 @@
     height: 37px;
     margin: 1px 16px 0 0;
     border-radius: 50%;
-    background: #10b981;
-    color: #ffffff;
+    background: #0a7653;
+    color: var(--pw, #ffffff);
     font-size: 16px;
     line-height: 37px;
     font-weight: 700;
-    text-align: center;
-  }
+    text-align: center; --pw: #ffffff;}
 
   .pitfall-content {
     flex: 1;
@@ -690,21 +685,12 @@
       box-sizing: border-box;
     }
 
-    body {
-      margin: 0;
-      padding: 6px 29px;
-      font-family: Arial, Helvetica, sans-serif;
-      background: #ffffff;
-      color: #000000;
-    }
-
     .readiness-cta {
       width: 100%;
       padding: 28px 30px 30px;
       border: 1px solid #45d9a2;
       border-radius: 15px;
-      background: linear-gradient(135deg, #effcf7 0%, #d8f8e9 100%);
-    }
+      background: linear-gradient(135deg, #effcf7 0%, #d8f8e9 100%); --pw: #0F1B2D;}
 
     .readiness-title {
       margin: 0 0 10px 0;
@@ -727,19 +713,17 @@
       display: inline-block;
       padding: 15px 28px;
       border-radius: 30px;
-      background: #10b981;
-      color: #ffffff;
+      background: #0a7653;
+      color: var(--pw, #ffffff);
       font-size: 15px;
       font-weight: 700;
       line-height: 1.2;
       text-decoration: none;
-      box-shadow: 0 7px 14px rgba(16, 185, 129, 0.25);
-    }
+      box-shadow: 0 7px 14px rgba(16, 185, 129, 0.25); --pw: #ffffff;}
 
     .readiness-button:hover {
-      background: #0ea574;
-      color: #ffffff;
-    }
+      background: #0a7351;
+      color: var(--pw, #ffffff); --pw: #ffffff;}
   </style>
 
 <div class="readiness-cta">
@@ -768,8 +752,7 @@
   padding: 24px 26px;
   margin: 32px auto 0;
   font-family: Arial, Helvetica, sans-serif;
-  box-sizing: border-box;
-">
+  box-sizing: border-box; --pw: #0F1B2D;">
 
   <h3 style="
     margin: 0 0 18px 0;
@@ -794,7 +777,7 @@
       line-height: 1.5;
     ">
       <a href="/blog/enterprise-agent-readiness-checklist" style="
-          color: #007c83;
+          color: #00757b;
           font-size: 16px;
           text-decoration: underline;
         ">
@@ -809,7 +792,7 @@
       line-height: 1.5;
     ">
       <a href="/blog/agentforce-pilot-to-production-90-day-roadmap" style="
-          color: #007c83;
+          color: #00757b;
           font-size: 16px;
           text-decoration: underline;
         ">
@@ -824,7 +807,7 @@
       line-height: 1.5;
     ">
       <a href="/blog/agentforce-enterprise-playbook" style="
-          color: #007c83;
+          color: #00757b;
           font-size: 16px;
           text-decoration: underline;
         ">
@@ -838,7 +821,7 @@
       line-height: 1.5;
     ">
       <a href="/blog/what-is-agentforce" style="
-          color: #007c83;
+          color: #00757b;
           font-size: 16px;
           text-decoration: underline;
         ">
@@ -858,19 +841,18 @@
   background: linear-gradient(
     135deg,
     #087f5b 0%,
-    #08a878 55%,
-    #13b985 100%
+    #067654 55%,
+    #0c7655 100%
   );
   border-radius: 18px;
   text-align: center;
-  color: #ffffff;
-  box-sizing: border-box;
-">
+  color: var(--pw, #ffffff);
+  box-sizing: border-box; --pw: #ffffff;">
 
   <h2 style="
     margin: 0 0 26px 0;
     padding: 0;
-    color: #ffffff;
+    color: var(--pw, #ffffff);
     font-size: 25px;
     line-height: 1.3;
     font-weight: 700;
@@ -882,7 +864,7 @@
     max-width: 680px;
     margin: 0 auto 28px;
     padding: 0;
-    color: #ffffff;
+    color: var(--pw, #ffffff);
     font-size: 16px;
     line-height: 1.65;
     font-weight: 400;
@@ -911,12 +893,11 @@
         padding: 0 28px;
         border-radius: 28px;
         background-color: #ffffff;
-        color: #087f5b;
+        color: #087756;
         font-size: 16px;
         font-weight: 700;
         text-decoration: none;
-        box-sizing: border-box;
-      "
+        box-sizing: border-box; --pw: #0F1B2D;"
     >
       Book a Readiness Call
     </a>
@@ -933,7 +914,7 @@
         padding: 0 28px;
         border-radius: 28px;
         background-color: transparent;
-        color: #ffffff;
+        color: var(--pw, #ffffff);
         border: 2px solid rgba(255,255,255,0.75);
         font-size: 16px;
         font-weight: 700;

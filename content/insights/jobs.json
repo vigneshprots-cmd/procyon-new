@@ -1,5 +1,37 @@
 [
  {
+  "slug": "us-it-recruiter",
+  "title": "US IT Recruiter",
+  "department": "Talent Acquisition",
+  "location": "Chennai",
+  "employment_type": "Full-time",
+  "experience_level": "1 - 4 Years ",
+  "short_description": "Drive end-to-end US IT & Non-IT recruitment, sourcing and candidate placements, with exposure to US State Government hiring requirements.",
+  "full_description": "We are looking for enthusiastic and result-oriented US IT Recruiters with 1 to 4 years of experience in US IT and Non-IT recruitment. The ideal candidate should have a strong understanding of US staffing processes, tax terms, sourcing strategies, candidate screening, and submissions. The role involves working on diverse US requirements, including opportunities with US State Government clients.",
+  "responsibilities": "Handle end-to-end recruitment for US IT and Non-IT positions.\nSource candidates through job portals, LinkedIn, Boolean searches, and other recruitment channels.\nUnderstand job descriptions and identify suitable candidates based on client requirements.\nScreen candidates for skills, experience, communication, and suitability.\nMaintain a strong pipeline of qualified candidates.\nCoordinate candidate submissions, interview scheduling, and follow-ups.\nNegotiate compensation and manage candidate expectations.\nMaintain accurate candidate records and recruitment trackers.\nEnsure timely closures while meeting recruitment targets.\nWork during the US night shift (8:00 PM, 5:00 AM IST).\n\n",
+  "requirements": "1 to 4 years of experience in US IT recruitment.\nHands-on experience in US IT and Non-IT recruitment.\nStrong understanding of US tax terms, including W2, C2C, and 1099.\nKnowledge of US employment classifications and staffing processes.\nExperience with candidate sourcing, screening, and submissions.\nAbility to understand technical and non-technical job requirements.\nStrong communication, negotiation, and interpersonal skills.\nGood follow-up skills and ability to work with deadlines.\nWillingness to work from the office in Saidapet, Chennai.\nAbility to commute independently.\nWillingness to work in the US night shift.",
+  "nice_to_have": "Experience working on US State Government client requirements.\nFamiliarity with VMS portals.\nKnowledge of government staffing processes.\nExperience handling multiple recruitment requirements simultaneously.\nPrevious experience in a US staffing or recruitment agency.",
+  "is_open": true,
+  "created_at": "2026-11-23T04:43:04.49524+00:00",
+  "updated_at": "2026-11-23T04:43:04.49524+00:00"
+ },
+ {
+  "slug": "senior-non-it-recruiter",
+  "title": "Senior Non-IT Recruiter",
+  "department": "Talent acquisition ",
+  "location": "Saidapet,Chennai",
+  "employment_type": "Full-time",
+  "experience_level": "4 - 6 Years",
+  "short_description": "Senior Non-IT Recruiter with 4+ years of experience in end-to-end recruitment across Engineering, Logistics & Supply Chain, and Sales/BDE roles, with expertise in headhunting, niche hiring, and high-volume closures.",
+  "full_description": "A key recruitment role focused on end-to-end hiring across Engineering, Logistics & Supply Chain, and Sales/BDE verticals, ensuring quality talent acquisition, timely closures, and effective candidate management.",
+  "responsibilities": "Manage end-to-end recruitment across Engineering, Logistics & Supply Chain, and Sales/BD roles.\nSource candidates through Naukri, LinkedIn, Found-it, indeed, Boolean search, and headhunting.\nUnderstand job requirements and coordinate with hiring managers to identify suitable candidates.\nConduct initial screening to assess skills, experience, communication, salary expectations, and notice period.\nBuild and maintain talent pipelines for niche and high-volume hiring.\nCoordinate interviews, collect feedback, and drive timely recruitment closures.\nManage post-offer follow-ups to improve joining ratios.\nVerify candidate documents and employment details as required.\nMaintain accurate candidate records, recruitment trackers, and ATS data.\nMonitor recruitment KPIs, including sourcing TAT, conversion rates, and offer-to-join ratio.\nMeet monthly and quarterly hiring targets while ensuring quality of hire.",
+  "requirements": "Minimum 4+ years of experience in Non-IT recruitment.\nProven experience in end-to-end recruitment across Engineering, Logistics & Supply Chain, and Sales/BD roles.\nStrong sourcing and headhunting skills for niche and volume hiring.\nProficiency in Naukri Resdex, LinkedIn Recruiter, Boolean search, Foundit, and Indeed.\nExcellent candidate screening, communication, and negotiation skills.\nAbility to manage multiple requirements and meet tight recruitment TATs.\nExperience in interview coordination, offer management, and candidate follow-ups.\nStrong understanding of recruitment metrics, hiring targets, and pipeline management.\nBachelor’s degree in any discipline.",
+  "nice_to_have": null,
+  "is_open": true,
+  "created_at": "2026-11-20T08:10:07.047522+00:00",
+  "updated_at": "2026-11-20T08:38:46.860336+00:00"
+ },
+ {
   "slug": "digital-marketing-lead",
   "title": "Digital Marketing Lead",
   "department": "Sales & Marketing",

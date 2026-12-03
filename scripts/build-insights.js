@@ -97,8 +97,41 @@ ${list.map((f, i) => `      <details class="rv"${i === 0 ? ' open' : ''}><summar
 };
 
 // ---------- Post body clean-up: safe, on-brand, TOC-ready ----------
+// CMS article HTML was authored for the old dark page: white text and mid-tone emerald/teal fills.
+// Re-map it for the light theme so every text/background pair meets WCAG AA (4.5:1).
+const hexLum = (hex) => { const n = parseInt(hex.slice(1), 16); const f = (v) => { v /= 255; return v <= .03928 ? v / 12.92 : Math.pow((v + .055) / 1.055, 2.4); }; return .2126 * f(n >> 16 & 255) + .7152 * f(n >> 8 & 255) + .0722 * f(n & 255); };
+const whiteContrast = (hex) => 1.05 / (hexLum(hex) + .05);
+const darkenTo = (hex, min) => { let n = parseInt(hex.slice(1), 16), r = n >> 16 & 255, g = n >> 8 & 255, b = n & 255, k = 1; const out = () => '#' + [r, g, b].map(v => Math.round(v * k).toString(16).padStart(2, '0')).join(''); while (whiteContrast(out()) < min && k > .2) k -= .02; return out(); };
+const hex6 = (h) => h.length === 4 ? '#' + h.slice(1).split('').map(c => c + c).join('') : h.toLowerCase();
+// Rewrites one declaration list (a CSS rule body or an inline style attribute).
+function fixDecls(body) {
+  let dark = null;
+  body = body.replace(/(^|;)(\s*)(background(?:-color|-image)?)(\s*:)([^;]*)/gi, (m, pre, sp, prop, col, v) => {
+    const hexes = [];
+    const mixed = /gradient/i.test(v) && (v.match(/#[0-9a-fA-F]{6}\b|#[0-9a-fA-F]{3}\b/g) || []).some(c => whiteContrast(hex6(c)) >= 1.7);
+    v = v.replace(/#[0-9a-fA-F]{6}\b|#[0-9a-fA-F]{3}\b/g, (c) => { const x = hex6(c), w = whiteContrast(x); const out = (w >= (mixed ? 1.05 : 1.7) && w < 4.5) ? darkenTo(x, 5.6) : x; hexes.push(whiteContrast(out)); return out; });
+    if (hexes.length && !/rgba\(\s*255/.test(v)) dark = Math.max.apply(null, hexes) >= 3;
+    return pre + sp + prop + col + v;
+  });
+  body = body.replace(/(^|[;{\s"'])color(\s*:\s*)(#[0-9a-fA-F]{3,6})\b(\s*!important)?/gi, (m, pre, col, c, imp) => {
+    const x = hex6(c), w = whiteContrast(x);
+    if (x === '#ffffff') return pre + 'color' + col + 'var(--pw, #ffffff)' + (imp || '');
+    return w >= 2.1 && w < 5.2 && dark !== true ? pre + 'color' + col + darkenTo(x, 5.4) + (imp || '') : m;
+  });
+  const sep = /;\s*$/.test(body.trim()) || !body.trim() ? '' : ';';
+  if (dark === true) body = body.replace(/\s*$/, '') + sep + ' --pw: #ffffff;';
+  else if (dark === false) body = body.replace(/\s*$/, '') + sep + ' --pw: #0F1B2D;';
+  return body;
+}
+function themeCmsColors(h) {
+  // page-level rules from the CMS (body, html) would repaint the whole site: drop them
+  h = h.replace(/<style[^>]*>([\s\S]*?)<\/style>/gi, (m, css) => '<style>' + css.replace(/(^|\})\s*(?:body|html)\s*\{[^{}]*\}/gi, '$1').replace(/([^{}@]+)\{([^{}]*)\}/g, (r, sel, body) => sel + '{' + fixDecls(body) + '}') + '</style>');
+  h = h.replace(/style="([^"]*)"/gi, (m, st) => 'style="' + fixDecls(st) + '"');
+  return h;
+}
+
 function cleanBody(html) {
-  let h = String(html || '')
+  let h = themeCmsColors(String(html || ''))
     .replace(/<title[\s\S]*?<\/title>/gi, '')
     .replace(/<script[\s\S]*?<\/script>/gi, '')
     .replace(/\son[a-z]+="[^"]*"/gi, '')

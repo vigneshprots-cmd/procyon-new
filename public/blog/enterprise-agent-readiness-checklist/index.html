@@ -34,11 +34,11 @@
 
 <script>document.documentElement.classList.add('js')</script>
 <link rel="preload" href="/assets/fonts/montserrat-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/styles.css?v=40">
+<link rel="stylesheet" href="/assets/css/styles.css?v=41">
 <link rel="stylesheet" href="/assets/css/pages.css?v=22">
-<link rel="stylesheet" href="/assets/css/editorial.css?v=2">
+<link rel="stylesheet" href="/assets/css/editorial.css?v=3">
 <link rel="stylesheet" href="/assets/css/insights.css?v=22">
-<link rel="stylesheet" href="/assets/css/aurora.css?v=11">
+<link rel="stylesheet" href="/assets/css/aurora.css?v=17">
 
 <script type="application/ld+json">
 {
@@ -131,7 +131,7 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "On this pageOn this pageWhy Agent-Readiness Matters More Than the AgentHow to Score YourselfFrom Checklist to RoadmapScore your org against all 12 in 30 minutes Somewhere in your organization right now, there is a slide that says 'AI Agents: Q3.' Leadership signed off after a Dreamforce keynote made it look inevitable. The Salesforce team is excited. And almost nobody has asked the one question that actually determines whether this works: is the organization ready for an agent, or just ready to buy one? Readiness is not a Salesforce setting you switch on. It is the condition of your data, the clarity of your governance, and the boundaries you have drawn around what an autonomous system may do without a human in the loop. This checklist is the exact framework we use before scoping any agent implementation. BY THE NUMBERS Gartner projects that over 40% of agentic AI projects will be canceled by the end of 2027 , citing escalating complexity, unclear value, and inadequate risk controls. In MuleSoft's 2026 benchmark, 96% of leaders say AI-agent success depends on clean, debt-free data integration. Both point to the same conclusion: readiness, not the model, decides the outcome. Source: Gartner · MuleSoft 2026 Why Agent-Readiness Matters More Than the Agent An AI agent is only as reliable as three things underneath it: the data it reads, the boundaries it operates within, and the humans who have agreed on what 'success' looks like. Most agent disappointments trace back to one of these three, not to the underlying model. That is good news - it means readiness is a solvable, structural problem, not a capability you have to wait for the technology to catch up on. The 12-Point Readiness Checklist 1 Data quality and completeness in core objects Verify the fields the agent depends on are populated, current, and trustworthy across the majority of records - not just the demo set. 2 A single source of truth, duplicates resolved If the same customer exists in three records, the agent will confidently act on whichever it finds first. 3 Field- and object-level security mapped to actions An agent inherits access differently than a human. Review every action against your security model to prevent data exposure. 4 Defined topics and explicit scope boundaries Launch an agent scoped to one bounded topic with an explicit list of what it will never attempt. 5 A complete API and integration inventory List every system the agent reads from or writes to. Any without a stable API is a project dependency, not a footnote. 6 Guardrails and approval workflows for sensitive actions Refunds, account changes, and anything irreversible should route through approval, at least initially. 7 A testing environment that mirrors real data Ten clean records will never surface the edge cases a messy production dataset will. 8 A change management and communication plan Staff need to know what the agent does, does not do, and when to trust it - or they will route around it. 9 Success metrics defined before launch Pick deflection rate, resolution accuracy, or escalation rate before go-live, not after. 10 A clear escalation path Decide what happens when the agent hits the edge of its scope. \"We have not decided\" is a readiness gap. 11 Monitoring and observability for agent decisions You need visibility into what the agent decided and why, not just whether the interaction closed. 12 A named governance owner Oversight that belongs to \"the team\" belongs to no one. One person or group owns monitoring and scope changes. How to Score Yourself Rate each of the 12 as green (solid), amber (partial), or red (missing). The pattern matters more than the total: Mostly green: you are close. Fix the ambers and pick a first use case.A cluster of reds in items 1-3 (data): stop and fix data first. Everything else depends on it.Reds in items 6, 10, 11, 12 (governance): you can build, but do not go to production until these are green. WHAT HAPPENS WHEN YOU SKIP READINESS Across enterprise engagements, the pattern is consistent: teams that skip straight to topic design without addressing data and governance first do not fail at launch - they fail two to three months in, when a duplicate-record error or an out-of-scope action erodes user trust faster than the project can recover. Fixing it then takes far more effort, and far more lost credibility, than doing the readiness work upfront. From Checklist to Roadmap Once you have scored yourself, the next questions are usually about sequencing and timelines. Our Agentforce Implementation Guide breaks down realistic timelines, and our 90-day roadmap from pilot to production shows how readiness work translates into a phased rollout. The Agentforce Enterprise Playbook ties it all together. * { box-sizing: border-box; } body { margin: 0; padding: 6px 29px; font-family: Arial, Helvetica, sans-serif; background: #ffffff; color: #000000; } .assessment-cta { width: 100%; padding: 28px 30px 30px; border: 1px solid #45d9a2; border-radius: 15px; background: linear-gradient(135deg, #effcf7 0%, #d8f8e9 100%); } .assessment-title { margin: 0 0 10px 0; color: #007a63; font-size: 18px; font-weight: 700; line-height: 1.4; } .assessment-text { margin: 0 0 19px 0; color: #000000; font-size: 16px; font-weight: 400; line-height: 1.75; max-width: 760px; } .assessment-button { display: inline-block; padding: 15px 28px; border-radius: 30px; background: #10b981; color: #ffffff; font-size: 15px; font-weight: 700; line-height: 1.2; text-decoration: none; box-shadow: 0 7px 14px rgba(16, 185, 129, 0.25); } .assessment-button:hover { background: #0ea574; color: #ffffff; } Score your org against all 12 in 30 minutes Our free Agent-Readiness Assessment benchmarks your organization against this exact framework and gives you a prioritized gap list - no obligation. Get Your Free Assessment Related Articles Agentforce Implementation Guide Agentforce pilot to production: 90-day roadmap Top 5 Salesforce technical debt patterns What is Agentforce? Bringing this checklist to Dreamforce 2026 If you are attending, walk through your readiness score with our team in person - or get started sooner. Meet Us at Dreamforce Book a Call AI agentsagent readinessAgentforceSalesforcedata governanceAI strategy On this pageWhy Agent-Readiness Matters More Than the AgentHow to Score YourselfFrom Checklist to RoadmapScore your org against all 12 in 30 minutes AI Agents Apply this to the actual platform. A senior architect replies within one business day. Talk to a senior architect &rarr; ShareLinkedInXEmail Questions this article answers. What is agent-readiness in the context of Salesforce and Agentforce?",
+          "name": "On this pageOn this pageWhy Agent-Readiness Matters More Than the AgentHow to Score YourselfFrom Checklist to RoadmapScore your org against all 12 in 30 minutes Somewhere in your organization right now, there is a slide that says 'AI Agents: Q3.' Leadership signed off after a Dreamforce keynote made it look inevitable. The Salesforce team is excited. And almost nobody has asked the one question that actually determines whether this works: is the organization ready for an agent, or just ready to buy one? Readiness is not a Salesforce setting you switch on. It is the condition of your data, the clarity of your governance, and the boundaries you have drawn around what an autonomous system may do without a human in the loop. This checklist is the exact framework we use before scoping any agent implementation. BY THE NUMBERS Gartner projects that over 40% of agentic AI projects will be canceled by the end of 2027 , citing escalating complexity, unclear value, and inadequate risk controls. In MuleSoft's 2026 benchmark, 96% of leaders say AI-agent success depends on clean, debt-free data integration. Both point to the same conclusion: readiness, not the model, decides the outcome. Source: Gartner · MuleSoft 2026 Why Agent-Readiness Matters More Than the Agent An AI agent is only as reliable as three things underneath it: the data it reads, the boundaries it operates within, and the humans who have agreed on what 'success' looks like. Most agent disappointments trace back to one of these three, not to the underlying model. That is good news - it means readiness is a solvable, structural problem, not a capability you have to wait for the technology to catch up on. The 12-Point Readiness Checklist 1 Data quality and completeness in core objects Verify the fields the agent depends on are populated, current, and trustworthy across the majority of records - not just the demo set. 2 A single source of truth, duplicates resolved If the same customer exists in three records, the agent will confidently act on whichever it finds first. 3 Field- and object-level security mapped to actions An agent inherits access differently than a human. Review every action against your security model to prevent data exposure. 4 Defined topics and explicit scope boundaries Launch an agent scoped to one bounded topic with an explicit list of what it will never attempt. 5 A complete API and integration inventory List every system the agent reads from or writes to. Any without a stable API is a project dependency, not a footnote. 6 Guardrails and approval workflows for sensitive actions Refunds, account changes, and anything irreversible should route through approval, at least initially. 7 A testing environment that mirrors real data Ten clean records will never surface the edge cases a messy production dataset will. 8 A change management and communication plan Staff need to know what the agent does, does not do, and when to trust it - or they will route around it. 9 Success metrics defined before launch Pick deflection rate, resolution accuracy, or escalation rate before go-live, not after. 10 A clear escalation path Decide what happens when the agent hits the edge of its scope. \"We have not decided\" is a readiness gap. 11 Monitoring and observability for agent decisions You need visibility into what the agent decided and why, not just whether the interaction closed. 12 A named governance owner Oversight that belongs to \"the team\" belongs to no one. One person or group owns monitoring and scope changes. How to Score Yourself Rate each of the 12 as green (solid), amber (partial), or red (missing). The pattern matters more than the total: Mostly green: you are close. Fix the ambers and pick a first use case.A cluster of reds in items 1-3 (data): stop and fix data first. Everything else depends on it.Reds in items 6, 10, 11, 12 (governance): you can build, but do not go to production until these are green. WHAT HAPPENS WHEN YOU SKIP READINESS Across enterprise engagements, the pattern is consistent: teams that skip straight to topic design without addressing data and governance first do not fail at launch - they fail two to three months in, when a duplicate-record error or an out-of-scope action erodes user trust faster than the project can recover. Fixing it then takes far more effort, and far more lost credibility, than doing the readiness work upfront. From Checklist to Roadmap Once you have scored yourself, the next questions are usually about sequencing and timelines. Our Agentforce Implementation Guide breaks down realistic timelines, and our 90-day roadmap from pilot to production shows how readiness work translates into a phased rollout. The Agentforce Enterprise Playbook ties it all together. * { box-sizing: border-box; } .assessment-cta { width: 100%; padding: 28px 30px 30px; border: 1px solid #45d9a2; border-radius: 15px; background: linear-gradient(135deg, #effcf7 0%, #d8f8e9 100%); --pw: #0F1B2D;} .assessment-title { margin: 0 0 10px 0; color: #007a63; font-size: 18px; font-weight: 700; line-height: 1.4; } .assessment-text { margin: 0 0 19px 0; color: #000000; font-size: 16px; font-weight: 400; line-height: 1.75; max-width: 760px; } .assessment-button { display: inline-block; padding: 15px 28px; border-radius: 30px; background: #0a7653; color: var(--pw, #ffffff); font-size: 15px; font-weight: 700; line-height: 1.2; text-decoration: none; box-shadow: 0 7px 14px rgba(16, 185, 129, 0.25); --pw: #ffffff;} .assessment-button:hover { background: #0a7351; color: var(--pw, #ffffff); --pw: #ffffff;} Score your org against all 12 in 30 minutes Our free Agent-Readiness Assessment benchmarks your organization against this exact framework and gives you a prioritized gap list - no obligation. Get Your Free Assessment Related Articles Agentforce Implementation Guide Agentforce pilot to production: 90-day roadmap Top 5 Salesforce technical debt patterns What is Agentforce? Bringing this checklist to Dreamforce 2026 If you are attending, walk through your readiness score with our team in person - or get started sooner. Meet Us at Dreamforce Book a Call AI agentsagent readinessAgentforceSalesforcedata governanceAI strategy On this pageWhy Agent-Readiness Matters More Than the AgentHow to Score YourselfFrom Checklist to RoadmapScore your org against all 12 in 30 minutes AI Agents Apply this to the actual platform. A senior architect replies within one business day. Talk to a senior architect &rarr; ShareLinkedInXEmail Questions this article answers. What is agent-readiness in the context of Salesforce and Agentforce?",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Agent-readiness describes how prepared an organization's data, security model, integrations, and governance processes are to safely support an autonomous AI agent taking real actions in production - not just answering questions in a demo."
@@ -360,8 +360,7 @@
   font-family: Arial, Helvetica, sans-serif;
   font-size: 16px;
   line-height: 1.95;
-  color: #102a43;
-">
+  color: #102a43; --pw: #0F1B2D;">
 
   <div style="
     margin-bottom: 8px;
@@ -418,8 +417,7 @@
   background-color: #ffffff;
   font-family: Arial, Helvetica, sans-serif;
   font-size: 16px;
-  color: #102a43;
-">
+  color: #102a43; --pw: #0F1B2D;">
 
   <!-- Title -->
   <div style="
@@ -435,9 +433,9 @@
   </div>
 
   <!-- Item 1 -->
-  <div style="border:1px solid #d9dee3;border-left:2px solid #10b981;border-radius:5px;padding:10px 12px;margin-bottom:10px;background-color:#ffffff;">
+  <div style="border:1px solid #d9dee3;border-left:2px solid #10b981;border-radius:5px;padding:10px 12px;margin-bottom:10px;background-color:#ffffff; --pw: #0F1B2D;">
     <div style="font-size:16px;font-weight:700;color:#102a43;">
-      <span style="display:inline-flex;align-items:center;justify-content:center;width:16px;height:16px;margin-right:8px;border-radius:50%;background-color:#10b981;color:#ffffff;font-size:10px;font-weight:700;">1</span>
+      <span style="display:inline-flex;align-items:center;justify-content:center;width:16px;height:16px;margin-right:8px;border-radius:50%;background-color:#0a7653;color:var(--pw, #ffffff);font-size:10px;font-weight:700; --pw: #ffffff;">1</span>
       Data quality and completeness in core objects
     </div>
     <div style="font-size:16px;line-height:1.5;color:#52606d;margin-left:24px;">
@@ -446,9 +444,9 @@
   </div>
 
   <!-- Item 2 -->
-  <div style="border:1px solid #d9dee3;border-left:2px solid #10b981;border-radius:5px;padding:10px 12px;margin-bottom:10px;background-color:#ffffff;">
+  <div style="border:1px solid #d9dee3;border-left:2px solid #10b981;border-radius:5px;padding:10px 12px;margin-bottom:10px;background-color:#ffffff; --pw: #0F1B2D;">
     <div style="font-size:16px;font-weight:700;color:#102a43;">
-      <span style="display:inline-flex;align-items:center;justify-content:center;width:16px;height:16px;margin-right:8px;border-radius:50%;background-color:#10b981;color:#ffffff;font-size:10px;font-weight:700;">2</span>
+      <span style="display:inline-flex;align-items:center;justify-content:center;width:16px;height:16px;margin-right:8px;border-radius:50%;background-color:#0a7653;color:var(--pw, #ffffff);font-size:10px;font-weight:700; --pw: #ffffff;">2</span>
       A single source of truth, duplicates resolved
     </div>
     <div style="font-size:16px;line-height:1.5;color:#52606d;margin-left:24px;">
@@ -457,9 +455,9 @@
   </div>
 
   <!-- Item 3 -->
-  <div style="border:1px solid #d9dee3;border-left:2px solid #10b981;border-radius:5px;padding:10px 12px;margin-bottom:10px;background-color:#ffffff;">
+  <div style="border:1px solid #d9dee3;border-left:2px solid #10b981;border-radius:5px;padding:10px 12px;margin-bottom:10px;background-color:#ffffff; --pw: #0F1B2D;">
     <div style="font-size:16px;font-weight:700;color:#102a43;">
-      <span style="display:inline-flex;align-items:center;justify-content:center;width:16px;height:16px;margin-right:8px;border-radius:50%;background-color:#10b981;color:#ffffff;font-size:10px;font-weight:700;">3</span>
+      <span style="display:inline-flex;align-items:center;justify-content:center;width:16px;height:16px;margin-right:8px;border-radius:50%;background-color:#0a7653;color:var(--pw, #ffffff);font-size:10px;font-weight:700; --pw: #ffffff;">3</span>
       Field- and object-level security mapped to actions
     </div>
     <div style="font-size:16px;line-height:1.5;color:#52606d;margin-left:24px;">
@@ -468,9 +466,9 @@
   </div>
 
   <!-- Item 4 -->
-  <div style="border:1px solid #d9dee3;border-left:2px solid #10b981;border-radius:5px;padding:10px 12px;margin-bottom:10px;background-color:#ffffff;">
+  <div style="border:1px solid #d9dee3;border-left:2px solid #10b981;border-radius:5px;padding:10px 12px;margin-bottom:10px;background-color:#ffffff; --pw: #0F1B2D;">
     <div style="font-size:16px;font-weight:700;color:#102a43;">
-      <span style="display:inline-flex;align-items:center;justify-content:center;width:16px;height:16px;margin-right:8px;border-radius:50%;background-color:#10b981;color:#ffffff;font-size:10px;font-weight:700;">4</span>
+      <span style="display:inline-flex;align-items:center;justify-content:center;width:16px;height:16px;margin-right:8px;border-radius:50%;background-color:#0a7653;color:var(--pw, #ffffff);font-size:10px;font-weight:700; --pw: #ffffff;">4</span>
       Defined topics and explicit scope boundaries
     </div>
     <div style="font-size:16px;line-height:1.5;color:#52606d;margin-left:24px;">
@@ -479,9 +477,9 @@
   </div>
 
   <!-- Item 5 -->
-  <div style="border:1px solid #d9dee3;border-left:2px solid #10b981;border-radius:5px;padding:10px 12px;margin-bottom:10px;background-color:#ffffff;">
+  <div style="border:1px solid #d9dee3;border-left:2px solid #10b981;border-radius:5px;padding:10px 12px;margin-bottom:10px;background-color:#ffffff; --pw: #0F1B2D;">
     <div style="font-size:16px;font-weight:700;color:#102a43;">
-      <span style="display:inline-flex;align-items:center;justify-content:center;width:16px;height:16px;margin-right:8px;border-radius:50%;background-color:#10b981;color:#ffffff;font-size:10px;font-weight:700;">5</span>
+      <span style="display:inline-flex;align-items:center;justify-content:center;width:16px;height:16px;margin-right:8px;border-radius:50%;background-color:#0a7653;color:var(--pw, #ffffff);font-size:10px;font-weight:700; --pw: #ffffff;">5</span>
       A complete API and integration inventory
     </div>
     <div style="font-size:16px;line-height:1.5;color:#52606d;margin-left:24px;">
@@ -490,9 +488,9 @@
   </div>
 
   <!-- Item 6 -->
-  <div style="border:1px solid #d9dee3;border-left:2px solid #10b981;border-radius:5px;padding:10px 12px;margin-bottom:10px;background-color:#ffffff;">
+  <div style="border:1px solid #d9dee3;border-left:2px solid #10b981;border-radius:5px;padding:10px 12px;margin-bottom:10px;background-color:#ffffff; --pw: #0F1B2D;">
     <div style="font-size:16px;font-weight:700;color:#102a43;">
-      <span style="display:inline-flex;align-items:center;justify-content:center;width:16px;height:16px;margin-right:8px;border-radius:50%;background-color:#10b981;color:#ffffff;font-size:10px;font-weight:700;">6</span>
+      <span style="display:inline-flex;align-items:center;justify-content:center;width:16px;height:16px;margin-right:8px;border-radius:50%;background-color:#0a7653;color:var(--pw, #ffffff);font-size:10px;font-weight:700; --pw: #ffffff;">6</span>
       Guardrails and approval workflows for sensitive actions
     </div>
     <div style="font-size:16px;line-height:1.5;color:#52606d;margin-left:24px;">
@@ -501,9 +499,9 @@
   </div>
 
   <!-- Item 7 -->
-  <div style="border:1px solid #d9dee3;border-left:2px solid #10b981;border-radius:5px;padding:10px 12px;margin-bottom:10px;background-color:#ffffff;">
+  <div style="border:1px solid #d9dee3;border-left:2px solid #10b981;border-radius:5px;padding:10px 12px;margin-bottom:10px;background-color:#ffffff; --pw: #0F1B2D;">
     <div style="font-size:16px;font-weight:700;color:#102a43;">
-      <span style="display:inline-flex;align-items:center;justify-content:center;width:16px;height:16px;margin-right:8px;border-radius:50%;background-color:#10b981;color:#ffffff;font-size:10px;font-weight:700;">7</span>
+      <span style="display:inline-flex;align-items:center;justify-content:center;width:16px;height:16px;margin-right:8px;border-radius:50%;background-color:#0a7653;color:var(--pw, #ffffff);font-size:10px;font-weight:700; --pw: #ffffff;">7</span>
       A testing environment that mirrors real data
     </div>
     <div style="font-size:16px;line-height:1.5;color:#52606d;margin-left:24px;">
@@ -512,9 +510,9 @@
   </div>
 
   <!-- Item 8 -->
-  <div style="border:1px solid #d9dee3;border-left:2px solid #10b981;border-radius:5px;padding:10px 12px;margin-bottom:10px;background-color:#ffffff;">
+  <div style="border:1px solid #d9dee3;border-left:2px solid #10b981;border-radius:5px;padding:10px 12px;margin-bottom:10px;background-color:#ffffff; --pw: #0F1B2D;">
     <div style="font-size:16px;font-weight:700;color:#102a43;">
-      <span style="display:inline-flex;align-items:center;justify-content:center;width:16px;height:16px;margin-right:8px;border-radius:50%;background-color:#10b981;color:#ffffff;font-size:10px;font-weight:700;">8</span>
+      <span style="display:inline-flex;align-items:center;justify-content:center;width:16px;height:16px;margin-right:8px;border-radius:50%;background-color:#0a7653;color:var(--pw, #ffffff);font-size:10px;font-weight:700; --pw: #ffffff;">8</span>
       A change management and communication plan
     </div>
     <div style="font-size:16px;line-height:1.5;color:#52606d;margin-left:24px;">
@@ -523,9 +521,9 @@
   </div>
 
   <!-- Item 9 -->
-  <div style="border:1px solid #d9dee3;border-left:2px solid #10b981;border-radius:5px;padding:10px 12px;margin-bottom:10px;background-color:#ffffff;">
+  <div style="border:1px solid #d9dee3;border-left:2px solid #10b981;border-radius:5px;padding:10px 12px;margin-bottom:10px;background-color:#ffffff; --pw: #0F1B2D;">
     <div style="font-size:16px;font-weight:700;color:#102a43;">
-      <span style="display:inline-flex;align-items:center;justify-content:center;width:16px;height:16px;margin-right:8px;border-radius:50%;background-color:#10b981;color:#ffffff;font-size:10px;font-weight:700;">9</span>
+      <span style="display:inline-flex;align-items:center;justify-content:center;width:16px;height:16px;margin-right:8px;border-radius:50%;background-color:#0a7653;color:var(--pw, #ffffff);font-size:10px;font-weight:700; --pw: #ffffff;">9</span>
       Success metrics defined before launch
     </div>
     <div style="font-size:16px;line-height:1.5;color:#52606d;margin-left:24px;">
@@ -534,9 +532,9 @@
   </div>
 
   <!-- Item 10 -->
-  <div style="border:1px solid #d9dee3;border-left:2px solid #10b981;border-radius:5px;padding:10px 12px;margin-bottom:10px;background-color:#ffffff;">
+  <div style="border:1px solid #d9dee3;border-left:2px solid #10b981;border-radius:5px;padding:10px 12px;margin-bottom:10px;background-color:#ffffff; --pw: #0F1B2D;">
     <div style="font-size:16px;font-weight:700;color:#102a43;">
-      <span style="display:inline-flex;align-items:center;justify-content:center;width:16px;height:16px;margin-right:8px;border-radius:50%;background-color:#10b981;color:#ffffff;font-size:10px;font-weight:700;">10</span>
+      <span style="display:inline-flex;align-items:center;justify-content:center;width:16px;height:16px;margin-right:8px;border-radius:50%;background-color:#0a7653;color:var(--pw, #ffffff);font-size:10px;font-weight:700; --pw: #ffffff;">10</span>
       A clear escalation path
     </div>
     <div style="font-size:16px;line-height:1.5;color:#52606d;margin-left:24px;">
@@ -545,9 +543,9 @@
   </div>
 
   <!-- Item 11 -->
-  <div style="border:1px solid #d9dee3;border-left:2px solid #10b981;border-radius:5px;padding:10px 12px;margin-bottom:10px;background-color:#ffffff;">
+  <div style="border:1px solid #d9dee3;border-left:2px solid #10b981;border-radius:5px;padding:10px 12px;margin-bottom:10px;background-color:#ffffff; --pw: #0F1B2D;">
     <div style="font-size:16px;font-weight:700;color:#102a43;">
-      <span style="display:inline-flex;align-items:center;justify-content:center;width:16px;height:16px;margin-right:8px;border-radius:50%;background-color:#10b981;color:#ffffff;font-size:10px;font-weight:700;">11</span>
+      <span style="display:inline-flex;align-items:center;justify-content:center;width:16px;height:16px;margin-right:8px;border-radius:50%;background-color:#0a7653;color:var(--pw, #ffffff);font-size:10px;font-weight:700; --pw: #ffffff;">11</span>
       Monitoring and observability for agent decisions
     </div>
     <div style="font-size:16px;line-height:1.5;color:#52606d;margin-left:24px;">
@@ -556,9 +554,9 @@
   </div>
 
   <!-- Item 12 -->
-  <div style="border:1px solid #d9dee3;border-left:2px solid #10b981;border-radius:5px;padding:10px 12px;margin-bottom:0;background-color:#ffffff;">
+  <div style="border:1px solid #d9dee3;border-left:2px solid #10b981;border-radius:5px;padding:10px 12px;margin-bottom:0;background-color:#ffffff; --pw: #0F1B2D;">
     <div style="font-size:16px;font-weight:700;color:#102a43;">
-      <span style="display:inline-flex;align-items:center;justify-content:center;width:16px;height:16px;margin-right:8px;border-radius:50%;background-color:#10b981;color:#ffffff;font-size:10px;font-weight:700;">12</span>
+      <span style="display:inline-flex;align-items:center;justify-content:center;width:16px;height:16px;margin-right:8px;border-radius:50%;background-color:#0a7653;color:var(--pw, #ffffff);font-size:10px;font-weight:700; --pw: #ffffff;">12</span>
       A named governance owner
     </div>
     <div style="font-size:16px;line-height:1.5;color:#52606d;margin-left:24px;">
@@ -586,8 +584,7 @@
   font-family: Arial, Helvetica, sans-serif;
   font-size: 16px;
   line-height: 1.75;
-  color: #102a43;
-">
+  color: #102a43; --pw: #0F1B2D;">
 
   <div style="
     margin-bottom: 6px;
@@ -622,21 +619,12 @@
       box-sizing: border-box;
     }
 
-    body {
-      margin: 0;
-      padding: 6px 29px;
-      font-family: Arial, Helvetica, sans-serif;
-      background: #ffffff;
-      color: #000000;
-    }
-
     .assessment-cta {
       width: 100%;
       padding: 28px 30px 30px;
       border: 1px solid #45d9a2;
       border-radius: 15px;
-      background: linear-gradient(135deg, #effcf7 0%, #d8f8e9 100%);
-    }
+      background: linear-gradient(135deg, #effcf7 0%, #d8f8e9 100%); --pw: #0F1B2D;}
 
     .assessment-title {
       margin: 0 0 10px 0;
@@ -659,19 +647,17 @@
       display: inline-block;
       padding: 15px 28px;
       border-radius: 30px;
-      background: #10b981;
-      color: #ffffff;
+      background: #0a7653;
+      color: var(--pw, #ffffff);
       font-size: 15px;
       font-weight: 700;
       line-height: 1.2;
       text-decoration: none;
-      box-shadow: 0 7px 14px rgba(16, 185, 129, 0.25);
-    }
+      box-shadow: 0 7px 14px rgba(16, 185, 129, 0.25); --pw: #ffffff;}
 
     .assessment-button:hover {
-      background: #0ea574;
-      color: #ffffff;
-    }
+      background: #0a7351;
+      color: var(--pw, #ffffff); --pw: #ffffff;}
   </style>
 
 <div class="assessment-cta">
@@ -699,8 +685,7 @@
   background: #f7f8fa;
   border-radius: 12px;
   font-family: Arial, Helvetica, sans-serif;
-  box-sizing: border-box;
-">
+  box-sizing: border-box; --pw: #0F1B2D;">
 
   <div style="
     margin: 0 0 14px 0;
@@ -721,25 +706,25 @@
   ">
 
     <li style="margin-bottom: 10px;">
-      <a href="/blog/agentforce-implementation-guide" style="color: #008c8c; text-decoration: underline;">
+      <a href="/blog/agentforce-implementation-guide" style="color: #007676; text-decoration: underline;">
         Agentforce Implementation Guide
       </a>
     </li>
 
     <li style="margin-bottom: 10px;">
-      <a href="/blog/agentforce-pilot-to-production-90-day-roadmap" style="color: #008c8c; text-decoration: underline;">
+      <a href="/blog/agentforce-pilot-to-production-90-day-roadmap" style="color: #007676; text-decoration: underline;">
         Agentforce pilot to production: 90-day roadmap
       </a>
     </li>
 
     <li style="margin-bottom: 10px;">
-      <a href="/blog/salesforce-technical-debt-patterns" style="color: #008c8c; text-decoration: underline;">
+      <a href="/blog/salesforce-technical-debt-patterns" style="color: #007676; text-decoration: underline;">
         Top 5 Salesforce technical debt patterns
       </a>
     </li>
 
     <li style="margin-bottom: 0;">
-      <a href="/blog/what-is-agentforce" style="color: #008c8c; text-decoration: underline;">
+      <a href="/blog/what-is-agentforce" style="color: #007676; text-decoration: underline;">
         What is Agentforce?
       </a>
     </li>
@@ -753,15 +738,14 @@
   width: 100%;
   margin: 55px 0 40px 0;
   padding: 48px 32px 48px 32px;
-  background: linear-gradient(135deg, #07835f 0%, #10b981 100%);
+  background: linear-gradient(135deg, #07835f 0%, #0a7653 100%);
   border-radius: 20px;
   box-sizing: border-box;
-  text-align: center;
-">
+  text-align: center; --pw: #ffffff;">
 
   <div style="
     margin: 0 0 26px 0;
-    color: #ffffff;
+    color: var(--pw, #ffffff);
     font-size: 24px;
     line-height: 1.3;
     font-weight: 700;
@@ -772,7 +756,7 @@
   <div style="
     max-width: 650px;
     margin: 0 auto 28px auto;
-    color: #ffffff;
+    color: var(--pw, #ffffff);
     font-size: 16px;
     line-height: 1.65;
   ">
@@ -796,8 +780,7 @@
       text-decoration: none;
       font-size: 15px;
       font-weight: 700;
-      border-radius: 30px;
-    ">
+      border-radius: 30px; --pw: #0F1B2D;">
       Meet Us at Dreamforce
     </a>
 
@@ -805,7 +788,7 @@
       display: inline-block;
       padding: 14px 28px;
       background: transparent;
-      color: #ffffff;
+      color: var(--pw, #ffffff);
       text-decoration: none;
       font-size: 15px;
       font-weight: 700;

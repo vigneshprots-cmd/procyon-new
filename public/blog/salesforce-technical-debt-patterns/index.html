@@ -34,11 +34,11 @@
 
 <script>document.documentElement.classList.add('js')</script>
 <link rel="preload" href="/assets/fonts/montserrat-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/styles.css?v=40">
+<link rel="stylesheet" href="/assets/css/styles.css?v=41">
 <link rel="stylesheet" href="/assets/css/pages.css?v=22">
-<link rel="stylesheet" href="/assets/css/editorial.css?v=2">
+<link rel="stylesheet" href="/assets/css/editorial.css?v=3">
 <link rel="stylesheet" href="/assets/css/insights.css?v=22">
-<link rel="stylesheet" href="/assets/css/aurora.css?v=11">
+<link rel="stylesheet" href="/assets/css/aurora.css?v=17">
 
 <script type="application/ld+json">
 {
@@ -131,7 +131,7 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "On this pageOn this pageWhat Salesforce technical debt actually isThe business impact: why leaders should careSee where your org's technical debt is hidingThe 5 Salesforce technical debt patternsHow the patterns reinforce each otherHow to prioritize the fixesA realistic scenarioNot sure which debt to fix first?When your internal team can fix it, and when to bring in a partnerThe risk of delayingKey takeawaysTurn a fragile org into a fast one Salesforce technical debt is the accumulated cost of past shortcuts, unmanaged growth, and expedient decisions in your org that now slow every change and raise the risk of every release. It does not appear on a balance sheet, but your delivery team pays interest on it in every sprint. This guide breaks down the five patterns that account for most enterprise Salesforce debt, what each one costs the business, and a prioritized way to pay it down without stalling your roadmap. * { box-sizing: border-box; } body { margin: 0; padding: 6px 10px; font-family: Arial, Helvetica, sans-serif; background: #ffffff; color: #000000; } .numbers-box { width: 100%; padding: 19px 22px 18px; border: 1px solid #45d9a2; border-radius: 14px; background: #effcf7; } .numbers-title { margin: 0 0 9px 0; color: #007a63; font-size: 14px; font-weight: 700; line-height: 1.3; letter-spacing: 0.5px; } .numbers-content { margin: 0; color: #000000; font-size: 16px; font-weight: 400; line-height: 1.75; } .numbers-content strong { color: #000000; font-weight: 700; } .numbers-content a { color: #008568; font-size: 16px; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 2px; } EXECUTIVE SUMMARY Most Salesforce technical debt falls into five patterns: automation sprawl, untested or untrusted Apex, field and object bloat, hardcoded logic and IDs, and the absence of source control and a release process. Each degrades delivery speed and raises operational risk, and all five compound when left unmanaged. The highest-leverage first move is almost always to establish version control and a repeatable release pipeline, because it makes every other fix safer. You do not need zero debt; you need debt you have chosen and can see, rather than debt that quietly runs your roadmap. What Salesforce technical debt actually is Technical debt is not the same as bad work. It is the gap between how your org is built today and how it would need to be built to change safely and quickly. Some of that gap is deliberate - a reasonable shortcut taken to hit a deadline. Some of it is accidental - the residue of many admins and developers making locally sensible choices over years, with no one owning the whole picture. Either way, the interest is real: releases take longer, changes break unrelated features, and the team grows cautious around a system that has become hard to reason about. On Salesforce specifically, debt accumulates faster than on many platforms because the barrier to change is so low. A business user can create a field, an admin can add a flow, and a developer can write a trigger, all without a shared design. That accessibility is a strength, but without governance it produces exactly the sprawl described below. The business impact: why leaders should care For a CIO or Salesforce leader, technical debt is not an engineering vanity concern - it is a direct tax on the business. It shows up in four places that executives feel: Slower time to market. Every new capability takes longer to ship because the org is harder to change safely. Higher operational risk. Brittle automation and untested code mean routine changes can trigger outages that reach customers. Rising cost to run. More admin hours go to firefighting and workarounds instead of new value. Blocked innovation. Debt-laden orgs struggle to adopt new platform capabilities, and this is now acute: an AI agent or an integration built on messy data and tangled automation inherits every underlying flaw. That last point matters more in 2026 than ever. Gartner has estimated that poor data quality costs organizations an average of $12.9 million per year , and as enterprises layer AI agents onto Salesforce, the foundation's condition becomes the ceiling on what those agents can safely do. See where your org's technical debt is hiding A structured review surfaces the patterns below in your specific org and ranks them by delivery risk - so you fix what actually slows you down first. Request a Salesforce Org Review The 5 Salesforce technical debt patterns Each pattern has a recognizable symptom, a root cause, a business cost, and a fix. Learn the tells and you can name the debt before it compounds. 1 Automation sprawl Symptom: one object is touched by a tangle of Workflow Rules, Process Builder, and overlapping Flows built by different people over years, so a change in one has unpredictable effects. Root cause: no per-object automation design or ownership. Fix: consolidate onto Flow, map every trigger per object, and retire redundant automation deliberately. 2 Apex without trust Symptom: Apex that meets the coverage requirement but whose tests assert nothing meaningful, so nobody trusts a deploy. Root cause: tests written to pass a gate, not to verify behavior. Fix: treat tests as behavior specifications, refactor the riskiest classes first, and write assertions that would actually catch a regression. 3 Field and object bloat Symptom: hundreds of custom fields, many unused, duplicated, or half-populated, slowing every page, report, and automation. Root cause: no governance gate on new fields. Fix: audit field usage, deprecate the dead ones on a schedule, and require justification before new fields are added. 4 Hardcoded logic and IDs Symptom: record IDs, org URLs, and business rules baked into code and formulas, so every environment move or business change becomes a manual hunt. Root cause: convenience under deadline pressure. Fix: externalize logic to Custom Metadata Types and Custom Settings so it is configurable, not compiled. 5 No source control or release process Symptom: changes made directly in production, no clear history of who changed what, deployments done by hand. Root cause: the org grew faster than its engineering discipline. Fix: adopt version control and a defined CI/CD release pipeline. This is the single highest-leverage change most Salesforce teams can make. How the patterns reinforce each other These are rarely isolated. Automation sprawl is far more dangerous without source control, because you cannot see what changed or roll it back. Field bloat makes untested Apex riskier, because more surface area means more ways for an unasserted test to hide a defect. Hardcoded IDs turn every deployment into a manual, error-prone event precisely when you have no pipeline to catch mistakes. This is why debt compounds: each pattern raises the cost and risk of living with the others. How to prioritize the fixes You cannot fix all five at once, and trying usually stalls the roadmap. Sequence by risk and leverage rather than by which bothers you most. Establish the release process first (pattern 5). Source control and a repeatable deploy make every other fix safer and reversible. It is the foundation the rest stand on. Stabilize whatever is actively causing incidents. If automation sprawl is breaking things monthly, it jumps the queue regardless of the ideal order - stop the bleeding. Address bloat and hardcoding incrementally. Clean each area as you touch it for feature work, rather than launching a big-bang cleanup that competes with delivery. Make prevention permanent. A governance gate for new fields and automation stops the debt you just cleared from silently rebuilding. FIX DEBT WHERE YOU ALREADY ARE The most sustainable way to pay down Salesforce debt is not a dedicated cleanup project that competes with the roadmap. It is a standing rule that any area you touch for feature work gets left cleaner than you found it. This spreads the cost across normal delivery and concentrates it on the parts of the org that are actually active, which is where the interest is highest. A realistic scenario Consider a mid-market company whose Salesforce releases had slipped from weekly to monthly. The team blamed complexity, but the root cause was concrete: three generations of automation on the Opportunity object, no source control, and a test suite that asserted nothing. Every deploy was a manual, anxious event. The fix was sequenced, not heroic. First, version control and a simple CI pipeline, so changes were visible and reversible. Then the Opportunity automation was mapped and consolidated onto a single Flow. Only then did the team refactor the riskiest Apex with real assertions. Within a quarter, releases returned to weekly - not because anyone worked harder, but because the org stopped fighting back. Not sure which debt to fix first? We assess your org against all five patterns and hand you a prioritized remediation plan - sequenced so the earliest fixes make the later ones safer and faster. Discuss Your Salesforce Technical Debt When your internal team can fix it, and when to bring in a partner Not every debt problem needs outside help. Use this as a rough decision guide: Situation Who should lead You have a strong admin/dev team and the debt is contained to one area Internal team, with a clear plan You need to stand up source control and CI/CD for the first time Partner accelerates it and transfers the practice to your team Automation sprawl spans many objects and owners Partner - untangling safely needs architecture experience Debt is blocking an AI or integration initiative on a deadline Partner - the remediation and the initiative must be sequenced together You lack the bandwidth to remediate while keeping the lights on Partner - so delivery does not stall during cleanup The honest tell is rarely capability - it is bandwidth and breadth. A capable internal team can fix a contained problem well; a partner earns its place when the debt is cross-cutting, the discipline is new, or the clock is running on something that depends on a clean foundation. The risk of delaying Debt is not static - it accrues interest. Every quarter you defer the foundational fixes, more automation, fields, and code get built on the unstable base, making the eventual remediation larger and riskier. The most expensive version of this problem is the one discovered mid-way through a high-visibility AI or integration project, when the team learns that the agent cannot be trusted because the data and automation underneath it cannot be trusted. Paying down foundational debt on your own schedule is always cheaper than paying it down under the pressure of a stalled strategic initiative. Key takeaways Salesforce technical debt is a direct tax on delivery speed and operational risk, not an abstract engineering concern. Five patterns account for most of it: automation sprawl, untrusted Apex, field and object bloat, hardcoded logic, and no release process. The patterns compound, so fixing the foundation - source control and a release pipeline - first makes every other fix safer. Pay debt down incrementally as you touch each area, and add governance gates so it does not silently rebuild. Bring in a partner when the debt is cross-cutting, the engineering discipline is new, or it is blocking a strategic initiative on a deadline. Related Articles & Services Salesforce org health check: 10 signs Headless Salesforce: API-first architecture Enterprise application modernization Our Salesforce & Agentforce practice Turn a fragile org into a fast one See how we help US teams retire Salesforce debt and ship with confidence. Our Salesforce Practice See Case Studies On this pageWhat Salesforce technical debt actually isThe business impact: why leaders should careSee where your org's technical debt is hidingThe 5 Salesforce technical debt patternsHow the patterns reinforce each otherHow to prioritize the fixesA realistic scenarioNot sure which debt to fix first?When your internal team can fix it, and when to bring in a partnerThe risk of delayingKey takeawaysTurn a fragile org into a fast one Salesforce Consulting Apply this to the actual platform. A senior architect replies within one business day. Talk to a senior architect &rarr; ShareLinkedInXEmail Questions this article answers. What is Salesforce technical debt?",
+          "name": "On this pageOn this pageWhat Salesforce technical debt actually isThe business impact: why leaders should careSee where your org's technical debt is hidingThe 5 Salesforce technical debt patternsHow the patterns reinforce each otherHow to prioritize the fixesA realistic scenarioNot sure which debt to fix first?When your internal team can fix it, and when to bring in a partnerThe risk of delayingKey takeawaysTurn a fragile org into a fast one Salesforce technical debt is the accumulated cost of past shortcuts, unmanaged growth, and expedient decisions in your org that now slow every change and raise the risk of every release. It does not appear on a balance sheet, but your delivery team pays interest on it in every sprint. This guide breaks down the five patterns that account for most enterprise Salesforce debt, what each one costs the business, and a prioritized way to pay it down without stalling your roadmap. * { box-sizing: border-box; } .numbers-box { width: 100%; padding: 19px 22px 18px; border: 1px solid #45d9a2; border-radius: 14px; background: #effcf7; --pw: #0F1B2D;} .numbers-title { margin: 0 0 9px 0; color: #007a63; font-size: 14px; font-weight: 700; line-height: 1.3; letter-spacing: 0.5px; } .numbers-content { margin: 0; color: #000000; font-size: 16px; font-weight: 400; line-height: 1.75; } .numbers-content strong { color: #000000; font-weight: 700; } .numbers-content a { color: #00785e; font-size: 16px; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 2px; } EXECUTIVE SUMMARY Most Salesforce technical debt falls into five patterns: automation sprawl, untested or untrusted Apex, field and object bloat, hardcoded logic and IDs, and the absence of source control and a release process. Each degrades delivery speed and raises operational risk, and all five compound when left unmanaged. The highest-leverage first move is almost always to establish version control and a repeatable release pipeline, because it makes every other fix safer. You do not need zero debt; you need debt you have chosen and can see, rather than debt that quietly runs your roadmap. What Salesforce technical debt actually is Technical debt is not the same as bad work. It is the gap between how your org is built today and how it would need to be built to change safely and quickly. Some of that gap is deliberate - a reasonable shortcut taken to hit a deadline. Some of it is accidental - the residue of many admins and developers making locally sensible choices over years, with no one owning the whole picture. Either way, the interest is real: releases take longer, changes break unrelated features, and the team grows cautious around a system that has become hard to reason about. On Salesforce specifically, debt accumulates faster than on many platforms because the barrier to change is so low. A business user can create a field, an admin can add a flow, and a developer can write a trigger, all without a shared design. That accessibility is a strength, but without governance it produces exactly the sprawl described below. The business impact: why leaders should care For a CIO or Salesforce leader, technical debt is not an engineering vanity concern - it is a direct tax on the business. It shows up in four places that executives feel: Slower time to market. Every new capability takes longer to ship because the org is harder to change safely. Higher operational risk. Brittle automation and untested code mean routine changes can trigger outages that reach customers. Rising cost to run. More admin hours go to firefighting and workarounds instead of new value. Blocked innovation. Debt-laden orgs struggle to adopt new platform capabilities, and this is now acute: an AI agent or an integration built on messy data and tangled automation inherits every underlying flaw. That last point matters more in 2026 than ever. Gartner has estimated that poor data quality costs organizations an average of $12.9 million per year , and as enterprises layer AI agents onto Salesforce, the foundation's condition becomes the ceiling on what those agents can safely do. See where your org's technical debt is hiding A structured review surfaces the patterns below in your specific org and ranks them by delivery risk - so you fix what actually slows you down first. Request a Salesforce Org Review The 5 Salesforce technical debt patterns Each pattern has a recognizable symptom, a root cause, a business cost, and a fix. Learn the tells and you can name the debt before it compounds. 1 Automation sprawl Symptom: one object is touched by a tangle of Workflow Rules, Process Builder, and overlapping Flows built by different people over years, so a change in one has unpredictable effects. Root cause: no per-object automation design or ownership. Fix: consolidate onto Flow, map every trigger per object, and retire redundant automation deliberately. 2 Apex without trust Symptom: Apex that meets the coverage requirement but whose tests assert nothing meaningful, so nobody trusts a deploy. Root cause: tests written to pass a gate, not to verify behavior. Fix: treat tests as behavior specifications, refactor the riskiest classes first, and write assertions that would actually catch a regression. 3 Field and object bloat Symptom: hundreds of custom fields, many unused, duplicated, or half-populated, slowing every page, report, and automation. Root cause: no governance gate on new fields. Fix: audit field usage, deprecate the dead ones on a schedule, and require justification before new fields are added. 4 Hardcoded logic and IDs Symptom: record IDs, org URLs, and business rules baked into code and formulas, so every environment move or business change becomes a manual hunt. Root cause: convenience under deadline pressure. Fix: externalize logic to Custom Metadata Types and Custom Settings so it is configurable, not compiled. 5 No source control or release process Symptom: changes made directly in production, no clear history of who changed what, deployments done by hand. Root cause: the org grew faster than its engineering discipline. Fix: adopt version control and a defined CI/CD release pipeline. This is the single highest-leverage change most Salesforce teams can make. How the patterns reinforce each other These are rarely isolated. Automation sprawl is far more dangerous without source control, because you cannot see what changed or roll it back. Field bloat makes untested Apex riskier, because more surface area means more ways for an unasserted test to hide a defect. Hardcoded IDs turn every deployment into a manual, error-prone event precisely when you have no pipeline to catch mistakes. This is why debt compounds: each pattern raises the cost and risk of living with the others. How to prioritize the fixes You cannot fix all five at once, and trying usually stalls the roadmap. Sequence by risk and leverage rather than by which bothers you most. Establish the release process first (pattern 5). Source control and a repeatable deploy make every other fix safer and reversible. It is the foundation the rest stand on. Stabilize whatever is actively causing incidents. If automation sprawl is breaking things monthly, it jumps the queue regardless of the ideal order - stop the bleeding. Address bloat and hardcoding incrementally. Clean each area as you touch it for feature work, rather than launching a big-bang cleanup that competes with delivery. Make prevention permanent. A governance gate for new fields and automation stops the debt you just cleared from silently rebuilding. FIX DEBT WHERE YOU ALREADY ARE The most sustainable way to pay down Salesforce debt is not a dedicated cleanup project that competes with the roadmap. It is a standing rule that any area you touch for feature work gets left cleaner than you found it. This spreads the cost across normal delivery and concentrates it on the parts of the org that are actually active, which is where the interest is highest. A realistic scenario Consider a mid-market company whose Salesforce releases had slipped from weekly to monthly. The team blamed complexity, but the root cause was concrete: three generations of automation on the Opportunity object, no source control, and a test suite that asserted nothing. Every deploy was a manual, anxious event. The fix was sequenced, not heroic. First, version control and a simple CI pipeline, so changes were visible and reversible. Then the Opportunity automation was mapped and consolidated onto a single Flow. Only then did the team refactor the riskiest Apex with real assertions. Within a quarter, releases returned to weekly - not because anyone worked harder, but because the org stopped fighting back. Not sure which debt to fix first? We assess your org against all five patterns and hand you a prioritized remediation plan - sequenced so the earliest fixes make the later ones safer and faster. Discuss Your Salesforce Technical Debt When your internal team can fix it, and when to bring in a partner Not every debt problem needs outside help. Use this as a rough decision guide: Situation Who should lead You have a strong admin/dev team and the debt is contained to one area Internal team, with a clear plan You need to stand up source control and CI/CD for the first time Partner accelerates it and transfers the practice to your team Automation sprawl spans many objects and owners Partner - untangling safely needs architecture experience Debt is blocking an AI or integration initiative on a deadline Partner - the remediation and the initiative must be sequenced together You lack the bandwidth to remediate while keeping the lights on Partner - so delivery does not stall during cleanup The honest tell is rarely capability - it is bandwidth and breadth. A capable internal team can fix a contained problem well; a partner earns its place when the debt is cross-cutting, the discipline is new, or the clock is running on something that depends on a clean foundation. The risk of delaying Debt is not static - it accrues interest. Every quarter you defer the foundational fixes, more automation, fields, and code get built on the unstable base, making the eventual remediation larger and riskier. The most expensive version of this problem is the one discovered mid-way through a high-visibility AI or integration project, when the team learns that the agent cannot be trusted because the data and automation underneath it cannot be trusted. Paying down foundational debt on your own schedule is always cheaper than paying it down under the pressure of a stalled strategic initiative. Key takeaways Salesforce technical debt is a direct tax on delivery speed and operational risk, not an abstract engineering concern. Five patterns account for most of it: automation sprawl, untrusted Apex, field and object bloat, hardcoded logic, and no release process. The patterns compound, so fixing the foundation - source control and a release pipeline - first makes every other fix safer. Pay debt down incrementally as you touch each area, and add governance gates so it does not silently rebuild. Bring in a partner when the debt is cross-cutting, the engineering discipline is new, or it is blocking a strategic initiative on a deadline. Related Articles & Services Salesforce org health check: 10 signs Headless Salesforce: API-first architecture Enterprise application modernization Our Salesforce & Agentforce practice Turn a fragile org into a fast one See how we help US teams retire Salesforce debt and ship with confidence. Our Salesforce Practice See Case Studies On this pageWhat Salesforce technical debt actually isThe business impact: why leaders should careSee where your org's technical debt is hidingThe 5 Salesforce technical debt patternsHow the patterns reinforce each otherHow to prioritize the fixesA realistic scenarioNot sure which debt to fix first?When your internal team can fix it, and when to bring in a partnerThe risk of delayingKey takeawaysTurn a fragile org into a fast one Salesforce Consulting Apply this to the actual platform. A senior architect replies within one business day. Talk to a senior architect &rarr; ShareLinkedInXEmail Questions this article answers. What is Salesforce technical debt?",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "It is the accumulated cost of past shortcuts and unmanaged growth in your org - automation sprawl, untested Apex, unused fields, hardcoded logic, and manual releases - that slows delivery and makes every change riskier. It is the gap between how the org is built today and how it would need to be built to change safely and quickly."
@@ -369,21 +369,12 @@
     box-sizing: border-box;
   }
 
-  body {
-    margin: 0;
-    padding: 6px 10px;
-    font-family: Arial, Helvetica, sans-serif;
-    background: #ffffff;
-    color: #000000;
-  }
-
   .numbers-box {
     width: 100%;
     padding: 19px 22px 18px;
     border: 1px solid #45d9a2;
     border-radius: 14px;
-    background: #effcf7;
-  }
+    background: #effcf7; --pw: #0F1B2D;}
 
   .numbers-title {
     margin: 0 0 9px 0;
@@ -408,7 +399,7 @@
   }
 
   .numbers-content a {
-    color: #008568;
+    color: #00785e;
     font-size: 16px;
     text-decoration: underline;
     text-decoration-thickness: 1px;
@@ -424,8 +415,7 @@
   border-radius: 12px;
   font-family: Arial, Helvetica, sans-serif;
   color: #073b66;
-  box-sizing: border-box;
-">
+  box-sizing: border-box; --pw: #0F1B2D;">
 
   <div style="
     margin: 0 0 12px 0;
@@ -463,12 +453,12 @@ On Salesforce specifically, debt accumulates faster than on many platforms becau
   font-family: Arial, Helvetica, sans-serif;
   font-size: 16px;
   line-height: 1.75;
-  color: #ffffff;
+  color: var(--pw, #ffffff);
 ">
 
   <p style="
     margin: 0 0 14px 0;
-    color: #ffffff;
+    color: var(--pw, #ffffff);
   ">
     For a CIO or Salesforce leader, technical debt is not an engineering vanity concern - it is a direct tax on the business. It shows up in four places that executives feel:
   </p>
@@ -476,42 +466,42 @@ On Salesforce specifically, debt accumulates faster than on many platforms becau
   <ul style="
     margin: 0 0 16px 0;
     padding-left: 22px;
-    color: #ffffff;
+    color: var(--pw, #ffffff);
   ">
 
     <li style="
       margin-bottom: 10px;
       padding-left: 2px;
-      color: #ffffff;
+      color: var(--pw, #ffffff);
     ">
-      <strong style="color: #ffffff;">Slower time to market.</strong>
+      <strong style="color: var(--pw, #ffffff);">Slower time to market.</strong>
       Every new capability takes longer to ship because the org is harder to change safely.
     </li>
 
     <li style="
       margin-bottom: 10px;
       padding-left: 2px;
-      color: #ffffff;
+      color: var(--pw, #ffffff);
     ">
-      <strong style="color: #ffffff;">Higher operational risk.</strong>
+      <strong style="color: var(--pw, #ffffff);">Higher operational risk.</strong>
       Brittle automation and untested code mean routine changes can trigger outages that reach customers.
     </li>
 
     <li style="
       margin-bottom: 10px;
       padding-left: 2px;
-      color: #ffffff;
+      color: var(--pw, #ffffff);
     ">
-      <strong style="color: #ffffff;">Rising cost to run.</strong>
+      <strong style="color: var(--pw, #ffffff);">Rising cost to run.</strong>
       More admin hours go to firefighting and workarounds instead of new value.
     </li>
 
     <li style="
       margin-bottom: 10px;
       padding-left: 2px;
-      color: #ffffff;
+      color: var(--pw, #ffffff);
     ">
-      <strong style="color: #ffffff;">Blocked innovation.</strong>
+      <strong style="color: var(--pw, #ffffff);">Blocked innovation.</strong>
       Debt-laden orgs struggle to adopt new platform capabilities, and this is now acute: an AI agent or an integration built on messy data and tangled automation inherits every underlying flaw.
     </li>
 
@@ -519,13 +509,13 @@ On Salesforce specifically, debt accumulates faster than on many platforms becau
 
   <p style="
     margin: 0;
-    color: #ffffff;
+    color: var(--pw, #ffffff);
   ">
     That last point matters more in 2026 than ever.
     <a href="https://www.gartner.com/en/data-analytics/topics/data-quality"
        rel="nofollow"
        style="
-         color: #ffffff;
+         color: var(--pw, #ffffff);
          text-decoration: underline;
        " target="_blank" rel="noopener">
       Gartner has estimated that poor data quality costs organizations an average of $12.9 million per year
@@ -544,8 +534,7 @@ On Salesforce specifically, debt accumulates faster than on many platforms becau
   background: linear-gradient(135deg, #effff8 0%, #d8f8e9 100%);
   border: 1px solid #35d6a1;
   border-radius: 14px;
-  font-family: Arial, Helvetica, sans-serif;
-">
+  font-family: Arial, Helvetica, sans-serif; --pw: #0F1B2D;">
 
   <h2 style="
     margin: 0 0 10px 0;
@@ -573,15 +562,14 @@ On Salesforce specifically, debt accumulates faster than on many platforms becau
      style="
        display: inline-block;
        padding: 13px 27px;
-       background-color: #10b981;
-       color: #ffffff;
+       background-color: #0a7653;
+       color: var(--pw, #ffffff);
        text-decoration: none;
        font-size: 14px;
        line-height: 1.3;
        font-weight: 700;
        border-radius: 28px;
-       box-shadow: 0 7px 16px rgba(16, 185, 129, 0.25);
-     ">
+       box-shadow: 0 7px 16px rgba(16, 185, 129, 0.25); --pw: #ffffff;">
     Request a Salesforce Org Review
   </a>
 
@@ -592,14 +580,14 @@ On Salesforce specifically, debt accumulates faster than on many platforms becau
 <div style="
   margin-top: 30px;
   font-family: Arial, Helvetica, sans-serif;
-  color: #ffffff;
+  color: var(--pw, #ffffff);
   font-size: 14px;
   line-height: 1.7;
 ">
 
   <p style="
     margin: 0 0 16px 0;
-    color: #ffffff;
+    color: var(--pw, #ffffff);
   ">
     Each pattern has a recognizable symptom, a root cause, a business cost, and a fix. Learn the tells and you can name the debt before it compounds.
   </p>
@@ -622,28 +610,27 @@ On Salesforce specifically, debt accumulates faster than on many platforms becau
       width: 30px;
       height: 30px;
       border-radius: 50%;
-      background: #10b981;
-      color: #ffffff;
+      background: #0a7653;
+      color: var(--pw, #ffffff);
       font-size: 13px;
       font-weight: 700;
       line-height: 30px;
-      text-align: center;
-    ">1</div>
+      text-align: center; --pw: #ffffff;">1</div>
 
     <div style="flex: 1;">
       <div style="
         margin: 1px 0 5px;
-        color: #ffffff;
+        color: var(--pw, #ffffff);
         font-weight: 700;
         font-size: 14px;
       ">
         Automation sprawl
       </div>
 
-      <div style="color: #ffffff; font-size: 13px; line-height: 1.65;">
-        <strong style="color: #ffffff;">Symptom:</strong> one object is touched by a tangle of Workflow Rules, Process Builder, and overlapping Flows built by different people over years, so a change in one has unpredictable effects.
-        <strong style="color: #ffffff;">Root cause:</strong> no per-object automation design or ownership.
-        <strong style="color: #ffffff;">Fix:</strong> consolidate onto Flow, map every trigger per object, and retire redundant automation deliberately.
+      <div style="color: var(--pw, #ffffff); font-size: 13px; line-height: 1.65;">
+        <strong style="color: var(--pw, #ffffff);">Symptom:</strong> one object is touched by a tangle of Workflow Rules, Process Builder, and overlapping Flows built by different people over years, so a change in one has unpredictable effects.
+        <strong style="color: var(--pw, #ffffff);">Root cause:</strong> no per-object automation design or ownership.
+        <strong style="color: var(--pw, #ffffff);">Fix:</strong> consolidate onto Flow, map every trigger per object, and retire redundant automation deliberately.
       </div>
     </div>
   </div>
@@ -666,28 +653,27 @@ On Salesforce specifically, debt accumulates faster than on many platforms becau
       width: 30px;
       height: 30px;
       border-radius: 50%;
-      background: #10b981;
-      color: #ffffff;
+      background: #0a7653;
+      color: var(--pw, #ffffff);
       font-size: 13px;
       font-weight: 700;
       line-height: 30px;
-      text-align: center;
-    ">2</div>
+      text-align: center; --pw: #ffffff;">2</div>
 
     <div style="flex: 1;">
       <div style="
         margin: 1px 0 5px;
-        color: #ffffff;
+        color: var(--pw, #ffffff);
         font-weight: 700;
         font-size: 14px;
       ">
         Apex without trust
       </div>
 
-      <div style="color: #ffffff; font-size: 13px; line-height: 1.65;">
-        <strong style="color: #ffffff;">Symptom:</strong> Apex that meets the coverage requirement but whose tests assert nothing meaningful, so nobody trusts a deploy.
-        <strong style="color: #ffffff;">Root cause:</strong> tests written to pass a gate, not to verify behavior.
-        <strong style="color: #ffffff;">Fix:</strong> treat tests as behavior specifications, refactor the riskiest classes first, and write assertions that would actually catch a regression.
+      <div style="color: var(--pw, #ffffff); font-size: 13px; line-height: 1.65;">
+        <strong style="color: var(--pw, #ffffff);">Symptom:</strong> Apex that meets the coverage requirement but whose tests assert nothing meaningful, so nobody trusts a deploy.
+        <strong style="color: var(--pw, #ffffff);">Root cause:</strong> tests written to pass a gate, not to verify behavior.
+        <strong style="color: var(--pw, #ffffff);">Fix:</strong> treat tests as behavior specifications, refactor the riskiest classes first, and write assertions that would actually catch a regression.
       </div>
     </div>
   </div>
@@ -710,28 +696,27 @@ On Salesforce specifically, debt accumulates faster than on many platforms becau
       width: 30px;
       height: 30px;
       border-radius: 50%;
-      background: #10b981;
-      color: #ffffff;
+      background: #0a7653;
+      color: var(--pw, #ffffff);
       font-size: 13px;
       font-weight: 700;
       line-height: 30px;
-      text-align: center;
-    ">3</div>
+      text-align: center; --pw: #ffffff;">3</div>
 
     <div style="flex: 1;">
       <div style="
         margin: 1px 0 5px;
-        color: #ffffff;
+        color: var(--pw, #ffffff);
         font-weight: 700;
         font-size: 14px;
       ">
         Field and object bloat
       </div>
 
-      <div style="color: #ffffff; font-size: 13px; line-height: 1.65;">
-        <strong style="color: #ffffff;">Symptom:</strong> hundreds of custom fields, many unused, duplicated, or half-populated, slowing every page, report, and automation.
-        <strong style="color: #ffffff;">Root cause:</strong> no governance gate on new fields.
-        <strong style="color: #ffffff;">Fix:</strong> audit field usage, deprecate the dead ones on a schedule, and require justification before new fields are added.
+      <div style="color: var(--pw, #ffffff); font-size: 13px; line-height: 1.65;">
+        <strong style="color: var(--pw, #ffffff);">Symptom:</strong> hundreds of custom fields, many unused, duplicated, or half-populated, slowing every page, report, and automation.
+        <strong style="color: var(--pw, #ffffff);">Root cause:</strong> no governance gate on new fields.
+        <strong style="color: var(--pw, #ffffff);">Fix:</strong> audit field usage, deprecate the dead ones on a schedule, and require justification before new fields are added.
       </div>
     </div>
   </div>
@@ -754,28 +739,27 @@ On Salesforce specifically, debt accumulates faster than on many platforms becau
       width: 30px;
       height: 30px;
       border-radius: 50%;
-      background: #10b981;
-      color: #ffffff;
+      background: #0a7653;
+      color: var(--pw, #ffffff);
       font-size: 13px;
       font-weight: 700;
       line-height: 30px;
-      text-align: center;
-    ">4</div>
+      text-align: center; --pw: #ffffff;">4</div>
 
     <div style="flex: 1;">
       <div style="
         margin: 1px 0 5px;
-        color: #ffffff;
+        color: var(--pw, #ffffff);
         font-weight: 700;
         font-size: 14px;
       ">
         Hardcoded logic and IDs
       </div>
 
-      <div style="color: #ffffff; font-size: 13px; line-height: 1.65;">
-        <strong style="color: #ffffff;">Symptom:</strong> record IDs, org URLs, and business rules baked into code and formulas, so every environment move or business change becomes a manual hunt.
-        <strong style="color: #ffffff;">Root cause:</strong> convenience under deadline pressure.
-        <strong style="color: #ffffff;">Fix:</strong> externalize logic to Custom Metadata Types and Custom Settings so it is configurable, not compiled.
+      <div style="color: var(--pw, #ffffff); font-size: 13px; line-height: 1.65;">
+        <strong style="color: var(--pw, #ffffff);">Symptom:</strong> record IDs, org URLs, and business rules baked into code and formulas, so every environment move or business change becomes a manual hunt.
+        <strong style="color: var(--pw, #ffffff);">Root cause:</strong> convenience under deadline pressure.
+        <strong style="color: var(--pw, #ffffff);">Fix:</strong> externalize logic to Custom Metadata Types and Custom Settings so it is configurable, not compiled.
       </div>
     </div>
   </div>
@@ -798,28 +782,27 @@ On Salesforce specifically, debt accumulates faster than on many platforms becau
       width: 30px;
       height: 30px;
       border-radius: 50%;
-      background: #10b981;
-      color: #ffffff;
+      background: #0a7653;
+      color: var(--pw, #ffffff);
       font-size: 13px;
       font-weight: 700;
       line-height: 30px;
-      text-align: center;
-    ">5</div>
+      text-align: center; --pw: #ffffff;">5</div>
 
     <div style="flex: 1;">
       <div style="
         margin: 1px 0 5px;
-        color: #ffffff;
+        color: var(--pw, #ffffff);
         font-weight: 700;
         font-size: 14px;
       ">
         No source control or release process
       </div>
 
-      <div style="color: #ffffff; font-size: 13px; line-height: 1.65;">
-        <strong style="color: #ffffff;">Symptom:</strong> changes made directly in production, no clear history of who changed what, deployments done by hand.
-        <strong style="color: #ffffff;">Root cause:</strong> the org grew faster than its engineering discipline.
-        <strong style="color: #ffffff;">Fix:</strong> adopt version control and a defined CI/CD release pipeline. This is the single highest-leverage change most Salesforce teams can make.
+      <div style="color: var(--pw, #ffffff); font-size: 13px; line-height: 1.65;">
+        <strong style="color: var(--pw, #ffffff);">Symptom:</strong> changes made directly in production, no clear history of who changed what, deployments done by hand.
+        <strong style="color: var(--pw, #ffffff);">Root cause:</strong> the org grew faster than its engineering discipline.
+        <strong style="color: var(--pw, #ffffff);">Fix:</strong> adopt version control and a defined CI/CD release pipeline. This is the single highest-leverage change most Salesforce teams can make.
       </div>
     </div>
   </div>
@@ -837,12 +820,12 @@ On Salesforce specifically, debt accumulates faster than on many platforms becau
   font-family: Arial, Helvetica, sans-serif;
   font-size: 14px;
   line-height: 1.7;
-  color: #ffffff;
+  color: var(--pw, #ffffff);
 ">
 
   <p style="
     margin: 0 0 18px 0;
-    color: #ffffff;
+    color: var(--pw, #ffffff);
   ">
     You cannot fix all five at once, and trying usually stalls the roadmap. Sequence by risk and leverage rather than by which bothers you most.
   </p>
@@ -850,42 +833,42 @@ On Salesforce specifically, debt accumulates faster than on many platforms becau
   <ol style="
     margin: 0 0 18px 0;
     padding-left: 28px;
-    color: #ffffff;
+    color: var(--pw, #ffffff);
   ">
 
     <li style="
       margin-bottom: 12px;
       padding-left: 2px;
-      color: #ffffff;
+      color: var(--pw, #ffffff);
     ">
-      <strong style="color: #ffffff;">Establish the release process first (pattern 5).</strong>
+      <strong style="color: var(--pw, #ffffff);">Establish the release process first (pattern 5).</strong>
       Source control and a repeatable deploy make every other fix safer and reversible. It is the foundation the rest stand on.
     </li>
 
     <li style="
       margin-bottom: 12px;
       padding-left: 2px;
-      color: #ffffff;
+      color: var(--pw, #ffffff);
     ">
-      <strong style="color: #ffffff;">Stabilize whatever is actively causing incidents.</strong>
+      <strong style="color: var(--pw, #ffffff);">Stabilize whatever is actively causing incidents.</strong>
       If automation sprawl is breaking things monthly, it jumps the queue regardless of the ideal order - stop the bleeding.
     </li>
 
     <li style="
       margin-bottom: 12px;
       padding-left: 2px;
-      color: #ffffff;
+      color: var(--pw, #ffffff);
     ">
-      <strong style="color: #ffffff;">Address bloat and hardcoding incrementally.</strong>
+      <strong style="color: var(--pw, #ffffff);">Address bloat and hardcoding incrementally.</strong>
       Clean each area as you touch it for feature work, rather than launching a big-bang cleanup that competes with delivery.
     </li>
 
     <li style="
       margin-bottom: 0;
       padding-left: 2px;
-      color: #ffffff;
+      color: var(--pw, #ffffff);
     ">
-      <strong style="color: #ffffff;">Make prevention permanent.</strong>
+      <strong style="color: var(--pw, #ffffff);">Make prevention permanent.</strong>
       A governance gate for new fields and automation stops the debt you just cleared from silently rebuilding.
     </li>
 
@@ -898,8 +881,7 @@ On Salesforce specifically, debt accumulates faster than on many platforms becau
     background-color: #eef6ff;
     border-left: 4px solid #2563eb;
     border-radius: 9px;
-    color: #073b66;
-  ">
+    color: #073b66; --pw: #0F1B2D;">
 
     <div style="
       margin: 0 0 8px 0;
@@ -938,8 +920,7 @@ On Salesforce specifically, debt accumulates faster than on many platforms becau
   background: linear-gradient(135deg, #effff8 0%, #d8f8e9 100%);
   border: 1px solid #35d6a1;
   border-radius: 14px;
-  font-family: Arial, Helvetica, sans-serif;
-">
+  font-family: Arial, Helvetica, sans-serif; --pw: #0F1B2D;">
 
   <h2 style="
     margin: 0 0 10px 0;
@@ -967,16 +948,15 @@ On Salesforce specifically, debt accumulates faster than on many platforms becau
      style="
        display: inline-block;
        padding: 12px 22px;
-       background-color: #10b981;
-       color: #ffffff;
+       background-color: #0a7653;
+       color: var(--pw, #ffffff);
        text-decoration: none;
        font-family: Arial, Helvetica, sans-serif;
        font-size: 13px;
        line-height: 1.3;
        font-weight: 700;
        border-radius: 25px;
-       box-shadow: 0 7px 15px rgba(16, 185, 129, 0.25);
-     ">
+       box-shadow: 0 7px 15px rgba(16, 185, 129, 0.25); --pw: #ffffff;">
     Discuss Your Salesforce Technical Debt
   </a>
 
@@ -990,14 +970,14 @@ On Salesforce specifically, debt accumulates faster than on many platforms becau
   font-family: Arial, Helvetica, sans-serif;
   font-size: 13px;
   line-height: 1.7;
-  color: #ffffff;
+  color: var(--pw, #ffffff);
 ">
 
   <p style="
     margin: 0 0 14px 0;
     font-size: 14px;
     line-height: 1.6;
-    color: #ffffff;
+    color: var(--pw, #ffffff);
   ">
     Not every debt problem needs outside help. Use this as a rough decision guide:
   </p>
@@ -1015,18 +995,18 @@ On Salesforce specifically, debt accumulates faster than on many platforms becau
       table-layout: fixed;
       font-family: Arial, Helvetica, sans-serif;
       font-size: 13px;
-      color: #ffffff;
+      color: var(--pw, #ffffff);
     ">
 
       <thead>
-        <tr style="background-color: #087f5b;">
+        <tr style="background-color: #087f5b; --pw: #ffffff;">
           <th style="
             width: 50%;
             padding: 10px 12px;
             text-align: left;
             font-size: 12px;
             font-weight: 700;
-            color: #ffffff;
+            color: var(--pw, #ffffff);
           ">
             Situation
           </th>
@@ -1037,7 +1017,7 @@ On Salesforce specifically, debt accumulates faster than on many platforms becau
             text-align: left;
             font-size: 12px;
             font-weight: 700;
-            color: #ffffff;
+            color: var(--pw, #ffffff);
           ">
             Who should lead
           </th>
@@ -1051,7 +1031,7 @@ On Salesforce specifically, debt accumulates faster than on many platforms becau
             padding: 11px 12px;
             border-bottom: 1px solid rgba(255,255,255,0.18);
             vertical-align: top;
-            color: #ffffff;
+            color: var(--pw, #ffffff);
           ">
             You have a strong admin/dev team and the debt is contained to one area
           </td>
@@ -1060,7 +1040,7 @@ On Salesforce specifically, debt accumulates faster than on many platforms becau
             padding: 11px 12px;
             border-bottom: 1px solid rgba(255,255,255,0.18);
             vertical-align: top;
-            color: #ffffff;
+            color: var(--pw, #ffffff);
           ">
             Internal team, with a clear plan
           </td>
@@ -1071,7 +1051,7 @@ On Salesforce specifically, debt accumulates faster than on many platforms becau
             padding: 11px 12px;
             border-bottom: 1px solid rgba(255,255,255,0.18);
             vertical-align: top;
-            color: #ffffff;
+            color: var(--pw, #ffffff);
           ">
             You need to stand up source control and CI/CD for the first time
           </td>
@@ -1080,7 +1060,7 @@ On Salesforce specifically, debt accumulates faster than on many platforms becau
             padding: 11px 12px;
             border-bottom: 1px solid rgba(255,255,255,0.18);
             vertical-align: top;
-            color: #ffffff;
+            color: var(--pw, #ffffff);
           ">
             Partner accelerates it and transfers the practice to your team
           </td>
@@ -1091,7 +1071,7 @@ On Salesforce specifically, debt accumulates faster than on many platforms becau
             padding: 11px 12px;
             border-bottom: 1px solid rgba(255,255,255,0.18);
             vertical-align: top;
-            color: #ffffff;
+            color: var(--pw, #ffffff);
           ">
             Automation sprawl spans many objects and owners
           </td>
@@ -1100,7 +1080,7 @@ On Salesforce specifically, debt accumulates faster than on many platforms becau
             padding: 11px 12px;
             border-bottom: 1px solid rgba(255,255,255,0.18);
             vertical-align: top;
-            color: #ffffff;
+            color: var(--pw, #ffffff);
           ">
             Partner - untangling safely needs architecture experience
           </td>
@@ -1111,7 +1091,7 @@ On Salesforce specifically, debt accumulates faster than on many platforms becau
             padding: 11px 12px;
             border-bottom: 1px solid rgba(255,255,255,0.18);
             vertical-align: top;
-            color: #ffffff;
+            color: var(--pw, #ffffff);
           ">
             Debt is blocking an AI or integration initiative on a deadline
           </td>
@@ -1120,7 +1100,7 @@ On Salesforce specifically, debt accumulates faster than on many platforms becau
             padding: 11px 12px;
             border-bottom: 1px solid rgba(255,255,255,0.18);
             vertical-align: top;
-            color: #ffffff;
+            color: var(--pw, #ffffff);
           ">
             Partner - the remediation and the initiative must be sequenced together
           </td>
@@ -1130,7 +1110,7 @@ On Salesforce specifically, debt accumulates faster than on many platforms becau
           <td style="
             padding: 11px 12px;
             vertical-align: top;
-            color: #ffffff;
+            color: var(--pw, #ffffff);
           ">
             You lack the bandwidth to remediate while keeping the lights on
           </td>
@@ -1138,7 +1118,7 @@ On Salesforce specifically, debt accumulates faster than on many platforms becau
           <td style="
             padding: 11px 12px;
             vertical-align: top;
-            color: #ffffff;
+            color: var(--pw, #ffffff);
           ">
             Partner - so delivery does not stall during cleanup
           </td>
@@ -1153,7 +1133,7 @@ On Salesforce specifically, debt accumulates faster than on many platforms becau
     margin: 18px 0 0 0;
     font-size: 14px;
     line-height: 1.7;
-    color: #ffffff;
+    color: var(--pw, #ffffff);
   ">
     The honest tell is rarely capability - it is bandwidth and breadth. A capable internal team can fix a contained problem well; a partner earns its place when the debt is cross-cutting, the discipline is new, or the clock is running on something that depends on a clean foundation.
   </p>
@@ -1172,40 +1152,40 @@ On Salesforce specifically, debt accumulates faster than on many platforms becau
   font-family: Arial, Helvetica, sans-serif;
   font-size: 14px;
   line-height: 1.7;
-  color: #ffffff;
+  color: var(--pw, #ffffff);
 ">
 
   <li style="
     margin-bottom: 10px;
-    color: #ffffff;
+    color: var(--pw, #ffffff);
   ">
     Salesforce technical debt is a direct tax on delivery speed and operational risk, not an abstract engineering concern.
   </li>
 
   <li style="
     margin-bottom: 10px;
-    color: #ffffff;
+    color: var(--pw, #ffffff);
   ">
     Five patterns account for most of it: automation sprawl, untrusted Apex, field and object bloat, hardcoded logic, and no release process.
   </li>
 
   <li style="
     margin-bottom: 10px;
-    color: #ffffff;
+    color: var(--pw, #ffffff);
   ">
     The patterns compound, so fixing the foundation - source control and a release pipeline - first makes every other fix safer.
   </li>
 
   <li style="
     margin-bottom: 10px;
-    color: #ffffff;
+    color: var(--pw, #ffffff);
   ">
     Pay debt down incrementally as you touch each area, and add governance gates so it does not silently rebuild.
   </li>
 
   <li style="
     margin-bottom: 0;
-    color: #ffffff;
+    color: var(--pw, #ffffff);
   ">
     Bring in a partner when the debt is cross-cutting, the engineering discipline is new, or it is blocking a strategic initiative on a deadline.
   </li>
@@ -1219,8 +1199,7 @@ On Salesforce specifically, debt accumulates faster than on many platforms becau
   background: #f8f9fa;
   border-radius: 12px;
   font-family: Arial, Helvetica, sans-serif;
-  box-sizing: border-box;
-">
+  box-sizing: border-box; --pw: #0F1B2D;">
 
   <h3 style="
     margin: 0 0 14px 0;
@@ -1243,7 +1222,7 @@ On Salesforce specifically, debt accumulates faster than on many platforms becau
 
     <li>
       <a href="/blog/salesforce-org-health-check" style="
-          color: #008568;
+          color: #00785e;
           text-decoration: underline;
           text-decoration-thickness: 1px;
           text-underline-offset: 2px;
@@ -1252,7 +1231,7 @@ On Salesforce specifically, debt accumulates faster than on many platforms becau
 
     <li>
       <a href="/blog/headless-salesforce-api-first-architecture" style="
-          color: #008568;
+          color: #00785e;
           text-decoration: underline;
           text-decoration-thickness: 1px;
           text-underline-offset: 2px;
@@ -1261,7 +1240,7 @@ On Salesforce specifically, debt accumulates faster than on many platforms becau
 
     <li>
       <a href="/solutions/enterprise-application-modernization" style="
-          color: #008568;
+          color: #00785e;
           text-decoration: underline;
           text-decoration-thickness: 1px;
           text-underline-offset: 2px;
@@ -1270,7 +1249,7 @@ On Salesforce specifically, debt accumulates faster than on many platforms becau
 
     <li>
       <a href="/enterprise/salesforce" style="
-          color: #008568;
+          color: #00785e;
           text-decoration: underline;
           text-decoration-thickness: 1px;
           text-underline-offset: 2px;
@@ -1285,17 +1264,16 @@ On Salesforce specifically, debt accumulates faster than on many platforms becau
   width: 100%;
   margin: 55px 0 40px 0;
   padding: 50px 30px;
-  background: linear-gradient(135deg, #087f5b, #12b981);
+  background: linear-gradient(135deg, #087f5b, #0c7653);
   border-radius: 18px;
   font-family: Arial, Helvetica, sans-serif;
   box-sizing: border-box;
-  text-align: center;
-">
+  text-align: center; --pw: #ffffff;">
 
   <h2 style="
     margin: 0 0 28px 0;
     padding: 0;
-    color: #ffffff;
+    color: var(--pw, #ffffff);
     font-size: 24px;
     font-weight: 700;
     line-height: 1.3;
@@ -1307,7 +1285,7 @@ On Salesforce specifically, debt accumulates faster than on many platforms becau
     margin: 0 auto 28px auto;
     padding: 0;
     max-width: 680px;
-    color: #ffffff;
+    color: var(--pw, #ffffff);
     font-size: 16px;
     font-weight: 400;
     line-height: 1.7;
@@ -1333,8 +1311,7 @@ On Salesforce specifically, debt accumulates faster than on many platforms becau
       font-size: 15px;
       font-weight: 700;
       line-height: 1.2;
-      text-decoration: none;
-    ">
+      text-decoration: none; --pw: #0F1B2D;">
       Our Salesforce Practice
     </a>
 
@@ -1342,7 +1319,7 @@ On Salesforce specifically, debt accumulates faster than on many platforms becau
       display: inline-block;
       padding: 15px 28px;
       background: transparent;
-      color: #ffffff;
+      color: var(--pw, #ffffff);
       border: 2px solid rgba(255,255,255,0.75);
       border-radius: 30px;
       font-size: 15px;

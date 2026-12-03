@@ -34,11 +34,11 @@
 
 <script>document.documentElement.classList.add('js')</script>
 <link rel="preload" href="/assets/fonts/montserrat-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/styles.css?v=40">
+<link rel="stylesheet" href="/assets/css/styles.css?v=41">
 <link rel="stylesheet" href="/assets/css/pages.css?v=22">
-<link rel="stylesheet" href="/assets/css/editorial.css?v=2">
+<link rel="stylesheet" href="/assets/css/editorial.css?v=3">
 <link rel="stylesheet" href="/assets/css/insights.css?v=22">
-<link rel="stylesheet" href="/assets/css/aurora.css?v=11">
+<link rel="stylesheet" href="/assets/css/aurora.css?v=17">
 
 <script type="application/ld+json">
 {
@@ -131,7 +131,7 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "On this pageOn this pageWhy Pilots Stall (And It Is Rarely the AI)The 90-Day RoadmapMilestones & Metrics for Each PhaseGovernance That Scales With YouCommon Mistakes That Push Timelines to Six-Plus MonthsBefore You StartStuck in pilot purgatory?Cross from pilot to production The hardest part of an AI agent project usually is not launching the pilot. It is what happens after: the pilot works, everyone is pleased, and then it sits in 'pilot' status for six months because nobody built the path to production into the original plan. This is what the industry calls pilot purgatory, and it is rarely a technology problem - it is a planning gap. This roadmap lays out the phase-by-phase path we use to move a working pilot into full production in roughly 90 days. * { box-sizing: border-box; } body { margin: 0; padding: 12px 18px; font-family: Arial, Helvetica, sans-serif; background: #ffffff; } .by-the-numbers { width: 100%; padding: 24px 28px 23px; border: 1px solid #45d9a2; border-radius: 14px; background-color: #effcf7; color: #000000; font-size: 16px; line-height: 1.75; } .numbers-title { margin: 0 0 8px 0; color: #000000; font-size: 16px; font-weight: 700; line-height: 1.3; letter-spacing: 0.5px; } .numbers-content { margin: 0; padding: 0; color: #000000; font-size: 16px; font-weight: 400; line-height: 1.75; } .numbers-content strong { color: #000000; font-weight: 700; } .numbers-content a { color: #008568; font-size: 16px; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 2px; } .numbers-content a:hover { color: #008568; } BY THE NUMBERS Gartner projects over 40% of agentic AI projects will be canceled by the end of 2027 - most of them stuck between a promising pilot and production. That gap is exactly what this 90-day roadmap is built to cross. Source: Gartner Why Pilots Stall (And It Is Rarely the AI) Pilots that do not progress usually share one of three causes: no pre-agreed definition of what 'ready for production' actually means, no owner responsible for driving the transition, or a scope so narrow that scaling it requires redoing foundational work that should have been built to scale from day one. None of these are technology problems. All three are preventable with the right plan going in. * { box-sizing: border-box; } body { margin: 0; padding: 18px; font-family: Arial, Helvetica, sans-serif; background: #ffffff; color: #000000; } .roadmap { width: 100%; } .roadmap-title { display: inline-block; margin: 0 0 30px 0; padding-bottom: 10px; color: #ffffff; font-size: 24px; font-weight: 700; line-height: 1.2; border-bottom: 3px solid #10b981; } .roadmap-card { position: relative; display: flex; width: 100%; margin-bottom: 14px; padding: 18px 24px 18px 20px; border: 1px solid #dfe3e8; border-left: 5px solid #10b981; border-radius: 12px; background: #ffffff; box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06); } .roadmap-number { flex: 0 0 36px; width: 36px; height: 36px; margin: 0 16px 0 0; display: flex; align-items: center; justify-content: center; border-radius: 50%; background: #10b981; color: #ffffff; font-size: 16px; font-weight: 700; line-height: 1; } .roadmap-content { flex: 1; min-width: 0; } .roadmap-heading { margin: 3px 0 7px 0; color: #002b68; font-size: 16px; font-weight: 700; line-height: 1.4; } .roadmap-text { margin: 0; color: #425a78; font-size: 15px; font-weight: 400; line-height: 1.75; } .roadmap-card:last-child { margin-bottom: 0; } The 90-Day Roadmap 1 Days 1-30: Foundation Resolve the data quality issues and define the scope boundaries everything downstream depends on. Design guardrails and approval workflows now, not later. Milestone: data readiness signed off, scope and guardrails documented, success metric agreed with stakeholders. 2 Days 31-60: Controlled Pilot A small, real user group interacts with the agent against real data, within the bounded scope. Surface the edge cases clean test data never would. Milestone: the pilot hits its pre-agreed success metric consistently across a meaningful sample; edge cases resolved. 3 Days 61-90: Production Rollout Access expands in phases - by team, region, or use case - with monitoring live throughout and the governance owner actively tracking decisions, not just uptime. Milestone: full target user base live, dashboards active, governance owner formally handed ongoing oversight. Milestones & Metrics for Each Phase PhaseKey metricGate to next phaseFoundationData quality score, scope sign-offStakeholder agreement on success metricControlled pilotResolution accuracy, escalation rateMetric hit consistently, not just onceProduction rolloutAdoption rate, deflection rate, incident rateFull user base live with stable metrics Governance That Scales With You The governance model you design in the foundation phase needs to work at production scale, not just pilot scale. The named owner from day one is not a placeholder - they need the authority and the monitoring tools to manage an agent operating across a full production user base, not just a 10-person pilot group. This is the difference between an agent that stays trustworthy and one that quietly drifts. Common Mistakes That Push Timelines to Six-Plus Months Treating the pilot as the finish line instead of a checkpoint on the way to production.Expanding scope during the pilot instead of after it is proven, which resets the clock on validation.No pre-agreed metric, so 'is this ready?' becomes a subjective debate.Underinvesting in the foundation phase to hit an artificial launch date, which guarantees rework.No governance owner named until after launch, leaving no one accountable for the transition. * { box-sizing: border-box; } body { margin: 0; padding: 14px 15px; font-family: Arial, Helvetica, sans-serif; background: #ffffff; } .through-line { width: 100%; padding: 22px 24px 20px; border-left: 5px solid #10b981; border-radius: 12px; background-color: #ecfdf5; color: #000000; font-size: 16px; line-height: 1.7; } .through-line-title { margin: 0 0 8px 0; padding: 0; color: #000000; font-size: 16px; font-weight: 700; line-height: 1.3; letter-spacing: 0.5px; } .through-line-text { margin: 0; padding: 0; color: #000000; font-size: 16px; font-weight: 400; line-height: 1.7; } THE THROUGH-LINE Every stall above traces back to something skipped in the first 30 days. Spend disproportionately on the foundation phase; it is the cheapest time to fix anything. Before You Start If your organization has not resolved the foundational data and scope questions this roadmap depends on, start with our Enterprise Agent-Readiness Checklist, and read the Agentforce Enterprise Playbook for how governed agents run in production. For realistic end-to-end timelines, see our Agentforce Implementation Guide. * { box-sizing: border-box; } body { margin: 0; padding: 6px 18px; font-family: Arial, Helvetica, sans-serif; background: #ffffff; color: #000000; } .pilot-cta { width: 100%; padding: 28px 30px 30px; border: 1px solid #45d9a2; border-radius: 15px; background: linear-gradient(135deg, #effcf7 0%, #d8f8e9 100%); } .pilot-title { margin: 0 0 10px 0; color: #007a63; font-size: 18px; font-weight: 700; line-height: 1.4; } .pilot-text { margin: 0 0 19px 0; color: #000000; font-size: 16px; font-weight: 400; line-height: 1.75; max-width: 760px; } .pilot-button { display: inline-block; padding: 15px 28px; border-radius: 30px; background: #10b981; color: #ffffff; font-size: 15px; font-weight: 700; line-height: 1.2; text-decoration: none; box-shadow: 0 7px 14px rgba(16, 185, 129, 0.25); } .pilot-button:hover { background: #0ea574; color: #ffffff; } Stuck in pilot purgatory? We help teams cross from a promising pilot to a governed production rollout - with the foundation, metrics, and ownership built in. Talk to Our Team Related Articles Enterprise Agent-Readiness Checklist Agentforce Implementation Guide Agentforce Enterprise Playbook What is Agentforce? Cross from pilot to production See how our Agentforce model builds this roadmap in from day one - or meet us at Dreamforce 2026. Our Salesforce Practice Meet Us at Dreamforce AgentforceAI agentspilot to productionSalesforce roadmapAI deployment On this pageWhy Pilots Stall (And It Is Rarely the AI)The 90-Day RoadmapMilestones & Metrics for Each PhaseGovernance That Scales With YouCommon Mistakes That Push Timelines to Six-Plus MonthsBefore You StartStuck in pilot purgatory?Cross from pilot to production Agentforce Apply this to the actual platform. A senior architect replies within one business day. Talk to a senior architect &rarr; ShareLinkedInXEmail Questions this article answers. How long does it realistically take to go from an Agentforce pilot to production?",
+          "name": "On this pageOn this pageWhy Pilots Stall (And It Is Rarely the AI)The 90-Day RoadmapMilestones & Metrics for Each PhaseGovernance That Scales With YouCommon Mistakes That Push Timelines to Six-Plus MonthsBefore You StartStuck in pilot purgatory?Cross from pilot to production The hardest part of an AI agent project usually is not launching the pilot. It is what happens after: the pilot works, everyone is pleased, and then it sits in 'pilot' status for six months because nobody built the path to production into the original plan. This is what the industry calls pilot purgatory, and it is rarely a technology problem - it is a planning gap. This roadmap lays out the phase-by-phase path we use to move a working pilot into full production in roughly 90 days. * { box-sizing: border-box; } .by-the-numbers { width: 100%; padding: 24px 28px 23px; border: 1px solid #45d9a2; border-radius: 14px; background-color: #effcf7; color: #000000; font-size: 16px; line-height: 1.75; --pw: #0F1B2D;} .numbers-title { margin: 0 0 8px 0; color: #000000; font-size: 16px; font-weight: 700; line-height: 1.3; letter-spacing: 0.5px; } .numbers-content { margin: 0; padding: 0; color: #000000; font-size: 16px; font-weight: 400; line-height: 1.75; } .numbers-content strong { color: #000000; font-weight: 700; } .numbers-content a { color: #00785e; font-size: 16px; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 2px; } .numbers-content a:hover { color: #00785e; } BY THE NUMBERS Gartner projects over 40% of agentic AI projects will be canceled by the end of 2027 - most of them stuck between a promising pilot and production. That gap is exactly what this 90-day roadmap is built to cross. Source: Gartner Why Pilots Stall (And It Is Rarely the AI) Pilots that do not progress usually share one of three causes: no pre-agreed definition of what 'ready for production' actually means, no owner responsible for driving the transition, or a scope so narrow that scaling it requires redoing foundational work that should have been built to scale from day one. None of these are technology problems. All three are preventable with the right plan going in. * { box-sizing: border-box; } .roadmap { width: 100%; } .roadmap-title { display: inline-block; margin: 0 0 30px 0; padding-bottom: 10px; color: var(--pw, #ffffff); font-size: 24px; font-weight: 700; line-height: 1.2; border-bottom: 3px solid #10b981; } .roadmap-card { position: relative; display: flex; width: 100%; margin-bottom: 14px; padding: 18px 24px 18px 20px; border: 1px solid #dfe3e8; border-left: 5px solid #10b981; border-radius: 12px; background: #ffffff; box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06); --pw: #0F1B2D;} .roadmap-number { flex: 0 0 36px; width: 36px; height: 36px; margin: 0 16px 0 0; display: flex; align-items: center; justify-content: center; border-radius: 50%; background: #0a7653; color: var(--pw, #ffffff); font-size: 16px; font-weight: 700; line-height: 1; --pw: #ffffff;} .roadmap-content { flex: 1; min-width: 0; } .roadmap-heading { margin: 3px 0 7px 0; color: #002b68; font-size: 16px; font-weight: 700; line-height: 1.4; } .roadmap-text { margin: 0; color: #425a78; font-size: 15px; font-weight: 400; line-height: 1.75; } .roadmap-card:last-child { margin-bottom: 0; } The 90-Day Roadmap 1 Days 1-30: Foundation Resolve the data quality issues and define the scope boundaries everything downstream depends on. Design guardrails and approval workflows now, not later. Milestone: data readiness signed off, scope and guardrails documented, success metric agreed with stakeholders. 2 Days 31-60: Controlled Pilot A small, real user group interacts with the agent against real data, within the bounded scope. Surface the edge cases clean test data never would. Milestone: the pilot hits its pre-agreed success metric consistently across a meaningful sample; edge cases resolved. 3 Days 61-90: Production Rollout Access expands in phases - by team, region, or use case - with monitoring live throughout and the governance owner actively tracking decisions, not just uptime. Milestone: full target user base live, dashboards active, governance owner formally handed ongoing oversight. Milestones & Metrics for Each Phase PhaseKey metricGate to next phaseFoundationData quality score, scope sign-offStakeholder agreement on success metricControlled pilotResolution accuracy, escalation rateMetric hit consistently, not just onceProduction rolloutAdoption rate, deflection rate, incident rateFull user base live with stable metrics Governance That Scales With You The governance model you design in the foundation phase needs to work at production scale, not just pilot scale. The named owner from day one is not a placeholder - they need the authority and the monitoring tools to manage an agent operating across a full production user base, not just a 10-person pilot group. This is the difference between an agent that stays trustworthy and one that quietly drifts. Common Mistakes That Push Timelines to Six-Plus Months Treating the pilot as the finish line instead of a checkpoint on the way to production.Expanding scope during the pilot instead of after it is proven, which resets the clock on validation.No pre-agreed metric, so 'is this ready?' becomes a subjective debate.Underinvesting in the foundation phase to hit an artificial launch date, which guarantees rework.No governance owner named until after launch, leaving no one accountable for the transition. * { box-sizing: border-box; } .through-line { width: 100%; padding: 22px 24px 20px; border-left: 5px solid #10b981; border-radius: 12px; background-color: #ecfdf5; color: #000000; font-size: 16px; line-height: 1.7; --pw: #0F1B2D;} .through-line-title { margin: 0 0 8px 0; padding: 0; color: #000000; font-size: 16px; font-weight: 700; line-height: 1.3; letter-spacing: 0.5px; } .through-line-text { margin: 0; padding: 0; color: #000000; font-size: 16px; font-weight: 400; line-height: 1.7; } THE THROUGH-LINE Every stall above traces back to something skipped in the first 30 days. Spend disproportionately on the foundation phase; it is the cheapest time to fix anything. Before You Start If your organization has not resolved the foundational data and scope questions this roadmap depends on, start with our Enterprise Agent-Readiness Checklist, and read the Agentforce Enterprise Playbook for how governed agents run in production. For realistic end-to-end timelines, see our Agentforce Implementation Guide. * { box-sizing: border-box; } .pilot-cta { width: 100%; padding: 28px 30px 30px; border: 1px solid #45d9a2; border-radius: 15px; background: linear-gradient(135deg, #effcf7 0%, #d8f8e9 100%); --pw: #0F1B2D;} .pilot-title { margin: 0 0 10px 0; color: #007a63; font-size: 18px; font-weight: 700; line-height: 1.4; } .pilot-text { margin: 0 0 19px 0; color: #000000; font-size: 16px; font-weight: 400; line-height: 1.75; max-width: 760px; } .pilot-button { display: inline-block; padding: 15px 28px; border-radius: 30px; background: #0a7653; color: var(--pw, #ffffff); font-size: 15px; font-weight: 700; line-height: 1.2; text-decoration: none; box-shadow: 0 7px 14px rgba(16, 185, 129, 0.25); --pw: #ffffff;} .pilot-button:hover { background: #0a7351; color: var(--pw, #ffffff); --pw: #ffffff;} Stuck in pilot purgatory? We help teams cross from a promising pilot to a governed production rollout - with the foundation, metrics, and ownership built in. Talk to Our Team Related Articles Enterprise Agent-Readiness Checklist Agentforce Implementation Guide Agentforce Enterprise Playbook What is Agentforce? Cross from pilot to production See how our Agentforce model builds this roadmap in from day one - or meet us at Dreamforce 2026. Our Salesforce Practice Meet Us at Dreamforce AgentforceAI agentspilot to productionSalesforce roadmapAI deployment On this pageWhy Pilots Stall (And It Is Rarely the AI)The 90-Day RoadmapMilestones & Metrics for Each PhaseGovernance That Scales With YouCommon Mistakes That Push Timelines to Six-Plus MonthsBefore You StartStuck in pilot purgatory?Cross from pilot to production Agentforce Apply this to the actual platform. A senior architect replies within one business day. Talk to a senior architect &rarr; ShareLinkedInXEmail Questions this article answers. How long does it realistically take to go from an Agentforce pilot to production?",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "A well-run rollout typically takes about 90 days once the pilot itself is running, broken into a foundation phase, a controlled pilot phase, and a phased production rollout. Timelines extend when data readiness or governance work was skipped earlier in the project."
@@ -353,13 +353,6 @@
       box-sizing: border-box;
     }
 
-    body {
-      margin: 0;
-      padding: 12px 18px;
-      font-family: Arial, Helvetica, sans-serif;
-      background: #ffffff;
-    }
-
     .by-the-numbers {
       width: 100%;
       padding: 24px 28px 23px;
@@ -368,8 +361,7 @@
       background-color: #effcf7;
       color: #000000;
       font-size: 16px;
-      line-height: 1.75;
-    }
+      line-height: 1.75; --pw: #0F1B2D;}
 
     .numbers-title {
       margin: 0 0 8px 0;
@@ -395,7 +387,7 @@
     }
 
     .numbers-content a {
-      color: #008568;
+      color: #00785e;
       font-size: 16px;
       text-decoration: underline;
       text-decoration-thickness: 1px;
@@ -403,7 +395,7 @@
     }
 
     .numbers-content a:hover {
-      color: #008568;
+      color: #00785e;
     }
   </style>
 
@@ -432,14 +424,6 @@
     box-sizing: border-box;
   }
 
-  body {
-    margin: 0;
-    padding: 18px;
-    font-family: Arial, Helvetica, sans-serif;
-    background: #ffffff;
-    color: #000000;
-  }
-
   .roadmap {
     width: 100%;
   }
@@ -448,7 +432,7 @@
     display: inline-block;
     margin: 0 0 30px 0;
     padding-bottom: 10px;
-    color: #ffffff;
+    color: var(--pw, #ffffff);
     font-size: 24px;
     font-weight: 700;
     line-height: 1.2;
@@ -465,8 +449,7 @@
     border-left: 5px solid #10b981;
     border-radius: 12px;
     background: #ffffff;
-    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
-  }
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06); --pw: #0F1B2D;}
 
   .roadmap-number {
     flex: 0 0 36px;
@@ -477,12 +460,11 @@
     align-items: center;
     justify-content: center;
     border-radius: 50%;
-    background: #10b981;
-    color: #ffffff;
+    background: #0a7653;
+    color: var(--pw, #ffffff);
     font-size: 16px;
     font-weight: 700;
-    line-height: 1;
-  }
+    line-height: 1; --pw: #ffffff;}
 
   .roadmap-content {
     flex: 1;
@@ -586,13 +568,6 @@
       box-sizing: border-box;
     }
 
-    body {
-      margin: 0;
-      padding: 14px 15px;
-      font-family: Arial, Helvetica, sans-serif;
-      background: #ffffff;
-    }
-
     .through-line {
       width: 100%;
       padding: 22px 24px 20px;
@@ -601,8 +576,7 @@
       background-color: #ecfdf5;
       color: #000000;
       font-size: 16px;
-      line-height: 1.7;
-    }
+      line-height: 1.7; --pw: #0F1B2D;}
 
     .through-line-title {
       margin: 0 0 8px 0;
@@ -647,21 +621,12 @@
       box-sizing: border-box;
     }
 
-    body {
-      margin: 0;
-      padding: 6px 18px;
-      font-family: Arial, Helvetica, sans-serif;
-      background: #ffffff;
-      color: #000000;
-    }
-
     .pilot-cta {
       width: 100%;
       padding: 28px 30px 30px;
       border: 1px solid #45d9a2;
       border-radius: 15px;
-      background: linear-gradient(135deg, #effcf7 0%, #d8f8e9 100%);
-    }
+      background: linear-gradient(135deg, #effcf7 0%, #d8f8e9 100%); --pw: #0F1B2D;}
 
     .pilot-title {
       margin: 0 0 10px 0;
@@ -684,19 +649,17 @@
       display: inline-block;
       padding: 15px 28px;
       border-radius: 30px;
-      background: #10b981;
-      color: #ffffff;
+      background: #0a7653;
+      color: var(--pw, #ffffff);
       font-size: 15px;
       font-weight: 700;
       line-height: 1.2;
       text-decoration: none;
-      box-shadow: 0 7px 14px rgba(16, 185, 129, 0.25);
-    }
+      box-shadow: 0 7px 14px rgba(16, 185, 129, 0.25); --pw: #ffffff;}
 
     .pilot-button:hover {
-      background: #0ea574;
-      color: #ffffff;
-    }
+      background: #0a7351;
+      color: var(--pw, #ffffff); --pw: #ffffff;}
   </style>
 
 <div class="pilot-cta">
@@ -724,8 +687,7 @@
   background: #f7f8fa;
   border-radius: 12px;
   font-family: Arial, Helvetica, sans-serif;
-  box-sizing: border-box;
-">
+  box-sizing: border-box; --pw: #0F1B2D;">
 
   <!-- TITLE -->
   <h3 style="
@@ -751,7 +713,7 @@
       line-height: 1.4;
     ">
       <a href="/blog/enterprise-agent-readiness-checklist" style="
-           color: #008b8b;
+           color: #007575;
            text-decoration: underline;
          ">
         Enterprise Agent-Readiness Checklist
@@ -764,7 +726,7 @@
       line-height: 1.4;
     ">
       <a href="/blog/agentforce-implementation-guide" style="
-           color: #008b8b;
+           color: #007575;
            text-decoration: underline;
          ">
         Agentforce Implementation Guide
@@ -777,7 +739,7 @@
       line-height: 1.4;
     ">
       <a href="/blog/agentforce-enterprise-playbook" style="
-           color: #008b8b;
+           color: #007575;
            text-decoration: underline;
          ">
         Agentforce Enterprise Playbook
@@ -790,7 +752,7 @@
       line-height: 1.4;
     ">
       <a href="/blog/what-is-agentforce" style="
-           color: #008b8b;
+           color: #007575;
            text-decoration: underline;
          ">
         What is Agentforce?
@@ -807,14 +769,13 @@
   margin: 55px 0 40px 0;
   padding: 48px 32px;
   border-radius: 18px;
-  background: linear-gradient(135deg, #087f5b 0%, #10b981 100%);
+  background: linear-gradient(135deg, #087f5b 0%, #0a7653 100%);
   text-align: center;
-  box-sizing: border-box;
-">
+  box-sizing: border-box; --pw: #ffffff;">
 
   <h2 style="
     margin: 0 0 28px 0;
-    color: #ffffff;
+    color: var(--pw, #ffffff);
     font-size: 24px;
     line-height: 1.3;
     font-weight: 700;
@@ -825,7 +786,7 @@
   <p style="
     margin: 0 auto 28px auto;
     max-width: 650px;
-    color: #ffffff;
+    color: var(--pw, #ffffff);
     font-size: 16px;
     line-height: 1.7;
     font-weight: 400;
@@ -853,8 +814,7 @@
       font-size: 15px;
       line-height: 1;
       font-weight: 700;
-      text-decoration: none;
-    ">
+      text-decoration: none; --pw: #0F1B2D;">
       Our Salesforce Practice
     </a>
 
@@ -863,7 +823,7 @@
       display: inline-block;
       padding: 16px 28px;
       background: transparent;
-      color: #ffffff;
+      color: var(--pw, #ffffff);
       border: 2px solid rgba(255,255,255,0.8);
       border-radius: 30px;
       font-size: 15px;

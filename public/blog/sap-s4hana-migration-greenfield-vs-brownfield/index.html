@@ -34,11 +34,11 @@
 
 <script>document.documentElement.classList.add('js')</script>
 <link rel="preload" href="/assets/fonts/montserrat-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/styles.css?v=40">
+<link rel="stylesheet" href="/assets/css/styles.css?v=41">
 <link rel="stylesheet" href="/assets/css/pages.css?v=22">
-<link rel="stylesheet" href="/assets/css/editorial.css?v=2">
+<link rel="stylesheet" href="/assets/css/editorial.css?v=3">
 <link rel="stylesheet" href="/assets/css/insights.css?v=22">
-<link rel="stylesheet" href="/assets/css/aurora.css?v=11">
+<link rel="stylesheet" href="/assets/css/aurora.css?v=17">
 
 <script type="application/ld+json">
 {
@@ -131,7 +131,7 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "On this pageOn this pageFirst, Reframe the DeadlineThe Three Approaches, Honestly ComparedThe Decision Factors That Actually MatterWhat Good Looks Like: A Real PatternSequencing: Whatever You Choose, Do These FirstNot sure which approach fits your landscape?Plan your S/4HANA move with clear eyes Most SAP S/4HANA programs are judged on the go-live. But the decision that actually determines whether the program succeeds happens months earlier, in a room full of people arguing about migration approach. Greenfield, brownfield, or selective is not a technical footnote. It sets the timeline, the risk profile, and how much of your business you are willing to rethink. With mainstream ECC maintenance ending, US enterprises are running out of room to defer this. This guide breaks down the three approaches, the trade-offs that actually matter, and how to match the right one to your situation. * { box-sizing: border-box; } body { margin: 0; padding: 14px 22px; font-family: Arial, Helvetica, sans-serif; background: #ffffff; } .the-clock { width: 100%; padding: 20px 22px 19px; border: 1px solid #45d9a2; border-radius: 13px; background-color: #effcf7; color: #000000; font-size: 16px; line-height: 1.7; } .clock-title { margin: 0 0 8px 0; padding: 0; color: #000000; font-size: 16px; font-weight: 700; line-height: 1.3; letter-spacing: 0.5px; } .clock-content { margin: 0; padding: 0; color: #000000; font-size: 16px; font-weight: 400; line-height: 1.7; } .clock-content strong { color: #000000; font-weight: 700; } .clock-content a { color: #008568; font-size: 16px; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 2px; } .clock-content a:hover { color: #008568; } THE CLOCK Mainstream maintenance for SAP ECC (Business Suite 7) ends December 31, 2027, with optional extended support through 2030, while S/4HANA is committed to at least 2040. The clock is why the migration-approach decision cannot wait - and why rushing it is the second-biggest risk after ignoring it. Source: E3 Magazine First, Reframe the Deadline The 2027 date creates urgency, but urgency is a bad reason to pick an approach. Rushing a greenfield redesign to beat a clock produces the worst of both worlds: a compressed timeline and a half-finished transformation. The enterprises that navigate this well treat the deadline as a planning constraint, not a strategy. Decide the approach on merit, then work backward to a realistic schedule. * { box-sizing: border-box; } body { margin: 0; padding: 18px 30px; font-family: Arial, Helvetica, sans-serif; background: #ffffff; color: #000000; } .approaches { width: 100%; } .approaches-title { display: inline-block; margin: 0 0 32px 0; padding-bottom: 10px; color: #ffffff; font-size: 24px; font-weight: 700; line-height: 1.2; border-bottom: 3px solid #10b981; } .approach-card { display: flex; width: 100%; margin-bottom: 14px; padding: 18px 24px 18px 22px; border: 1px solid #dfe3e8; border-left: 5px solid #10b981; border-radius: 12px; background: #ffffff; box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06); } .approach-number { flex: 0 0 36px; width: 36px; height: 36px; margin: 0 16px 0 0; display: flex; align-items: center; justify-content: center; border-radius: 50%; background: #10b981; color: #ffffff; font-size: 16px; font-weight: 700; line-height: 1; } .approach-content { flex: 1; min-width: 0; } .approach-heading { margin: 3px 0 7px 0; color: #002b68; font-size: 16px; font-weight: 700; line-height: 1.4; } .approach-text { margin: 0; color: #425a78; font-size: 15px; font-weight: 400; line-height: 1.75; } .approach-card:last-child { margin-bottom: 0; } The Three Approaches, Honestly Compared 1 Greenfield - a fresh implementation You rebuild on S/4HANA from a clean slate, redesigning processes around current best practice. Best when your ECC estate is heavily customized, processes have drifted from standard, and leadership wants to standardize. Watch out for change fatigue: a greenfield build asks the business to relearn how it works. 2 Brownfield - a system conversion You convert your existing ECC system to S/4HANA in place, carrying configuration, history, and customization forward. Best when current processes are stable and the goal is to get onto S/4HANA with minimal disruption. Watch out for carrying technical debt into the system that is supposed to be your future. 3 Selective (bluefield) - a hybrid You move selected processes, data, and configuration into a new S/4HANA environment while leaving the rest behind. Best for large, complex landscapes where a few high-value processes deserve a redesign but a full greenfield is too big a lift at once. Watch out for scope creep - selective migrations need disciplined boundaries. The Decision Factors That Actually Matter FactorPoints to greenfieldPoints to brownfieldProcess debtProcesses have drifted far from standardProcesses are clean and well-runCustomization levelHeavy custom code you want to retireLean, justified customizationData qualityPoor - a clean start is a benefitStrong - worth preserving historyAppetite for changeLeadership wants transformationBusiness wants continuityTimeline pressureEnough runway to redesignNeed to move quickly and safely For the licensing and deployment side of this decision, see our RISE with SAP vs GROW with SAP decision framework. * { box-sizing: border-box; } body { margin: 0; padding: 10px 20px; font-family: Arial, Helvetica, sans-serif; background: #ffffff; } .honest-rule { width: 100%; padding: 21px 24px 19px; border-left: 5px solid #10b981; border-radius: 12px; background-color: #ecfdf5; color: #000000; font-size: 16px; line-height: 1.7; } .honest-rule-title { margin: 0 0 8px 0; padding: 0; color: #000000; font-size: 16px; font-weight: 700; line-height: 1.3; letter-spacing: 0.5px; } .honest-rule-text { margin: 0; padding: 0; color: #000000; font-size: 16px; font-weight: 400; line-height: 1.7; } THE HONEST RULE OF THUMB If you find yourself justifying brownfield primarily to avoid confronting your process debt, that is usually a sign the debt is exactly what you should address. Conversely, if greenfield excites everyone but no one can name the processes they would redesign, you are buying disruption without a payoff. What Good Looks Like: A Real Pattern A US consumer goods leader chose a greenfield build to escape a decade of tangled customization and standardize across regions. The win was not the technology; it was the discipline of redesigning around standard processes and resisting the urge to rebuild old habits in a new system. You can read the full story in our CPG leader S/4HANA greenfield case study. Sequencing: Whatever You Choose, Do These First Run a data quality assessment early. Data debt surfaces late and derails timelines in every approach.Inventory custom code honestly. Know what you are carrying and what you can retire.Name the processes you intend to change. If you cannot name them, you are not ready for greenfield.Plan change management as a workstream, not an afterthought. Adoption is where S/4HANA value is won or lost. An S/4HANA move is also a natural moment to modernize the surrounding estate - see our enterprise application modernization and SAP practice. * { box-sizing: border-box; } body { margin: 0; padding: 6px 19px; font-family: Arial, Helvetica, sans-serif; background: #ffffff; color: #000000; } .sap-cta { width: 100%; padding: 28px 30px 30px; border: 1px solid #45d9a2; border-radius: 15px; background: linear-gradient(135deg, #effcf7 0%, #d8f8e9 100%); } .sap-title { margin: 0 0 10px 0; color: #007a63; font-size: 18px; font-weight: 700; line-height: 1.4; } .sap-text { margin: 0 0 19px 0; color: #000000; font-size: 16px; font-weight: 400; line-height: 1.75; max-width: 760px; } .sap-button { display: inline-block; padding: 15px 28px; border-radius: 30px; background: #10b981; color: #ffffff; font-size: 15px; font-weight: 700; line-height: 1.2; text-decoration: none; box-shadow: 0 7px 14px rgba(16, 185, 129, 0.25); } .sap-button:hover { background: #0ea574; color: #ffffff; } Not sure which approach fits your landscape? Our SAP practice runs a structured migration-approach assessment that scores your estate against process debt, data quality, and transformation goals - so the decision is evidence-based, not political. Explore Our SAP Practice Related Articles RISE with SAP vs GROW with SAP: decision framework Cloud migration: the 6 R's framework Enterprise application modernization Our SAP practice Plan your S/4HANA move with clear eyes Get an evidence-based recommendation on greenfield, brownfield, or selective - matched to your actual landscape. Explore Our SAP Practice See Our Case Studies SAP S/4HANAECC migrationgreenfieldbrownfieldenterprise application modernization On this pageFirst, Reframe the DeadlineThe Three Approaches, Honestly ComparedThe Decision Factors That Actually MatterWhat Good Looks Like: A Real PatternSequencing: Whatever You Choose, Do These FirstNot sure which approach fits your landscape?Plan your S/4HANA move with clear eyes SAP Apply this to the actual platform. A senior architect replies within one business day. Talk to a senior architect &rarr; ShareLinkedInXEmail Questions this article answers. What is the difference between greenfield and brownfield SAP S/4HANA migration?",
+          "name": "On this pageOn this pageFirst, Reframe the DeadlineThe Three Approaches, Honestly ComparedThe Decision Factors That Actually MatterWhat Good Looks Like: A Real PatternSequencing: Whatever You Choose, Do These FirstNot sure which approach fits your landscape?Plan your S/4HANA move with clear eyes Most SAP S/4HANA programs are judged on the go-live. But the decision that actually determines whether the program succeeds happens months earlier, in a room full of people arguing about migration approach. Greenfield, brownfield, or selective is not a technical footnote. It sets the timeline, the risk profile, and how much of your business you are willing to rethink. With mainstream ECC maintenance ending, US enterprises are running out of room to defer this. This guide breaks down the three approaches, the trade-offs that actually matter, and how to match the right one to your situation. * { box-sizing: border-box; } .the-clock { width: 100%; padding: 20px 22px 19px; border: 1px solid #45d9a2; border-radius: 13px; background-color: #effcf7; color: #000000; font-size: 16px; line-height: 1.7; --pw: #0F1B2D;} .clock-title { margin: 0 0 8px 0; padding: 0; color: #000000; font-size: 16px; font-weight: 700; line-height: 1.3; letter-spacing: 0.5px; } .clock-content { margin: 0; padding: 0; color: #000000; font-size: 16px; font-weight: 400; line-height: 1.7; } .clock-content strong { color: #000000; font-weight: 700; } .clock-content a { color: #00785e; font-size: 16px; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 2px; } .clock-content a:hover { color: #00785e; } THE CLOCK Mainstream maintenance for SAP ECC (Business Suite 7) ends December 31, 2027, with optional extended support through 2030, while S/4HANA is committed to at least 2040. The clock is why the migration-approach decision cannot wait - and why rushing it is the second-biggest risk after ignoring it. Source: E3 Magazine First, Reframe the Deadline The 2027 date creates urgency, but urgency is a bad reason to pick an approach. Rushing a greenfield redesign to beat a clock produces the worst of both worlds: a compressed timeline and a half-finished transformation. The enterprises that navigate this well treat the deadline as a planning constraint, not a strategy. Decide the approach on merit, then work backward to a realistic schedule. * { box-sizing: border-box; } .approaches { width: 100%; } .approaches-title { display: inline-block; margin: 0 0 32px 0; padding-bottom: 10px; color: var(--pw, #ffffff); font-size: 24px; font-weight: 700; line-height: 1.2; border-bottom: 3px solid #10b981; } .approach-card { display: flex; width: 100%; margin-bottom: 14px; padding: 18px 24px 18px 22px; border: 1px solid #dfe3e8; border-left: 5px solid #10b981; border-radius: 12px; background: #ffffff; box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06); --pw: #0F1B2D;} .approach-number { flex: 0 0 36px; width: 36px; height: 36px; margin: 0 16px 0 0; display: flex; align-items: center; justify-content: center; border-radius: 50%; background: #0a7653; color: var(--pw, #ffffff); font-size: 16px; font-weight: 700; line-height: 1; --pw: #ffffff;} .approach-content { flex: 1; min-width: 0; } .approach-heading { margin: 3px 0 7px 0; color: #002b68; font-size: 16px; font-weight: 700; line-height: 1.4; } .approach-text { margin: 0; color: #425a78; font-size: 15px; font-weight: 400; line-height: 1.75; } .approach-card:last-child { margin-bottom: 0; } The Three Approaches, Honestly Compared 1 Greenfield - a fresh implementation You rebuild on S/4HANA from a clean slate, redesigning processes around current best practice. Best when your ECC estate is heavily customized, processes have drifted from standard, and leadership wants to standardize. Watch out for change fatigue: a greenfield build asks the business to relearn how it works. 2 Brownfield - a system conversion You convert your existing ECC system to S/4HANA in place, carrying configuration, history, and customization forward. Best when current processes are stable and the goal is to get onto S/4HANA with minimal disruption. Watch out for carrying technical debt into the system that is supposed to be your future. 3 Selective (bluefield) - a hybrid You move selected processes, data, and configuration into a new S/4HANA environment while leaving the rest behind. Best for large, complex landscapes where a few high-value processes deserve a redesign but a full greenfield is too big a lift at once. Watch out for scope creep - selective migrations need disciplined boundaries. The Decision Factors That Actually Matter FactorPoints to greenfieldPoints to brownfieldProcess debtProcesses have drifted far from standardProcesses are clean and well-runCustomization levelHeavy custom code you want to retireLean, justified customizationData qualityPoor - a clean start is a benefitStrong - worth preserving historyAppetite for changeLeadership wants transformationBusiness wants continuityTimeline pressureEnough runway to redesignNeed to move quickly and safely For the licensing and deployment side of this decision, see our RISE with SAP vs GROW with SAP decision framework. * { box-sizing: border-box; } .honest-rule { width: 100%; padding: 21px 24px 19px; border-left: 5px solid #10b981; border-radius: 12px; background-color: #ecfdf5; color: #000000; font-size: 16px; line-height: 1.7; --pw: #0F1B2D;} .honest-rule-title { margin: 0 0 8px 0; padding: 0; color: #000000; font-size: 16px; font-weight: 700; line-height: 1.3; letter-spacing: 0.5px; } .honest-rule-text { margin: 0; padding: 0; color: #000000; font-size: 16px; font-weight: 400; line-height: 1.7; } THE HONEST RULE OF THUMB If you find yourself justifying brownfield primarily to avoid confronting your process debt, that is usually a sign the debt is exactly what you should address. Conversely, if greenfield excites everyone but no one can name the processes they would redesign, you are buying disruption without a payoff. What Good Looks Like: A Real Pattern A US consumer goods leader chose a greenfield build to escape a decade of tangled customization and standardize across regions. The win was not the technology; it was the discipline of redesigning around standard processes and resisting the urge to rebuild old habits in a new system. You can read the full story in our CPG leader S/4HANA greenfield case study. Sequencing: Whatever You Choose, Do These First Run a data quality assessment early. Data debt surfaces late and derails timelines in every approach.Inventory custom code honestly. Know what you are carrying and what you can retire.Name the processes you intend to change. If you cannot name them, you are not ready for greenfield.Plan change management as a workstream, not an afterthought. Adoption is where S/4HANA value is won or lost. An S/4HANA move is also a natural moment to modernize the surrounding estate - see our enterprise application modernization and SAP practice. * { box-sizing: border-box; } .sap-cta { width: 100%; padding: 28px 30px 30px; border: 1px solid #45d9a2; border-radius: 15px; background: linear-gradient(135deg, #effcf7 0%, #d8f8e9 100%); --pw: #0F1B2D;} .sap-title { margin: 0 0 10px 0; color: #007a63; font-size: 18px; font-weight: 700; line-height: 1.4; } .sap-text { margin: 0 0 19px 0; color: #000000; font-size: 16px; font-weight: 400; line-height: 1.75; max-width: 760px; } .sap-button { display: inline-block; padding: 15px 28px; border-radius: 30px; background: #0a7653; color: var(--pw, #ffffff); font-size: 15px; font-weight: 700; line-height: 1.2; text-decoration: none; box-shadow: 0 7px 14px rgba(16, 185, 129, 0.25); --pw: #ffffff;} .sap-button:hover { background: #0a7351; color: var(--pw, #ffffff); --pw: #ffffff;} Not sure which approach fits your landscape? Our SAP practice runs a structured migration-approach assessment that scores your estate against process debt, data quality, and transformation goals - so the decision is evidence-based, not political. Explore Our SAP Practice Related Articles RISE with SAP vs GROW with SAP: decision framework Cloud migration: the 6 R's framework Enterprise application modernization Our SAP practice Plan your S/4HANA move with clear eyes Get an evidence-based recommendation on greenfield, brownfield, or selective - matched to your actual landscape. Explore Our SAP Practice See Our Case Studies SAP S/4HANAECC migrationgreenfieldbrownfieldenterprise application modernization On this pageFirst, Reframe the DeadlineThe Three Approaches, Honestly ComparedThe Decision Factors That Actually MatterWhat Good Looks Like: A Real PatternSequencing: Whatever You Choose, Do These FirstNot sure which approach fits your landscape?Plan your S/4HANA move with clear eyes SAP Apply this to the actual platform. A senior architect replies within one business day. Talk to a senior architect &rarr; ShareLinkedInXEmail Questions this article answers. What is the difference between greenfield and brownfield SAP S/4HANA migration?",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "A greenfield migration is a fresh implementation that redesigns processes from a clean slate. A brownfield migration is a technical conversion that carries existing configuration and data into S/4HANA. A selective (bluefield) approach blends both, moving chosen processes and data while leaving the rest behind."
@@ -353,13 +353,6 @@
       box-sizing: border-box;
     }
 
-    body {
-      margin: 0;
-      padding: 14px 22px;
-      font-family: Arial, Helvetica, sans-serif;
-      background: #ffffff;
-    }
-
     .the-clock {
       width: 100%;
       padding: 20px 22px 19px;
@@ -368,8 +361,7 @@
       background-color: #effcf7;
       color: #000000;
       font-size: 16px;
-      line-height: 1.7;
-    }
+      line-height: 1.7; --pw: #0F1B2D;}
 
     .clock-title {
       margin: 0 0 8px 0;
@@ -396,7 +388,7 @@
     }
 
     .clock-content a {
-      color: #008568;
+      color: #00785e;
       font-size: 16px;
       text-decoration: underline;
       text-decoration-thickness: 1px;
@@ -404,7 +396,7 @@
     }
 
     .clock-content a:hover {
-      color: #008568;
+      color: #00785e;
     }
   </style>
 
@@ -434,14 +426,6 @@
       box-sizing: border-box;
     }
 
-    body {
-      margin: 0;
-      padding: 18px 30px;
-      font-family: Arial, Helvetica, sans-serif;
-      background: #ffffff;
-      color: #000000;
-    }
-
     .approaches {
       width: 100%;
     }
@@ -450,7 +434,7 @@
       display: inline-block;
       margin: 0 0 32px 0;
       padding-bottom: 10px;
-      color: #ffffff;
+      color: var(--pw, #ffffff);
       font-size: 24px;
       font-weight: 700;
       line-height: 1.2;
@@ -466,8 +450,7 @@
       border-left: 5px solid #10b981;
       border-radius: 12px;
       background: #ffffff;
-      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
-    }
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06); --pw: #0F1B2D;}
 
     .approach-number {
       flex: 0 0 36px;
@@ -478,12 +461,11 @@
       align-items: center;
       justify-content: center;
       border-radius: 50%;
-      background: #10b981;
-      color: #ffffff;
+      background: #0a7653;
+      color: var(--pw, #ffffff);
       font-size: 16px;
       font-weight: 700;
-      line-height: 1;
-    }
+      line-height: 1; --pw: #ffffff;}
 
     .approach-content {
       flex: 1;
@@ -584,13 +566,6 @@
       box-sizing: border-box;
     }
 
-    body {
-      margin: 0;
-      padding: 10px 20px;
-      font-family: Arial, Helvetica, sans-serif;
-      background: #ffffff;
-    }
-
     .honest-rule {
       width: 100%;
       padding: 21px 24px 19px;
@@ -599,8 +574,7 @@
       background-color: #ecfdf5;
       color: #000000;
       font-size: 16px;
-      line-height: 1.7;
-    }
+      line-height: 1.7; --pw: #0F1B2D;}
 
     .honest-rule-title {
       margin: 0 0 8px 0;
@@ -653,21 +627,12 @@
       box-sizing: border-box;
     }
 
-    body {
-      margin: 0;
-      padding: 6px 19px;
-      font-family: Arial, Helvetica, sans-serif;
-      background: #ffffff;
-      color: #000000;
-    }
-
     .sap-cta {
       width: 100%;
       padding: 28px 30px 30px;
       border: 1px solid #45d9a2;
       border-radius: 15px;
-      background: linear-gradient(135deg, #effcf7 0%, #d8f8e9 100%);
-    }
+      background: linear-gradient(135deg, #effcf7 0%, #d8f8e9 100%); --pw: #0F1B2D;}
 
     .sap-title {
       margin: 0 0 10px 0;
@@ -690,19 +655,17 @@
       display: inline-block;
       padding: 15px 28px;
       border-radius: 30px;
-      background: #10b981;
-      color: #ffffff;
+      background: #0a7653;
+      color: var(--pw, #ffffff);
       font-size: 15px;
       font-weight: 700;
       line-height: 1.2;
       text-decoration: none;
-      box-shadow: 0 7px 14px rgba(16, 185, 129, 0.25);
-    }
+      box-shadow: 0 7px 14px rgba(16, 185, 129, 0.25); --pw: #ffffff;}
 
     .sap-button:hover {
-      background: #0ea574;
-      color: #ffffff;
-    }
+      background: #0a7351;
+      color: var(--pw, #ffffff); --pw: #ffffff;}
   </style>
 
 <div class="sap-cta">
@@ -731,8 +694,7 @@
   background: #f7f8fa;
   border-radius: 12px;
   font-family: Arial, Helvetica, sans-serif;
-  box-sizing: border-box;
-">
+  box-sizing: border-box; --pw: #0F1B2D;">
 
   <!-- TITLE -->
   <h3 style="
@@ -758,7 +720,7 @@
       line-height: 1.4;
     ">
       <a href="/blog" style="
-           color: #008b8b;
+           color: #007575;
            text-decoration: underline;
          ">
         RISE with SAP vs GROW with SAP: decision framework
@@ -771,7 +733,7 @@
       line-height: 1.4;
     ">
       <a href="/blog/cloud-migration-strategy-6-rs-framework" style="
-           color: #008b8b;
+           color: #007575;
            text-decoration: underline;
          ">
         Cloud migration: the 6 R's framework
@@ -784,7 +746,7 @@
       line-height: 1.4;
     ">
       <a href="/solutions/enterprise-application-modernization" style="
-           color: #008b8b;
+           color: #007575;
            text-decoration: underline;
          ">
         Enterprise application modernization
@@ -797,7 +759,7 @@
       line-height: 1.4;
     ">
       <a href="/enterprise/sap" style="
-           color: #008b8b;
+           color: #007575;
            text-decoration: underline;
          ">
         Our SAP practice
@@ -814,14 +776,13 @@
   margin: 55px 0 40px 0;
   padding: 48px 30px 46px;
   border-radius: 20px;
-  background: linear-gradient(135deg, #087f5b 0%, #10b981 100%);
+  background: linear-gradient(135deg, #087f5b 0%, #0a7653 100%);
   text-align: center;
-  box-sizing: border-box;
-">
+  box-sizing: border-box; --pw: #ffffff;">
 
   <h2 style="
     margin: 0 0 26px 0;
-    color: #ffffff;
+    color: var(--pw, #ffffff);
     font-size: 24px;
     line-height: 1.3;
     font-weight: 700;
@@ -832,7 +793,7 @@
   <p style="
     margin: 0 auto 26px auto;
     max-width: 650px;
-    color: #ffffff;
+    color: var(--pw, #ffffff);
     font-size: 16px;
     line-height: 1.65;
   ">
@@ -855,12 +816,11 @@
       padding: 15px 29px;
       border-radius: 30px;
       background: #ffffff;
-      color: #007d5a;
+      color: #007856;
       font-size: 15px;
       line-height: 1.2;
       font-weight: 700;
-      text-decoration: none;
-    ">
+      text-decoration: none; --pw: #0F1B2D;">
       Explore Our SAP Practice
     </a>
 
@@ -871,7 +831,7 @@
       border: 2px solid rgba(255,255,255,0.75);
       border-radius: 30px;
       background: transparent;
-      color: #ffffff;
+      color: var(--pw, #ffffff);
       font-size: 15px;
       line-height: 1.2;
       font-weight: 700;

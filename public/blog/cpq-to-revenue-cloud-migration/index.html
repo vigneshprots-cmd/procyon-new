@@ -34,11 +34,11 @@
 
 <script>document.documentElement.classList.add('js')</script>
 <link rel="preload" href="/assets/fonts/montserrat-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/styles.css?v=40">
+<link rel="stylesheet" href="/assets/css/styles.css?v=41">
 <link rel="stylesheet" href="/assets/css/pages.css?v=22">
-<link rel="stylesheet" href="/assets/css/editorial.css?v=2">
+<link rel="stylesheet" href="/assets/css/editorial.css?v=3">
 <link rel="stylesheet" href="/assets/css/insights.css?v=22">
-<link rel="stylesheet" href="/assets/css/aurora.css?v=11">
+<link rel="stylesheet" href="/assets/css/aurora.css?v=17">
 
 <script type="application/ld+json">
 {
@@ -131,7 +131,7 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "On this pageOn this pageWhat Actually ChangedWhy It Is a Reimplementation, Not an UpgradeWhat a Migration InvolvesMigrate Now or Wait?Planning your CPQ transition?Move to Revenue Cloud on your terms If you run Salesforce CPQ, the ground has already shifted under you. CPQ went end of sale, and its successor is not an upgrade you install - it is a reimplementation you plan. Understanding what that really means is the difference between a controlled transition and a scramble. * { box-sizing: border-box; } body { margin: 0; padding: 18px 35px; font-family: Arial, Helvetica, sans-serif; background: #ffffff; color: #000000; } .fact-box { width: 100%; padding: 20px 22px; border: 1px solid #10b981; border-radius: 12px; background: #ecfdf5; } .fact-heading { margin: 0 0 8px 0; color: #006b5c; font-size: 14px; font-weight: 700; line-height: 1.4; } .fact-text { margin: 0; color: #002b68; font-size: 16px; font-weight: 400; line-height: 1.75; } .fact-text strong { color: #000000; } .fact-text a { color: #008568; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 2px; } THE CORE FACT Salesforce CPQ is now a frozen, end-of-sale product - no new customers, no new features - and all new investment flows into Revenue Cloud Advanced. The catch that changes everything: the move is a reimplementation, not an upgrade. CPQ runs on managed-package custom objects; Revenue Cloud is built on standard platform objects, so pricing logic and bundles are rebuilt rather than copied across. Source: Sweep · Everstage What Actually Changed Salesforce CPQ has reached end of sale: no new customers, and no new feature development. Salesforce has not published a hard end-of-life date, so existing customers can keep using and renewing CPQ for now. But make no mistake - it is a frozen product. All new investment flows into Revenue Cloud Advanced (previously Revenue Lifecycle Management), rebuilt on the standard Salesforce platform. The strategic read: this is less a deadline to fear and more a forcing function to modernize quote-to-cash on your own terms. Why It Is a Reimplementation, Not an Upgrade This is the single most important thing to understand. Salesforce CPQ is a managed package built on custom objects. Revenue Cloud Advanced is built on standard platform objects. They are different foundations, so there is no one-click migration tool that lifts your configuration across. Salesforce CPQ Revenue Cloud Advanced Managed package Native platform Custom objects Standard platform objects Frozen (end of sale) Active roadmap and investment Familiar to your admins New model and skills to learn Your product catalog, pricing rules, discount logic, and bundle structures are rebuilt and re-tested against the new model, not copied. That is more work than an upgrade - but it is also a rare chance to retire years of accumulated CPQ complexity instead of carrying it forward. What a Migration Involves Discovery and rationalization: inventory every product, rule, and bundle - and decide what still earns its place. Most CPQ orgs carry logic no one uses.Data cleanup: clean the product and pricing data before it moves. Debt migrated is debt multiplied.Rebuild on standard objects: model products, pricing, and bundles in Revenue Cloud Advanced using upgrade-safe patterns.Integration and quote-to-cash: reconnect CRM, ERP, billing, and any downstream systems.Test against real deals: validate pricing and bundles with real, messy quote scenarios, not just clean samples.Phased cutover and enablement: roll out with training so RevOps and sales adopt the new model. * { box-sizing: border-box; } body { margin: 0; padding: 18px 35px; font-family: Arial, Helvetica, sans-serif; background: #ffffff; color: #000000; } .mistake-box { width: 100%; padding: 20px 22px; border: 1px solid #f59e0b; border-left: 5px solid #f59e0b; border-radius: 12px; background: #fffbeb; } .mistake-heading { margin: 0 0 8px 0; color: #9a3d00; font-size: 14px; font-weight: 700; line-height: 1.4; } .mistake-text { margin: 0; color: #002b68; font-size: 16px; font-weight: 400; line-height: 1.75; } THE MOST COMMON MISTAKE Treating the move as a like-for-like rebuild. Teams that simply recreate their old CPQ configuration in the new platform inherit all of its complexity and miss the one opportunity a reimplementation offers: to simplify the pricing model itself. Migrate Now or Wait? If your CPQ works and you have no urgent driver, you are not forced to move today - but a reimplementation needs exactly what waiting consumes: time. The pragmatic path for most teams is to start discovery and data cleanup early so the build can happen on your schedule, with a rationalized catalog, rather than under pressure later. A CPQ-to-Revenue-Cloud move is a natural part of a broader application modernization plan, and it lives inside our Salesforce practice. * { box-sizing: border-box; } body { margin: 0; padding: 18px 23px; font-family: Arial, Helvetica, sans-serif; background: #ffffff; color: #000000; } .cta-box { width: 100%; margin-top: 25px; padding: 20px 30px 30px 30px; border: 1px solid #10b981; border-radius: 14px; background: #dcfce9; } .cta-heading { margin: 0 0 8px 0; color: #006b5c; font-size: 18px; font-weight: 700; line-height: 1.4; } .cta-text { margin: 0 0 20px 0; color: #002b68; font-size: 16px; font-weight: 400; line-height: 1.75; } .cta-button { display: inline-block; padding: 16px 28px; border-radius: 30px; background: #10b981; color: #ffffff; font-size: 15px; font-weight: 700; line-height: 1; text-decoration: none; box-shadow: 0 8px 16px rgba(16, 185, 129, 0.25); } .cta-button:hover { text-decoration: none; } Planning your CPQ transition? We run the discovery and rationalization first, so your Revenue Cloud build starts from a clean, simplified model - not a copy of old complexity. Book a Revenue Cloud Consult Related Articles Top 5 Salesforce technical debt patterns Enterprise application modernization Salesforce org health check Our Salesforce & Agentforce practice Move to Revenue Cloud on your terms Turn a forced migration into a chance to simplify quote-to-cash. Our Salesforce Practice See Case Studies Salesforce CPQRevenue CloudRevenue Cloud AdvancedmigrationRevOps On this pageWhat Actually ChangedWhy It Is a Reimplementation, Not an UpgradeWhat a Migration InvolvesMigrate Now or Wait?Planning your CPQ transition?Move to Revenue Cloud on your terms Revenue Cloud Apply this to the actual platform. A senior architect replies within one business day. Talk to a senior architect &rarr; ShareLinkedInXEmail Questions this article answers. Is Salesforce CPQ being discontinued?",
+          "name": "On this pageOn this pageWhat Actually ChangedWhy It Is a Reimplementation, Not an UpgradeWhat a Migration InvolvesMigrate Now or Wait?Planning your CPQ transition?Move to Revenue Cloud on your terms If you run Salesforce CPQ, the ground has already shifted under you. CPQ went end of sale, and its successor is not an upgrade you install - it is a reimplementation you plan. Understanding what that really means is the difference between a controlled transition and a scramble. * { box-sizing: border-box; } .fact-box { width: 100%; padding: 20px 22px; border: 1px solid #10b981; border-radius: 12px; background: #ecfdf5; --pw: #0F1B2D;} .fact-heading { margin: 0 0 8px 0; color: #006b5c; font-size: 14px; font-weight: 700; line-height: 1.4; } .fact-text { margin: 0; color: #002b68; font-size: 16px; font-weight: 400; line-height: 1.75; } .fact-text strong { color: #000000; } .fact-text a { color: #00785e; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 2px; } THE CORE FACT Salesforce CPQ is now a frozen, end-of-sale product - no new customers, no new features - and all new investment flows into Revenue Cloud Advanced. The catch that changes everything: the move is a reimplementation, not an upgrade. CPQ runs on managed-package custom objects; Revenue Cloud is built on standard platform objects, so pricing logic and bundles are rebuilt rather than copied across. Source: Sweep · Everstage What Actually Changed Salesforce CPQ has reached end of sale: no new customers, and no new feature development. Salesforce has not published a hard end-of-life date, so existing customers can keep using and renewing CPQ for now. But make no mistake - it is a frozen product. All new investment flows into Revenue Cloud Advanced (previously Revenue Lifecycle Management), rebuilt on the standard Salesforce platform. The strategic read: this is less a deadline to fear and more a forcing function to modernize quote-to-cash on your own terms. Why It Is a Reimplementation, Not an Upgrade This is the single most important thing to understand. Salesforce CPQ is a managed package built on custom objects. Revenue Cloud Advanced is built on standard platform objects. They are different foundations, so there is no one-click migration tool that lifts your configuration across. Salesforce CPQ Revenue Cloud Advanced Managed package Native platform Custom objects Standard platform objects Frozen (end of sale) Active roadmap and investment Familiar to your admins New model and skills to learn Your product catalog, pricing rules, discount logic, and bundle structures are rebuilt and re-tested against the new model, not copied. That is more work than an upgrade - but it is also a rare chance to retire years of accumulated CPQ complexity instead of carrying it forward. What a Migration Involves Discovery and rationalization: inventory every product, rule, and bundle - and decide what still earns its place. Most CPQ orgs carry logic no one uses.Data cleanup: clean the product and pricing data before it moves. Debt migrated is debt multiplied.Rebuild on standard objects: model products, pricing, and bundles in Revenue Cloud Advanced using upgrade-safe patterns.Integration and quote-to-cash: reconnect CRM, ERP, billing, and any downstream systems.Test against real deals: validate pricing and bundles with real, messy quote scenarios, not just clean samples.Phased cutover and enablement: roll out with training so RevOps and sales adopt the new model. * { box-sizing: border-box; } .mistake-box { width: 100%; padding: 20px 22px; border: 1px solid #f59e0b; border-left: 5px solid #f59e0b; border-radius: 12px; background: #fffbeb; --pw: #0F1B2D;} .mistake-heading { margin: 0 0 8px 0; color: #9a3d00; font-size: 14px; font-weight: 700; line-height: 1.4; } .mistake-text { margin: 0; color: #002b68; font-size: 16px; font-weight: 400; line-height: 1.75; } THE MOST COMMON MISTAKE Treating the move as a like-for-like rebuild. Teams that simply recreate their old CPQ configuration in the new platform inherit all of its complexity and miss the one opportunity a reimplementation offers: to simplify the pricing model itself. Migrate Now or Wait? If your CPQ works and you have no urgent driver, you are not forced to move today - but a reimplementation needs exactly what waiting consumes: time. The pragmatic path for most teams is to start discovery and data cleanup early so the build can happen on your schedule, with a rationalized catalog, rather than under pressure later. A CPQ-to-Revenue-Cloud move is a natural part of a broader application modernization plan, and it lives inside our Salesforce practice. * { box-sizing: border-box; } .cta-box { width: 100%; margin-top: 25px; padding: 20px 30px 30px 30px; border: 1px solid #10b981; border-radius: 14px; background: #dcfce9; --pw: #0F1B2D;} .cta-heading { margin: 0 0 8px 0; color: #006b5c; font-size: 18px; font-weight: 700; line-height: 1.4; } .cta-text { margin: 0 0 20px 0; color: #002b68; font-size: 16px; font-weight: 400; line-height: 1.75; } .cta-button { display: inline-block; padding: 16px 28px; border-radius: 30px; background: #0a7653; color: var(--pw, #ffffff); font-size: 15px; font-weight: 700; line-height: 1; text-decoration: none; box-shadow: 0 8px 16px rgba(16, 185, 129, 0.25); --pw: #ffffff;} .cta-button:hover { text-decoration: none; } Planning your CPQ transition? We run the discovery and rationalization first, so your Revenue Cloud build starts from a clean, simplified model - not a copy of old complexity. Book a Revenue Cloud Consult Related Articles Top 5 Salesforce technical debt patterns Enterprise application modernization Salesforce org health check Our Salesforce & Agentforce practice Move to Revenue Cloud on your terms Turn a forced migration into a chance to simplify quote-to-cash. Our Salesforce Practice See Case Studies Salesforce CPQRevenue CloudRevenue Cloud AdvancedmigrationRevOps On this pageWhat Actually ChangedWhy It Is a Reimplementation, Not an UpgradeWhat a Migration InvolvesMigrate Now or Wait?Planning your CPQ transition?Move to Revenue Cloud on your terms Revenue Cloud Apply this to the actual platform. A senior architect replies within one business day. Talk to a senior architect &rarr; ShareLinkedInXEmail Questions this article answers. Is Salesforce CPQ being discontinued?",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Salesforce CPQ has reached end of sale, meaning no new customers and no new feature development. Salesforce has not announced a hard end-of-life date, so existing customers can continue to use and renew it for now - but it is a frozen product, and new investment goes into Revenue Cloud Advanced."
@@ -353,21 +353,12 @@
       box-sizing: border-box;
     }
 
-    body {
-      margin: 0;
-      padding: 18px 35px;
-      font-family: Arial, Helvetica, sans-serif;
-      background: #ffffff;
-      color: #000000;
-    }
-
     .fact-box {
       width: 100%;
       padding: 20px 22px;
       border: 1px solid #10b981;
       border-radius: 12px;
-      background: #ecfdf5;
-    }
+      background: #ecfdf5; --pw: #0F1B2D;}
 
     .fact-heading {
       margin: 0 0 8px 0;
@@ -390,7 +381,7 @@
     }
 
     .fact-text a {
-      color: #008568;
+      color: #00785e;
       text-decoration: underline;
       text-decoration-thickness: 1px;
       text-underline-offset: 2px;
@@ -443,12 +434,11 @@
           padding:14px 16px !important;
           text-align:left;
           vertical-align:middle;
-          background:#4ab960 !important;
-          color:#ffffff !important;
+          background:#2e733c !important;
+          color:var(--pw, #ffffff) !important;
           border:1px solid #d5d5d5;
           font-size:20px;
-          font-weight:700;
-        ">
+          font-weight:700; --pw: #ffffff;">
           Salesforce CPQ
         </th>
 
@@ -457,12 +447,11 @@
           padding:14px 16px !important;
           text-align:left;
           vertical-align:middle;
-          background:#4ab960 !important;
-          color:#ffffff !important;
+          background:#2e733c !important;
+          color:var(--pw, #ffffff) !important;
           border:1px solid #d5d5d5;
           font-size:20px;
-          font-weight:700;
-        ">
+          font-weight:700; --pw: #ffffff;">
           Revenue Cloud Advanced
         </th>
       </tr>
@@ -476,8 +465,7 @@
           vertical-align:middle;
           background:#ffffff !important;
           color:#222222 !important;
-          border:1px solid #d5d5d5;
-        ">
+          border:1px solid #d5d5d5; --pw: #0F1B2D;">
           Managed package
         </td>
 
@@ -487,8 +475,7 @@
           vertical-align:middle;
           background:#ffffff !important;
           color:#222222 !important;
-          border:1px solid #d5d5d5;
-        ">
+          border:1px solid #d5d5d5; --pw: #0F1B2D;">
           Native platform
         </td>
       </tr>
@@ -500,8 +487,7 @@
           vertical-align:middle;
           background:#ffffff !important;
           color:#222222 !important;
-          border:1px solid #d5d5d5;
-        ">
+          border:1px solid #d5d5d5; --pw: #0F1B2D;">
           Custom objects
         </td>
 
@@ -511,8 +497,7 @@
           vertical-align:middle;
           background:#ffffff !important;
           color:#222222 !important;
-          border:1px solid #d5d5d5;
-        ">
+          border:1px solid #d5d5d5; --pw: #0F1B2D;">
           Standard platform objects
         </td>
       </tr>
@@ -524,8 +509,7 @@
           vertical-align:middle;
           background:#ffffff !important;
           color:#222222 !important;
-          border:1px solid #d5d5d5;
-        ">
+          border:1px solid #d5d5d5; --pw: #0F1B2D;">
           Frozen (end of sale)
         </td>
 
@@ -535,8 +519,7 @@
           vertical-align:middle;
           background:#ffffff !important;
           color:#222222 !important;
-          border:1px solid #d5d5d5;
-        ">
+          border:1px solid #d5d5d5; --pw: #0F1B2D;">
           Active roadmap and investment
         </td>
       </tr>
@@ -548,8 +531,7 @@
           vertical-align:middle;
           background:#ffffff !important;
           color:#222222 !important;
-          border:1px solid #d5d5d5;
-        ">
+          border:1px solid #d5d5d5; --pw: #0F1B2D;">
           Familiar to your admins
         </td>
 
@@ -559,8 +541,7 @@
           vertical-align:middle;
           background:#ffffff !important;
           color:#222222 !important;
-          border:1px solid #d5d5d5;
-        ">
+          border:1px solid #d5d5d5; --pw: #0F1B2D;">
           New model and skills to learn
         </td>
       </tr>
@@ -579,22 +560,13 @@
       box-sizing: border-box;
     }
 
-    body {
-      margin: 0;
-      padding: 18px 35px;
-      font-family: Arial, Helvetica, sans-serif;
-      background: #ffffff;
-      color: #000000;
-    }
-
     .mistake-box {
       width: 100%;
       padding: 20px 22px;
       border: 1px solid #f59e0b;
       border-left: 5px solid #f59e0b;
       border-radius: 12px;
-      background: #fffbeb;
-    }
+      background: #fffbeb; --pw: #0F1B2D;}
 
     .mistake-heading {
       margin: 0 0 8px 0;
@@ -637,22 +609,13 @@
       box-sizing: border-box;
     }
 
-    body {
-      margin: 0;
-      padding: 18px 23px;
-      font-family: Arial, Helvetica, sans-serif;
-      background: #ffffff;
-      color: #000000;
-    }
-
     .cta-box {
       width: 100%;
       margin-top: 25px;
       padding: 20px 30px 30px 30px;
       border: 1px solid #10b981;
       border-radius: 14px;
-      background: #dcfce9;
-    }
+      background: #dcfce9; --pw: #0F1B2D;}
 
     .cta-heading {
       margin: 0 0 8px 0;
@@ -674,14 +637,13 @@
       display: inline-block;
       padding: 16px 28px;
       border-radius: 30px;
-      background: #10b981;
-      color: #ffffff;
+      background: #0a7653;
+      color: var(--pw, #ffffff);
       font-size: 15px;
       font-weight: 700;
       line-height: 1;
       text-decoration: none;
-      box-shadow: 0 8px 16px rgba(16, 185, 129, 0.25);
-    }
+      box-shadow: 0 8px 16px rgba(16, 185, 129, 0.25); --pw: #ffffff;}
 
     .cta-button:hover {
       text-decoration: none;
@@ -712,8 +674,7 @@
   background: #f8f9fa;
   border-radius: 12px;
   font-family: Arial, Helvetica, sans-serif;
-  box-sizing: border-box;
-">
+  box-sizing: border-box; --pw: #0F1B2D;">
 
   <h3 style="
     margin: 0 0 14px 0;
@@ -735,7 +696,7 @@
 
     <li>
       <a href="/blog/salesforce-technical-debt-patterns" style="
-          color: #008568;
+          color: #00785e;
           text-decoration: underline;
           text-decoration-thickness: 1px;
           text-underline-offset: 2px;
@@ -744,7 +705,7 @@
 
     <li>
       <a href="/solutions/enterprise-application-modernization" style="
-          color: #008568;
+          color: #00785e;
           text-decoration: underline;
           text-decoration-thickness: 1px;
           text-underline-offset: 2px;
@@ -753,7 +714,7 @@
 
     <li>
       <a href="/blog/salesforce-org-health-check" style="
-          color: #008568;
+          color: #00785e;
           text-decoration: underline;
           text-decoration-thickness: 1px;
           text-underline-offset: 2px;
@@ -762,7 +723,7 @@
 
     <li>
       <a href="/enterprise/salesforce" style="
-          color: #008568;
+          color: #00785e;
           text-decoration: underline;
           text-decoration-thickness: 1px;
           text-underline-offset: 2px;
@@ -777,17 +738,16 @@
   width: 100%;
   margin: 0;
   padding: 50px 30px;
-  background: linear-gradient(135deg, #087f5b, #12b981);
+  background: linear-gradient(135deg, #087f5b, #0c7653);
   border-radius: 18px;
   font-family: Arial, Helvetica, sans-serif;
   box-sizing: border-box;
-  text-align: center;
-">
+  text-align: center; --pw: #ffffff;">
 
   <h2 style="
     margin: 0 0 28px 0;
     padding: 0;
-    color: #ffffff;
+    color: var(--pw, #ffffff);
     font-size: 24px;
     font-weight: 700;
     line-height: 1.3;
@@ -799,7 +759,7 @@
     margin: 0 auto 28px auto;
     padding: 0;
     max-width: 680px;
-    color: #ffffff;
+    color: var(--pw, #ffffff);
     font-size: 16px;
     font-weight: 400;
     line-height: 1.7;
@@ -825,14 +785,13 @@
         font-size: 15px;
         font-weight: 700;
         line-height: 1.2;
-        text-decoration: none;
-      ">Our Salesforce Practice</a>
+        text-decoration: none; --pw: #0F1B2D;">Our Salesforce Practice</a>
 
     <a href="/case-studies" style="
         display: inline-block;
         padding: 15px 28px;
         background: transparent;
-        color: #ffffff;
+        color: var(--pw, #ffffff);
         border: 2px solid rgba(255,255,255,0.75);
         border-radius: 30px;
         font-size: 15px;

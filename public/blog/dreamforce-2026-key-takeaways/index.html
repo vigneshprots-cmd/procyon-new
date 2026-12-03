@@ -34,11 +34,11 @@
 
 <script>document.documentElement.classList.add('js')</script>
 <link rel="preload" href="/assets/fonts/montserrat-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/styles.css?v=40">
+<link rel="stylesheet" href="/assets/css/styles.css?v=41">
 <link rel="stylesheet" href="/assets/css/pages.css?v=22">
-<link rel="stylesheet" href="/assets/css/editorial.css?v=2">
+<link rel="stylesheet" href="/assets/css/editorial.css?v=3">
 <link rel="stylesheet" href="/assets/css/insights.css?v=22">
-<link rel="stylesheet" href="/assets/css/aurora.css?v=11">
+<link rel="stylesheet" href="/assets/css/aurora.css?v=17">
 
 <script type="application/ld+json">
 {
@@ -343,16 +343,6 @@
         box-sizing: border-box;
     }
 
-    body {
-        margin: 0;
-        padding: 0;
-        background: #171717;
-        color: #f5f5f5;
-        font-family: Arial, Helvetica, sans-serif;
-        font-size: 16px;
-        line-height: 1.65;
-    }
-
     .content {
         width: 100%;
         max-width: 720px;
@@ -425,13 +415,6 @@
         box-sizing: border-box;
     }
 
-    body {
-        margin: 0;
-        background: #15191b;
-        font-family: Arial, Helvetica, sans-serif;
-        color: #ffffff;
-    }
-
     .dreamforce-box {
         width: 100%;
         max-width: 551px;
@@ -449,8 +432,7 @@
 
         box-shadow:
             inset 0 1px 0 rgba(255,255,255,0.02),
-            inset 0 0 25px rgba(53,182,233,0.025);
-    }
+            inset 0 0 25px rgba(53,182,233,0.025); --pw: #ffffff;}
 
     .dreamforce-box h2 {
         margin: 0 0 7px 0;
@@ -460,7 +442,7 @@
         line-height: 20px;
         font-weight: 700;
 
-        color: #ffffff;
+        color: var(--pw, #ffffff);
     }
 
     .dreamforce-box p {
@@ -488,11 +470,11 @@
 
         background: linear-gradient(
             135deg,
-            #29a9df 0%,
-            #43b9e8 100%
+            #1a6c8f 0%,
+            #286f8b 100%
         );
 
-        color: #ffffff;
+        color: var(--pw, #ffffff);
         text-decoration: none;
 
         font-size: 12px;
@@ -504,17 +486,15 @@
             inset 0 1px 0 rgba(255,255,255,0.08);
 
         transition: background 0.2s ease,
-                    transform 0.2s ease;
-    }
+                    transform 0.2s ease; --pw: #ffffff;}
 
     .dreamforce-button:hover {
         background: linear-gradient(
             135deg,
-            #25a9dc 0%,
-            #39b5e5 100%
+            #186c8d 0%,
+            #226d89 100%
         );
-        transform: translateY(-1px);
-    }
+        transform: translateY(-1px); --pw: #ffffff;}
 
     .dreamforce-button .arrow {
         margin-left: 9px;
@@ -531,12 +511,11 @@
     padding: 30px 32px;
     max-width: 860px;
     box-sizing: border-box;
-    font-family: Arial, Helvetica, sans-serif;
-}
+    font-family: Arial, Helvetica, sans-serif; --pw: #ffffff;}
 
 .dreamforce-cta h3 {
     margin: 0 0 10px 0;
-    color: #ffffff;
+    color: var(--pw, #ffffff);
     font-size: 20px;
     font-weight: 700;
     line-height: 1.4;
@@ -544,7 +523,7 @@
 
 .dreamforce-cta p {
     margin: 0 0 28px 0;
-    color: #ffffff;
+    color: var(--pw, #ffffff);
     font-size: 16px;
     font-weight: 400;
     line-height: 1.7;
@@ -555,23 +534,21 @@
     display: inline-flex;
     align-items: center;
     gap: 12px;
-    background: linear-gradient(135deg, #27a8df 0%, #51b9e6 100%);
-    color: #ffffff !important;
+    background: linear-gradient(135deg, #1a6f93 0%, #2f6b85 100%);
+    color: var(--pw, #ffffff) !important;
     text-decoration: none !important;
     font-size: 15px;
     font-weight: 700;
     line-height: 1;
     padding: 18px 28px;
     border-radius: 12px;
-    transition: all 0.25s ease;
-}
+    transition: all 0.25s ease; --pw: #ffffff;}
 
 .dreamforce-cta-button:hover {
-    background: linear-gradient(135deg, #1598d2 0%, #3aaddd 100%);
+    background: linear-gradient(135deg, #0f6d97 0%, #256f8d 100%);
     transform: translateY(-2px);
     box-shadow: 0 8px 20px rgba(39, 168, 223, 0.22);
-    color: #ffffff !important;
-}
+    color: var(--pw, #ffffff) !important; --pw: #ffffff;}
 
 .dreamforce-cta-arrow {
     font-size: 18px;
@@ -662,16 +639,6 @@
 <style>
     * {
         box-sizing: border-box;
-    }
-
-    body {
-        margin: 0;
-        padding: 0;
-        background: #171717;
-        color: #f5f5f5;
-        font-family: Arial, Helvetica, sans-serif;
-        font-size: 16px;
-        line-height: 1.65;
     }
 
     .content {
@@ -876,12 +843,6 @@ body {
     min-height: 100%;
 }
 
-body {
-    background: #1b1b1b;
-    font-family: Arial, Helvetica, sans-serif;
-    font-size: 16px;
-}
-
 .card {
     width: 551px;
     height: 161px;
@@ -896,8 +857,7 @@ body {
         135deg,
         #202c24 0%,
         #1d2821 100%
-    );
-}
+    ); --pw: #ffffff;}
 
 .card-title {
     margin: 0;
@@ -905,7 +865,7 @@ body {
     font-size: 16px;
     line-height: 19px;
     font-weight: 700;
-    color: #ffffff;
+    color: var(--pw, #ffffff);
 }
 
 .card-text {
@@ -933,19 +893,18 @@ body {
 
     background: linear-gradient(
         135deg,
-        #3cbd49 0%,
-        #49c957 100%
+        #25752d 0%,
+        #2a7532 100%
     );
 
-    color: #ffffff;
+    color: var(--pw, #ffffff);
     text-decoration: none;
 
     font-size: 12px;
     line-height: 16px;
     font-weight: 700;
 
-    box-shadow: 0 5px 14px rgba(48, 190, 67, 0.18);
-}
+    box-shadow: 0 5px 14px rgba(48, 190, 67, 0.18); --pw: #ffffff;}
 
 .card-button .arrow {
     margin-left: 9px;
@@ -962,12 +921,11 @@ body {
     padding: 30px 32px;
     max-width: 860px;
     box-sizing: border-box;
-    font-family: Arial, Helvetica, sans-serif;
-}
+    font-family: Arial, Helvetica, sans-serif; --pw: #ffffff;}
 
 .enterprise-ai-cta h3 {
     margin: 0 0 10px 0;
-    color: #ffffff;
+    color: var(--pw, #ffffff);
     font-size: 20px;
     font-weight: 700;
     line-height: 1.4;
@@ -975,7 +933,7 @@ body {
 
 .enterprise-ai-cta p {
     margin: 0 0 28px 0;
-    color: #ffffff;
+    color: var(--pw, #ffffff);
     font-size: 16px;
     font-weight: 400;
     line-height: 1.7;
@@ -986,23 +944,21 @@ body {
     display: inline-flex;
     align-items: center;
     gap: 12px;
-    background: linear-gradient(135deg, #2fba4f 0%, #4bd463 100%);
-    color: #ffffff !important;
+    background: linear-gradient(135deg, #1e7733 0%, #287235 100%);
+    color: var(--pw, #ffffff) !important;
     text-decoration: none !important;
     font-size: 15px;
     font-weight: 700;
     line-height: 1;
     padding: 18px 28px;
     border-radius: 12px;
-    transition: all 0.25s ease;
-}
+    transition: all 0.25s ease; --pw: #ffffff;}
 
 .enterprise-ai-cta-button:hover {
-    background: linear-gradient(135deg, #27a943 0%, #3fc457 100%);
+    background: linear-gradient(135deg, #1b762f 0%, #267634 100%);
     transform: translateY(-2px);
     box-shadow: 0 8px 20px rgba(47, 186, 79, 0.25);
-    color: #ffffff !important;
-}
+    color: var(--pw, #ffffff) !important; --pw: #ffffff;}
 
 .enterprise-ai-cta-arrow {
     font-size: 18px;
@@ -1149,13 +1105,6 @@ body {
     box-sizing: border-box;
 }
 
-body {
-    margin: 0;
-    background: #1c1c1c;
-    font-family: Arial, Helvetica, sans-serif;
-    font-size: 16px;
-}
-
 .business-card {
     width: 551px;
     height: 161px;
@@ -1171,8 +1120,7 @@ body {
         #2b2823 100%
     );
 
-    color: #fff;
-}
+    color: var(--pw, #ffffff); --pw: #ffffff;}
 
 .business-card h2 {
     margin: 0;
@@ -1182,7 +1130,7 @@ body {
     line-height: 20px;
     font-weight: 700;
 
-    color: #fff;
+    color: var(--pw, #ffffff);
 }
 
 .business-card p {
@@ -1210,19 +1158,18 @@ body {
 
     background: linear-gradient(
         135deg,
-        #ffab1f 0%,
-        #ffc04c 100%
+        #8a5c11 0%,
+        #7f6026 100%
     );
 
-    color: #fff;
+    color: var(--pw, #ffffff);
     text-decoration: none;
 
     font-size: 12px;
     line-height: 16px;
     font-weight: 700;
 
-    box-shadow: 0 5px 14px rgba(255, 174, 35, 0.16);
-}
+    box-shadow: 0 5px 14px rgba(255, 174, 35, 0.16); --pw: #ffffff;}
 
 .business-card a span {
     margin-left: 9px;
@@ -1239,12 +1186,11 @@ body {
     padding: 30px 32px;
     max-width: 860px;
     box-sizing: border-box;
-    font-family: Arial, Helvetica, sans-serif;
-}
+    font-family: Arial, Helvetica, sans-serif; --pw: #ffffff;}
 
 .roadmap-cta h3 {
     margin: 0 0 10px 0;
-    color: #ffffff;
+    color: var(--pw, #ffffff);
     font-size: 20px;
     font-weight: 700;
     line-height: 1.4;
@@ -1252,7 +1198,7 @@ body {
 
 .roadmap-cta p {
     margin: 0 0 28px 0;
-    color: #ffffff;
+    color: var(--pw, #ffffff);
     font-size: 16px;
     font-weight: 400;
     line-height: 1.7;
@@ -1263,8 +1209,8 @@ body {
     display: inline-flex;
     align-items: center;
     gap: 12px;
-    background: linear-gradient(135deg, #ffad22 0%, #ffc052 100%);
-    color: #ffffff !important;
+    background: linear-gradient(135deg, #8a5d12 0%, #7f6029 100%);
+    color: var(--pw, #ffffff) !important;
     text-decoration: none !important;
     font-size: 15px;
     font-weight: 700;
@@ -1272,15 +1218,13 @@ body {
     padding: 18px 28px;
     border-radius: 12px;
     transition: all 0.25s ease;
-    box-shadow: 0 8px 22px rgba(255, 174, 34, 0.18);
-}
+    box-shadow: 0 8px 22px rgba(255, 174, 34, 0.18); --pw: #ffffff;}
 
 .roadmap-cta-button:hover {
-    background: linear-gradient(135deg, #f59d0b 0%, #ffb83e 100%);
+    background: linear-gradient(135deg, #8e5b06 0%, #856020 100%);
     transform: translateY(-2px);
     box-shadow: 0 10px 24px rgba(255, 174, 34, 0.28);
-    color: #ffffff !important;
-}
+    color: var(--pw, #ffffff) !important; --pw: #ffffff;}
 
 .roadmap-cta-arrow {
     font-size: 18px;

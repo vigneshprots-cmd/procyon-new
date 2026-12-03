@@ -152,8 +152,8 @@
     "description": "API management, integration and iPaaS for enterprise-scale connectivity."
    },
    {
-    "name": "Ranger Fusion",
-    "description": "Ranger Fusion is Procyon’s Salesforce-native ERP solution that unifies HR, Finance, Projects, Talent, and business operations in one connected platform. It helps organizations streamline workflows, automate processes, improve visibility, and drive smarter, more efficient growth."
+    "name": "Procyon Fusion",
+    "description": "Procyon Fusion is Procyon’s Salesforce-native ERP solution that unifies HR, Finance, Projects, Talent, and business operations in one connected platform. It helps organizations streamline workflows, automate processes, improve visibility, and drive smarter, more efficient growth."
    }
   ],
   "agenda": [
@@ -205,6 +205,6 @@
   "seo_title": "Join Procyon at Dreamforce: Unlocking AI-Native Services",
   "seo_description": "Meet Procyon at Dreamforce 2026, Sept 15 to 17 in San Francisco. Discuss Salesforce, Agentforce, Data 360, AI and integrations. Book your 1:1 meeting.",
   "faqs": [],
-  "updated_at": "2026-10-14T11:05:16.148252+00:00"
+  "updated_at": "2026-11-20T09:11:29.359584+00:00"
  }
 ]
